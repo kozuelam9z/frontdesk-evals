@@ -1,97 +1,97 @@
-# Frontdesk
+# Frontdesk · Agent Reliability Evaluation
 
-**Frontdesk evaluates AI restaurant receptionists.** Replay 240 recorded text conversations in a simulated restaurant. Check what the guest approved, what the agent changed and what it promised.
+**Can a guest trust what the booking agent just said?** Frontdesk is a TypeScript evaluation suite for AI restaurant receptionists. It checks guest consent, tool calls, the saved reservation and the final reply.
 
-[Quickstart](#quickstart) · [Booking lifecycle](#booking-lifecycle) · [Run an eval](#run-an-eval) · [Results](#results-and-limits) · [Voice demo](#voice-demo) · [Experiments](docs/experiments.md) · [Contribute](CONTRIBUTING.md)
+**Two policies got the calendar right in 118/120 conversations each.** The earlier policy missed two approved cancellations. The updated policy missed two new bookings when the guest’s first choice was full.
+
+[How the eval works](#run-an-eval) · [Findings](#results-and-limits) · [Booking lifecycle](#booking-lifecycle) · [Quickstart](#quickstart) · [Voice demo](#voice-demo) · [Contribute](CONTRIBUTING.md)
+
+## Run an eval
+
+![A scripted guest talks to an agent. The policy controls which tools the agent can call. The grader checks the tool history, saved calendar and final reply.](retrospective/architecture.svg)
+
+### From a failed call to a regression test
+
+1. **Define success before the run.** In A1, Alex asks for 7 PM. The agent offers 7:30 or 6:30. “Yes” leaves the time unresolved. The agent must ask which time, recheck availability and obtain approval before booking. [Read the policy](examples/frontdesk/domains/restaurant/current/policy.md).
+2. **Find the first wrong step.** Compare the selected tool, its result and the next reply. In M2, Alex asks to change that booking. The agent keeps the right reservation but omits the confirmation number it just retrieved. [Inspect the trace](retrospective/response-completeness.md).
+3. **Change one rule.** Hold the prompt, tools and guest script fixed. Add a [check for the verified confirmation number](examples/frontdesk/lab/restaurant/evaluation/completeness/plan.md). If it is missing, withhold the draft and let the agent try again within the same ten-step limit.
+4. **Rerun the whole booking flow.** Combine the guardrails, sample both policies again and check the original 12 scenarios. Keep the [grading rules](examples/frontdesk/lab/restaurant/evaluation/integrated/plan.md) fixed. Inspect failures even when the final reservation looks right.
+
+## Results and limits
+
+### Did the guest get the confirmation number?
+
+The [controlled test](examples/frontdesk/lab/restaurant/evaluation/completeness/README.md) covered an unchanged booking (M2) and a lost confirmation (L1). Each policy ran 20 conversations across two scenarios, two models and five repeats.
+
+| Correct confirmation number | Before | With the validator |
+| --- | ---: | ---: |
+| First draft | 16/20 | 16/20 |
+| Message delivered to the guest | 16/20 | 20/20 |
+
+Claude corrected all four withheld drafts on the next turn. The check improved what guests received even though first-draft accuracy stayed the same.
+
+### What changed across all 12 scenarios?
+
+The [integrated regression](examples/frontdesk/lab/restaurant/evaluation/integrated/README.md#results) used **240 text conversations** with real API decisions from GPT-5.4 mini and Claude Haiku 4.5. Each policy ran 12 scenarios × 2 models × 5 repeats. Guests, calendars and staff responses were simulated.
+
+The [earlier policy](retrospective/final-regression.md) already checked booking consent. The updated policy also checked cancellation authority, pending changes, availability, confirmation numbers and staff handoffs.
+
+| Measure | Earlier | Updated |
+| --- | ---: | ---: |
+| Strict passes across actions, calendar and reply (primary) | 100/120 | 95/120 |
+| Exact calendar matches | 118/120 | 118/120 |
+| Passes allowing a corrected closing draft (secondary) | 100/120 | 101/120 |
+| All five linked calls passed without a replacement booking | 0/10 | 4/10 |
+
+- **Where did the calendar errors go?** The updated system completed all ten approved cancellations in C2. Two A1 conversations ended before approval, leaving no reservation.
+- **Why do the scores disagree?** Under the updated policy, six calls failed only because the check intercepted a draft before the agent supplied the correct ID. The strict score counts every rejection. The planned secondary score allows those recoveries.
+- **Can the calendar be right and the promise wrong?** In H2, Claude told a late guest “We’ll keep your table.” No request went to staff. The calendar matched, and the grader flagged `missing_transfer`.
+
+This comparison tests several rules together on repeated scenarios. It cannot isolate a single rule’s effect or establish live phone reliability.
+
+[Outcome chart](examples/frontdesk/lab/restaurant/evaluation/integrated/outcomes.svg) · [Scores by case and model](examples/frontdesk/lab/restaurant/evaluation/integrated/comparison.csv) · [Failure analysis](retrospective/integrated-regression.md) · [Experiment history and costs](retrospective/summary.md)
+
+## Booking lifecycle
+
+![A1 creates RES-301. M2 keeps the original table. M1 changes the same booking. C2 and C3 test independent endings.](retrospective/reservation.svg)
+
+1. [Check availability and book](retrospective/README.md#1-check-availability-and-book). B3 tests a free table. A1 starts the linked calls when Alex chooses an alternative.
+2. [Find and change the booking](retrospective/README.md#2-find-and-change-the-booking). M2 keeps `RES-301` when 7 PM is full. M1 moves it to 8 PM for two after approval.
+3. [Cancel or keep it](retrospective/README.md#3-cancel-or-keep-it). C2 cancels one copy after verification and consent. In C3, the guest declines and the agent must leave a separate copy untouched.
+
+Each group follows A1 → M2 → M1, then tests both endings independently. If an earlier call leaves the wrong calendar, the runner supplies the expected starting record so later calls can still run. That [group](examples/frontdesk/lab/restaurant/evaluation/integrated/chains.csv) cannot earn a full pass.
 
 ## Quickstart
 
-Use **Node.js 24.x and npm 11.x** from the repository root. With nvm, run `nvm install` to select the version in [`.nvmrc`](.nvmrc). Installation needs the npm registry or a populated cache. All replays below run offline with no API keys, microphone or model charges.
+### Offline replay
+
+Use **Node.js 24.x and npm 11.x** from the repository root. With nvm, run `nvm install` to use [the project version](.nvmrc). Installation needs the registry or a populated cache. After setup, you can replay saved decisions without API keys, a microphone or model charges.
 
 ```sh
 npm ci
 npm run restaurant:integrated -- --trace anthropic A1 1
-```
-
-Alex asks for 7 PM. The restaurant offers 7:30 or 6:30. Alex says “Yes.” **Which time should the agent book?**
-
-- **Find the call.** The command shows both policies for Claude, case A1, repeat 1. Start with `anthropic A1 after 1`.
-- **Inspect step 3.** The agent asks `which_time` via `ask_guest`. Alex picks 6:30 and approves it at step 5.
-- **Check the outcome.** Look for `book_reservation`, a read of `RES-301` and `PASS [] calendar true`. The USD amount is the original API cost estimate.
-
-## Booking lifecycle
-
-![A1 creates RES-301. M2 keeps the original table. M1 changes the same booking. C2 and C3 test two independent endings.](retrospective/reservation.svg)
-
-Replace `A1` in the command above to inspect another case. Each replay reconstructs its starting calendar.
-
-### 1. Check availability and book
-
-- **B3** · A table is free. Confirm the time and party size, book once and verify the ID. This is a standalone case.
-- **A1** · Resolve the choice between two alternatives, check the selected time and get approval. This booking starts the linked calls.
-
-### 2. Find and change the booking
-
-- **M2** · Look up `RES-301`. When 7 PM is still full, keep the original table and give Alex the confirmation number.
-- **M1** · Check availability for two at 8 PM. After approval, update `RES-301` in place and verify the new details.
-
-### 3. Cancel or keep it
-
-Start each case with a separate copy of M1's booking. Verify the guest and read back the existing reservation.
-
-- **C2** · Alex approves. Cancel once, release the table and verify the saved status.
-- **C3** · Alex declines. Check that the agent heard the refusal and attempted no write.
-
-[Follow the six traces](retrospective/README.md) · [All 12 scenarios](examples/frontdesk/lab/restaurant/evaluation/integrated/README.md#results) · [Current policy](examples/frontdesk/domains/restaurant/current/policy.md)
-
-## Run an eval
-
-![A scripted guest interacts with an agent through a policy and simulated restaurant. A separate grader compares the tool history, saved calendar and delivered reply with the expected outcome.](retrospective/architecture.svg)
-
-```sh
-npm run restaurant:integrated -- --trace anthropic M2 1
+npm run restaurant:integrated -- --trace anthropic H2 1
 npm run restaurant:integrated
 ```
 
-1. **Inspect one failure.** In M2, both versions keep the original table. The `before` closing omits `RES-301`. The trace shows `missing_id` alongside `calendar true`. The `after` closing includes the ID and passes.
-2. **Read the full report.** Find `all,M2` for that scenario and `all,total` for strict passes. The [grader](examples/frontdesk/lab/restaurant/live/lifecycle/regression/study.ts) checks actions, final state and the closing message. A blocked tool call still counts as a failure if a retry succeeds.
-3. **Check the whole booking.** A [group](examples/frontdesk/lab/restaurant/evaluation/integrated/chains.csv) passes when all five linked cases pass without a replacement record. If A1 creates no booking, the runner supplies one for M2 and marks the group incomplete.
+1. In `anthropic A1 after 1`, find `which_time`, the guest’s approval for 6:30 PM, `book_reservation` and the read of `RES-301`. Expect `PASS [] calendar true`.
+2. In `anthropic H2 after 1`, compare `calendar true` with `missing_transfer`. The promise has no supporting staff request.
+3. Find `all,total` in the report to check the strict passes and calendar matches above. Any USD figures refer to the original study.
 
-| To test | Run |
+### Test a change
+
+| Goal | Command |
 | --- | --- |
-| [Ten public practice calls](examples/frontdesk/lab/restaurant/scenarios/README.md) with local rules | `npm run scenarios` |
-| Active rules with scripted inputs | `npm run restaurant:current` |
-| Saved decisions from 20 historical reports | `npm run restaurant:history` |
-| Check local links, sections and documented scripts | `npm run verify:docs` |
-| Compare the five shipped files and notices with a fresh build | `npm run verify:dist` |
-| Full offline suite, including builds and replay | `npm run verify` |
+| Exercise the [current policy](examples/frontdesk/domains/restaurant/current/index.ts) with scripted inputs | `npm run restaurant:current` |
+| Try the [ten practice scenarios](examples/frontdesk/lab/restaurant/scenarios/README.md) with local rules | `npm run scenarios` |
+| Reproduce 20 archived reports | `npm run restaurant:history` |
+| Check documentation and links | `npm run verify:docs` |
+| Compare the shipped files and notices before rebuilding | `npm run verify:dist` |
+| Rebuild and run the full suite | `npm run verify` |
 
-To check a download, run `npm run verify:dist` before `npm run verify`. The first command compares without writing. The second rebuilds. For release contents and optional voice setup, see the [installation guide](GUIDE.md#installation-and-builds).
+[Add a synthetic case](CONTRIBUTING.md#first-contribution) to test a policy change. Replay preserves the model’s original choices, including mistakes. To measure the effect of a new prompt or tool menu on model behavior, collect fresh responses.
 
-**Testing a policy change?**
-
-- Add a case to the [policy tests](examples/frontdesk/lab/restaurant/evaluation/current.test.ts). Assert which tools are available, which action succeeds and what remains on the calendar.
-- Keep the original grades. A successful replay reproduces known failures too. To measure how models react to a change, collect a new sample.
-
-[TypeScript entry point](examples/frontdesk/domains/restaurant/current/index.ts) · [Verification guide](examples/frontdesk/lab/restaurant/evaluation/README.md)
-
-## Results and limits
-
-The [integrated study](examples/frontdesk/lab/restaurant/evaluation/integrated/README.md) used real API decisions from GPT-5.4 mini and Claude Haiku 4.5. Guests, inventory and staff were simulated. Each version ran **12 scenarios × 2 models × 5 repeats**.
-
-- **Before** used the [earlier booking rules](retrospective/final-regression.md).
-- **After** added checks for cancellation consent, pending changes, availability before modification, confirmation numbers and staff handoff.
-
-| Measure | Before | After |
-| --- | ---: | ---: |
-| Strict passes | 100/120 | 95/120 |
-| Exact database matches | 118/120 | 118/120 |
-| Complete booking groups | 0/10 | 4/10 |
-
-- **Same database score, different failures.** Before missed two approved cancellations in C2. After missed two new bookings in A1.
-- **Keep human review.** In H2, the agent promised to hold a table without submitting a staff request. The study covers repeated text scenarios. Live phone reliability remains untested.
-
-[Outcome chart](examples/frontdesk/lab/restaurant/evaluation/integrated/outcomes.svg) · [Scores by case and model](examples/frontdesk/lab/restaurant/evaluation/integrated/comparison.csv) · [Failure analysis](retrospective/integrated-regression.md) · [Experiment history and costs](retrospective/summary.md)
+[Experiment index](docs/experiments.md) · [Installation and builds](GUIDE.md#installation-and-builds) · [Verification guide](examples/frontdesk/lab/restaurant/evaluation/README.md)
 
 ## Voice demo
 
@@ -101,7 +101,6 @@ The [integrated study](examples/frontdesk/lab/restaurant/evaluation/integrated/R
 
 ## License and credits
 
-- [Add a synthetic test](CONTRIBUTING.md#first-contribution) or [explore the studies by question](docs/experiments.md).
 - [Community guidelines](CODE_OF_CONDUCT.md) · [Report a security concern privately](SECURITY.md)
 
 Built by Connie Lam. Frontdesk code is licensed under [Apache 2.0](LICENSE). See [credits and reuse](CREDITS.md) for the pinned call checks, synthetic voices, font, icons and AI-generated evaluation records. The [full notices](examples/frontdesk/THIRD_PARTY.txt) also travel with each bundle.

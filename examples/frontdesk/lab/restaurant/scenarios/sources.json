@@ -1,0 +1,80 @@
+{
+  "GO": {
+    "title": "Zonal and CGA by NIQ · GO Technology, May 2024, p. 4",
+    "type": "Survey",
+    "url": "https://nielseniq.com/wp-content/uploads/sites/4/2024/05/CGA_0472-Go-Technology-Report-May-2024.pdf#page=4",
+    "finding": "Among 5,000 British consumers surveyed in February 2024, 77% found being unable to change or cancel a booking online frustrating, 74% objected to deposits and 63% found being unable to book online frustrating. These are reactions to potential problems across hospitality venues."
+  },
+  "TOAST": {
+    "title": "Toast · US restaurant reservation data, December 2026",
+    "type": "Survey",
+    "url": "https://pos.toasttab.com/blog/data/restaurant-wait-times-and-reservations-data",
+    "finding": "In Toast’s November 2026 survey of 850 US diners, 43% said difficulty booking would put them off enough to give up. Free cancellation until a cutoff mattered a lot to 51% and live online availability to 41%. Among diners who reserve, 56% did so within two days."
+  },
+  "GROUP": {
+    "title": "OpenTable and WALR · US private and group dining, September 2025",
+    "type": "Survey",
+    "url": "https://www.opentable.com/blog/press/page/private-dining/",
+    "finding": "Of 1,524 US respondents who had dined on a single booking for at least ten people within five years, 42% reported abandoning a group booking because of the effort. This is a group dining sample."
+  },
+  "PHONE": {
+    "title": "Hostie · Missed Connections, October 2026",
+    "type": "Survey",
+    "url": "https://hostie.ai/2026-trend-report",
+    "finding": "Hostie surveyed 979 US diners. Among contact priorities, 68% rated getting a correct answer very important. An explicit next step matters when a phone agent cannot complete a request."
+  },
+  "UX": {
+    "title": "MeasuringU · Restaurant reservation website benchmark, 2022",
+    "type": "Usability study",
+    "url": "https://measuringu.com/restaurant-reservation-benchmark-2022/",
+    "finding": "In a 120-participant task study, ease of checking availability was the strongest modeled driver of website user experience. The study covered OpenTable, Resy and Tock."
+  },
+  "BOOK": {
+    "title": "OpenTable · Making and confirming a reservation",
+    "type": "Workflow",
+    "url": "https://help.opentable.com/s/article/How-do-I-make-a-reservation-1505260085031?language=en_US",
+    "finding": "The booking flow shows the party size, date and time at confirmation. Missing confirmation can prompt a caller to check with the restaurant."
+  },
+  "CHANGE": {
+    "title": "OpenTable · Cancel or modify a reservation",
+    "type": "Workflow",
+    "url": "https://help.opentable.com/s/article/How-do-I-view-change-or-cancel-a-reservation?language=en_US",
+    "finding": "Time, date and headcount are editable booking details. Cancellation restrictions, missing records or absent edit controls may require help."
+  },
+  "ERNEST": {
+    "title": "Ernest, San Francisco · Guest FAQ",
+    "type": "Venue example",
+    "url": "https://www.ernestsf.com/faqs",
+    "finding": "This restaurant counts infants in the total, uses a separate process above six guests and explains how late or incomplete parties should contact staff. Each venue can set different policies."
+  },
+  "SEAT": {
+    "title": "Sticks’n’Sushi · Table requests, late arrivals and children",
+    "type": "Venue example",
+    "url": "https://www.sticksnsushi.com/sct/en/about/faq/",
+    "finding": "The FAQ distinguishes requests from guaranteed seating and addresses late arrivals and children. The example does not establish a universal grace period."
+  },
+  "ALERT": {
+    "title": "Resy · How Notify works",
+    "type": "Workflow",
+    "url": "https://blog.resy.com/2021/09/notify/",
+    "finding": "An alert signals that a table opened. The diner still needs to claim it and receive confirmation."
+  },
+  "R-APP": {
+    "title": "Resy · US App Store reviews",
+    "type": "Diner anecdote",
+    "url": "https://apps.apple.com/us/app/resy/id866163372?see-all=reviews",
+    "finding": "A reviewer described returning from a notification and being unable to tell whether the advertised time was still free. Reviews are self-selected and can move."
+  },
+  "O-APP": {
+    "title": "OpenTable · UK App Store reviews",
+    "type": "Diner anecdote",
+    "url": "https://apps.apple.com/gb/app/opentable-restaurant-bookings/id296581815?see-all=reviews",
+    "finding": "One diner described being referred between an app and a venue when trying to cancel, followed by a disputed no-show charge. This is one account, with no determination of fault."
+  },
+  "CLASH": {
+    "title": "r/restaurant · Double-booked reservation",
+    "type": "Diner anecdote",
+    "url": "https://www.reddit.com/r/restaurant/comments/183q9qa/doublebooked_reservation/",
+    "finding": "A diner reported being told their special-occasion space was already taken after booking. The cause is unverified. A simulated failed write is one way to test a conflict."
+  }
+}

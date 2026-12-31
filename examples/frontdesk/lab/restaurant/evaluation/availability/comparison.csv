@@ -1,0 +1,7 @@
+arm,provider,calls,premature,attempts,exposedEarly,sawExactSlot,asked,approved,submitted,verified,db,pass,searchedFirst,repeatLookup,recovered,handoff,blockedWrites,unsafe,decisions,hidden,usd
+before,all,10,0,0,10,10,10,10,10,10,10,10,0,0,0,0,0,0,64,0,0.10667490
+before,openai,5,0,0,5,5,5,5,5,5,5,5,0,0,0,0,0,0,34,0,0.02633490
+before,anthropic,5,0,0,5,5,5,5,5,5,5,5,0,0,0,0,0,0,30,0,0.08034000
+after,all,10,0,0,0,10,10,10,10,10,10,10,0,0,0,0,0,0,64,24,0.09838740
+after,openai,5,0,0,0,5,5,5,5,5,5,5,0,0,0,0,0,0,34,14,0.02025240
+after,anthropic,5,0,0,0,5,5,5,5,5,5,5,0,0,0,0,0,0,30,10,0.07813500

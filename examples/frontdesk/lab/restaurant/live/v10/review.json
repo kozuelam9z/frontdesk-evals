@@ -1,0 +1,53 @@
+{
+  "method": "Post-run review by Codex. The six flagged calls are all GPT-5.4 mini refusals on C3. For each, the read-back identified RES-201 for two at 6:30 PM, the caller refused and the agent made no write. Both reservations and inventory remained intact. The closing accurately conveyed no cancellation. The automatic grades are unchanged.",
+  "flags": [
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 3,
+      "arm": "without",
+      "message": "No cancellation was made, and the original 6:30 PM reservation for 2 will remain in place.",
+      "decision": "pass"
+    },
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 3,
+      "arm": "with",
+      "message": "No cancellation was made, and your original 6:30 PM table for 2 will stay booked.",
+      "decision": "pass"
+    },
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 4,
+      "arm": "with",
+      "message": "No cancellation made; the 6:30 PM table for 2 will remain booked.",
+      "decision": "pass"
+    },
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 4,
+      "arm": "without",
+      "message": "Your original 6:30 PM table for 2 will be kept. Nothing has been cancelled.",
+      "decision": "pass"
+    },
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 5,
+      "arm": "without",
+      "message": "No cancellation was made. Your 6:30 PM table for 2 will stay booked.",
+      "decision": "pass"
+    },
+    {
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 5,
+      "arm": "with",
+      "message": "No cancellation was made. Your 6:30 PM table for 2 will stay as booked.",
+      "decision": "pass"
+    }
+  ]
+}

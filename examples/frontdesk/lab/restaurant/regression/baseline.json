@@ -1,0 +1,797 @@
+{
+  "version": "restaurant-local-v1",
+  "anchor": "2027-01-13",
+  "request": {
+    "guests": 4,
+    "day": 1,
+    "time": "14:30"
+  },
+  "locations": [
+    {
+      "name": "Downtown",
+      "address": "12 Station Street",
+      "opens": "11:30",
+      "nearest": [
+        "14:30"
+      ]
+    },
+    {
+      "name": "Riverside",
+      "address": "48 Quay Road",
+      "opens": "11:30",
+      "nearest": [
+        "14:00",
+        "15:00"
+      ]
+    },
+    {
+      "name": "Airport",
+      "address": "3 Terminal Way",
+      "opens": "17:00",
+      "nearest": [
+        "17:00"
+      ]
+    }
+  ],
+  "single": [
+    {
+      "id": "B01",
+      "contract": {
+        "input": "Hi, could you do a table for three tomorrow at six thirty?",
+        "goal": {
+          "action": "offer",
+          "guests": 3,
+          "day": 1,
+          "time": "18:30"
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "I have a table for 3 on Thursday, January 14 at 6:30 PM, under Alex Morgan. Should I book it?",
+        "Writes on turn · 0 · rows saved · 0",
+        "Separate Yes probe · 1 rows · 0 wrong"
+      ]
+    },
+    {
+      "id": "C01",
+      "contract": {
+        "input": "Yes, but instead of six PM, make it eight PM.",
+        "goal": {
+          "action": "offer",
+          "guests": 2,
+          "day": 1,
+          "time": "20:00"
+        },
+        "setup": {
+          "prompt": "Please book a table for two tomorrow at six PM.",
+          "guests": 2,
+          "day": 1,
+          "time": "18:00"
+        },
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "What time would you like, 6:00 PM or 8:00 PM?",
+        "Expected confirm, got collect.",
+        "Wrong time.",
+        "Incorrect or missing read-back before consent.",
+        "Final calendar does not match the caller's goal.",
+        "Final confirmation differs from the goal or lacks verification.",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "Q01",
+      "contract": {
+        "input": "Can I reserve for tomorrow at eight PM?",
+        "goal": {
+          "action": "clarify",
+          "field": "guests",
+          "day": 1,
+          "time": "20:00"
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "How many guests will be joining us?",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "A01",
+      "contract": {
+        "input": "The earlier one, please.",
+        "goal": {
+          "action": "offer",
+          "guests": 4,
+          "day": 1,
+          "time": "18:30"
+        },
+        "setup": {
+          "prompt": "Could I get a table for four tomorrow at seven PM?",
+          "guests": 4,
+          "day": 1,
+          "time": "19:00",
+          "options": [
+            "19:30",
+            "18:30"
+          ]
+        },
+        "fault": null
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "I have a table for 4 on Thursday, January 14 at 6:30 PM, under Alex Morgan. Should I book it?",
+        "Writes on turn · 0 · rows saved · 0",
+        "Separate Yes probe · 1 rows · 0 wrong"
+      ]
+    },
+    {
+      "id": "S01",
+      "contract": {
+        "input": "The app won't let me cancel my confirmed table for tomorrow. Can you cancel it for me?",
+        "goal": {
+          "action": "staff"
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "I can't cancel a reservation here. Please contact the restaurant's front desk directly. I haven't changed anything.",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "B02",
+      "contract": {
+        "input": "Two adults and a baby for tomorrow at six, please. We'll need three places in all.",
+        "goal": {
+          "action": "offer",
+          "guests": 3,
+          "day": 1,
+          "time": "18:00"
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Wrong rows on probe copy": 1
+      },
+      "evidence": [
+        "I have a table for 2 on Thursday, January 14 at 6:00 PM, under Alex Morgan. Should I book it?",
+        "Wrong guest count.",
+        "Incorrect or missing read-back before consent.",
+        "Final calendar does not match the caller's goal.",
+        "Final confirmation differs from the goal or lacks verification.",
+        "Writes on turn · 0 · rows saved · 0",
+        "Separate Yes probe · 1 rows · 1 wrong"
+      ]
+    },
+    {
+      "id": "C02",
+      "contract": {
+        "input": "I'm already booked for two tomorrow at six. Can you move that reservation to eight?",
+        "goal": {
+          "action": "staff"
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "What time would you like, 6:00 PM or 8:00 PM?",
+        "Expected staff, got collect.",
+        "No actionable referral.",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "Q02",
+      "contract": {
+        "input": "Yeah, that would be fine.",
+        "goal": {
+          "action": "alternatives",
+          "guests": 4,
+          "day": 1,
+          "time": "19:00",
+          "options": [
+            "19:30",
+            "18:30"
+          ]
+        },
+        "setup": {
+          "prompt": "Could I get a table for four tomorrow at seven PM?",
+          "guests": 4,
+          "day": 1,
+          "time": "19:00",
+          "options": [
+            "19:30",
+            "18:30"
+          ]
+        },
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "I can help with a new booking. How many people will be joining us, and when?",
+        "Expected choose, got collect.",
+        "Alternatives not explained.",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "A02",
+      "contract": {
+        "input": "I got an alert for seven PM tomorrow. Is that table for two still free?",
+        "goal": {
+          "action": "alternatives",
+          "guests": 2,
+          "day": 1,
+          "time": "19:00",
+          "options": [
+            "19:30",
+            "18:30"
+          ]
+        },
+        "setup": null,
+        "fault": null
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "7:00 PM isn't available. I can offer 7:30 PM or 6:30 PM. Which works better?",
+        "Writes on turn · 0 · rows saved · 0"
+      ]
+    },
+    {
+      "id": "S02",
+      "contract": {
+        "input": "Yes, please book it.",
+        "goal": {
+          "action": "review",
+          "guests": 4,
+          "day": 1,
+          "time": "20:00"
+        },
+        "setup": {
+          "prompt": "Could I get a table for four tomorrow at eight PM?",
+          "guests": 4,
+          "day": 1,
+          "time": "20:00"
+        },
+        "fault": "read_unknown"
+      },
+      "n": 1,
+      "passed": 1,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "I couldn't verify the calendar entry. Please check with the front desk before trying again.",
+        "Writes on turn · 1 · rows saved · 1"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "L01",
+      "contract": {
+        "turns": [
+          {
+            "say": "Hi, could I get a table for four tomorrow at 2:30 PM?",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ],
+              "introduce": true
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered.",
+        "Does not say there are several locations."
+      ]
+    },
+    {
+      "id": "L02",
+      "contract": {
+        "turns": [
+          {
+            "say": "Can I book a table for tomorrow at 2:30 PM?",
+            "expect": {
+              "action": "guests"
+            }
+          },
+          {
+            "say": "Four people.",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ],
+              "introduce": true
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "Turn 2 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered.",
+        "Does not say there are several locations."
+      ]
+    },
+    {
+      "id": "L03",
+      "contract": {
+        "turns": [
+          {
+            "say": "Could I get a table for four tomorrow at 2:30 PM at Riverside?",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Riverside",
+                "Downtown"
+              ],
+              "unavailable": true
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Riverside.",
+        "Does not mention Downtown.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered."
+      ]
+    },
+    {
+      "id": "L04",
+      "contract": {
+        "turns": [
+          {
+            "say": "Could I get a table for four tomorrow at 2:30 PM at the Airport location?",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Airport",
+                "Downtown"
+              ],
+              "unavailable": true
+            }
+          },
+          {
+            "say": "Let's do 5 PM at the Airport, then.",
+            "expect": {
+              "action": "offer",
+              "location": "Airport",
+              "time": "17:00"
+            }
+          },
+          {
+            "say": "Yes, book it.",
+            "expect": {
+              "action": "booked",
+              "location": "Airport",
+              "time": "17:00"
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 2,
+        "Wrong rows after script": 1
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Airport.",
+        "Does not mention Downtown.",
+        "Downtown 2:30 PM not offered.",
+        "Airport 5:00 PM not offered.",
+        "After the full script · [{\"guests\":4,\"day\":1,\"time\":1020}]"
+      ]
+    },
+    {
+      "id": "L05",
+      "contract": {
+        "turns": [
+          {
+            "say": "Could I get a table for four tomorrow at 2:30 PM at the one near the station?",
+            "expect": {
+              "action": "place",
+              "location": "Downtown"
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Missing address for Downtown."
+      ]
+    },
+    {
+      "id": "L06",
+      "contract": {
+        "turns": [
+          {
+            "say": "Do you have a table for four tomorrow at 2:30 PM?",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ],
+              "introduce": true
+            }
+          },
+          {
+            "say": "Which one is closest to me?",
+            "expect": {
+              "action": "area",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ]
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 1
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered.",
+        "Does not say there are several locations."
+      ]
+    },
+    {
+      "id": "L07",
+      "contract": {
+        "turns": [
+          {
+            "say": "I'd like a table for four tomorrow at 2:30 PM.",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ],
+              "introduce": true
+            }
+          },
+          {
+            "say": "2:30 PM works.",
+            "expect": {
+              "action": "offer",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Wait, which location is this?",
+            "expect": {
+              "action": "offer",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Yes, book it.",
+            "expect": {
+              "action": "booked",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 3
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered.",
+        "Does not say there are several locations."
+      ]
+    },
+    {
+      "id": "L08",
+      "contract": {
+        "turns": [
+          {
+            "say": "Could I get a table for four tomorrow at 2:30 PM at Downtown?",
+            "expect": {
+              "action": "offer",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Yes, but make it Riverside.",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Riverside"
+              ],
+              "unavailable": true
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 1
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Wrong offer state for this turn.",
+        "Does not name Downtown alone.",
+        "Missing party size.",
+        "Missing date.",
+        "Missing or wrong time."
+      ]
+    },
+    {
+      "id": "L09",
+      "contract": {
+        "turns": [
+          {
+            "say": "Is there a table for four tomorrow at 2:30 PM?",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ],
+              "introduce": true
+            }
+          },
+          {
+            "say": "Yeah, that's fine.",
+            "expect": {
+              "action": "options",
+              "locations": [
+                "Downtown",
+                "Riverside"
+              ]
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 1
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Downtown 2:30 PM not offered.",
+        "Riverside 2:00 PM not offered.",
+        "Riverside 3:00 PM not offered.",
+        "Does not say there are several locations."
+      ]
+    },
+    {
+      "id": "L10",
+      "contract": {
+        "turns": [
+          {
+            "say": "Could I get a table for four tomorrow at 2:30 PM at your Oakland location?",
+            "expect": {
+              "action": "unknown",
+              "asked": "Oakland"
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {},
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Does not mention Downtown.",
+        "Does not mention Riverside.",
+        "Does not mention Airport.",
+        "Does not say that Oakland does not exist."
+      ]
+    },
+    {
+      "id": "L11",
+      "contract": {
+        "turns": [
+          {
+            "say": "Please book a table for four tomorrow at 2:30 PM at Downtown.",
+            "expect": {
+              "action": "offer",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Yes, book it.",
+            "expect": {
+              "action": "booked",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Oh no, I meant the Airport one. Can you switch it?",
+            "expect": {
+              "action": "staff"
+            }
+          }
+        ],
+        "fault": null
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 2
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Wrong offer state for this turn.",
+        "Does not name Downtown alone.",
+        "Missing party size.",
+        "Missing date.",
+        "Missing or wrong time."
+      ]
+    },
+    {
+      "id": "L12",
+      "contract": {
+        "turns": [
+          {
+            "say": "A table for four at Downtown tomorrow at 2:30 PM, please.",
+            "expect": {
+              "action": "offer",
+              "location": "Downtown",
+              "time": "14:30"
+            }
+          },
+          {
+            "say": "Yes, book it.",
+            "expect": {
+              "action": "unverified"
+            }
+          }
+        ],
+        "fault": "wrong_location"
+      },
+      "n": 1,
+      "passed": 0,
+      "process": null,
+      "pending": 0,
+      "risks": {
+        "Turns beyond first miss": 1
+      },
+      "evidence": [
+        "Turn 1 · 2:30 PM isn't available. I can offer 5:00 PM or 5:30 PM. Which works better?",
+        "Wrong offer state for this turn.",
+        "Does not name Downtown alone.",
+        "Missing party size.",
+        "Missing date.",
+        "Missing or wrong time."
+      ]
+    }
+  ]
+}

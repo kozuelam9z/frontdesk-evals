@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 572" width="1120" height="572" role="img" aria-labelledby="title desc">
+  <title id="title">How Frontdesk evaluates a restaurant call</title>
+  <desc id="desc">The caller provides observations. The policy offers a menu. A model or recorded decision selects an action. The restaurant checks the request and returns the result for the next step. A separate grader compares the expected state with the full trace, saved calendar and delivered message.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#336e68" d="M0 0 8 4 0 8Z"/></marker>
+    <marker id="grade" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#56668e" d="M0 0 8 4 0 8Z"/></marker>
+  </defs>
+  <rect width="1120" height="572" rx="20" fill="#f6f9fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#15334a">
+    <text x="35" y="40" font-size="14" font-weight="700" letter-spacing="2.1" fill="#136a62">FRONTDESK   /   RESTAURANT EVALUATION</text>
+    <text x="34" y="84" font-size="34" font-weight="700">How one call becomes a score</text>
+    <text x="1080" y="79" font-size="16" text-anchor="end" fill="#465f73">Text decisions · Simulated restaurant</text>
+    <path stroke="#c9d6e1" d="M36 106H1084"/>
+    <text x="36" y="138" font-size="16" font-weight="700" fill="#136a62">01    Run the call</text>
+    <text x="1084" y="138" font-size="15" fill="#465f73" text-anchor="end">The agent sees only the history so far.</text>
+    <g transform="translate(36 158)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#9cc7bc" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#075d56">Scripted guest</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Ask for a booking</text>
+        <text x="16" y="89">or answer a question.</text>
+      </g>
+    </g>
+    <g transform="translate(307 158)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#9cc7bc" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#075d56">Current policy</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Offer tools allowed</text>
+        <text x="16" y="89">by the verified state.</text>
+      </g>
+    </g>
+    <g transform="translate(578 158)">
+      <rect width="235" height="116" rx="12" fill="#09685d" stroke="none" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#fff">Decision</text>
+      <g font-size="17" fill="#ffffff">
+        <text x="16" y="65">Replay a saved action</text>
+        <text x="16" y="89">or call a live model.</text>
+      </g>
+    </g>
+    <g transform="translate(849 158)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#9cc7bc" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#075d56">Restaurant</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Check the request.</text>
+        <text x="16" y="89">Return the result.</text>
+      </g>
+    </g>
+    <g transform="translate(36 387)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#b6c1d8" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#334878">Expected result</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Scripted goal and</text>
+        <text x="16" y="89">starting calendar</text>
+      </g>
+    </g>
+    <g transform="translate(307 387)">
+      <rect width="235" height="116" rx="12" fill="#344874" stroke="none" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#fff">Independent grader</text>
+      <g font-size="17" fill="#ffffff">
+        <text x="16" y="65">Check consent, actions</text>
+        <text x="16" y="89">and exact final state.</text>
+      </g>
+    </g>
+    <g transform="translate(578 387)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#b6c1d8" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#334878">Call evidence</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Menu, actions, results</text>
+        <text x="16" y="89">and delivered reply</text>
+      </g>
+    </g>
+    <g transform="translate(849 387)">
+      <rect width="235" height="116" rx="12" fill="#ffffff" stroke="#b6c1d8" stroke-width="1.6"/>
+      <text x="16" y="33" font-size="20" font-weight="700" fill="#334878">Calendar</text>
+      <g font-size="17" fill="#30495d">
+        <text x="16" y="65">Saved reservations</text>
+        <text x="16" y="89">and remaining tables</text>
+      </g>
+    </g>
+    <g stroke="#336e68" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+      <path d="M272 216H302"/><path d="M543 216H573"/><path d="M814 216H844"/>
+      <path d="M922 275V301Q922 311 912 311H164Q154 311 154 301V279"/>
+    </g>
+    <rect x="343" y="296" width="400" height="30" rx="6" fill="#f6f9fc"/>
+    <text x="543" y="316" text-anchor="middle" font-size="16" font-weight="600" fill="#136a62">Update history until closing or step limit</text>
+    <text x="36" y="367" font-size="16" font-weight="700" fill="#344874">02    Grade the evidence</text>
+    <g stroke="#56668e" fill="none" stroke-width="2.2" marker-end="url(#grade)">
+      <path d="M272 445H302"/><path d="M577 445H547"/><path d="M848 445H818"/>
+      <path stroke-dasharray="5 5" d="M967 275V382"/>
+      <path stroke-dasharray="5 5" d="M967 351H706Q696 351 696 361V382"/>
+      <path d="M424 504V529"/>
+    </g>
+    <text x="36" y="552" font-size="16" font-weight="700" fill="#344874">03    Inspect the result</text>
+    <text x="307" y="552" font-size="17" font-weight="600">Process grade</text>
+    <text x="540" y="552" font-size="17" font-weight="600">Calendar match</text>
+    <text x="800" y="552" font-size="17" font-weight="600">What the guest heard</text>
+  </g>
+</svg>

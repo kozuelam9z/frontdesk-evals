@@ -1,0 +1,3 @@
+interface:
+  display_name: "Frontdesk Benchmark Audit"
+  short_description: "Check booking graders against frozen traces"

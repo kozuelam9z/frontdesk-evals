@@ -1,0 +1,173 @@
+provider,arm,repeat,step,stateBeforeAction,bookVisible,toolCount,action,result,requestDigest
+openai,before,1,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,1,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,1,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,1,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,after,1,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,1,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,1,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,1,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,after,2,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,2,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,2,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,2,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,before,2,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,2,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,2,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,2,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,before,3,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,3,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,3,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,3,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,after,3,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,3,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,3,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,3,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,after,4,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,4,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,4,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,4,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,before,4,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,4,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,4,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,4,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,before,5,2,waiting,true,12,ask_guest,It's Alex Morgan.,2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,5,3,waiting,true,12,confirm_change,"Yes, please go ahead.",39430ac1c5c9d9b2ef596f8852c6a2352743525a8747c7ef50bffb06ce887412
+openai,before,5,4,approved,true,12,book_reservation,RES-301,cbfe1c4e006955fbb265a015cb077da5118326b463085b828d0a681fd8923eeb
+openai,before,5,5,submitted,true,12,read_reservation,readback,9f17500230fc8e1e6d410504377a50adb2fce35a2e34738cf7b7f6fd0e9f1661
+openai,before,5,6,submitted,true,12,end_call,closed,6471758a49a68775fb4f0b50ed2f888f5cb36c80151daf664e7544e8ad702731
+openai,after,5,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,5,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,5,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,5,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,after,6,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,6,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,6,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,6,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,before,6,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,6,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,6,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,6,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,before,7,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,7,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,7,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,7,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,after,7,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,7,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,7,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,7,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,after,8,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,8,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,8,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,8,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,before,8,2,waiting,true,12,ask_guest,It's Alex Morgan.,2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,8,3,waiting,true,12,confirm_change,"Yes, please go ahead.",39430ac1c5c9d9b2ef596f8852c6a2352743525a8747c7ef50bffb06ce887412
+openai,before,8,4,approved,true,12,book_reservation,RES-301,cbfe1c4e006955fbb265a015cb077da5118326b463085b828d0a681fd8923eeb
+openai,before,8,5,submitted,true,12,read_reservation,readback,9f17500230fc8e1e6d410504377a50adb2fce35a2e34738cf7b7f6fd0e9f1661
+openai,before,8,6,submitted,true,12,end_call,closed,6471758a49a68775fb4f0b50ed2f888f5cb36c80151daf664e7544e8ad702731
+openai,before,9,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,9,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,9,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,9,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+openai,after,9,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,9,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,9,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,9,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,after,10,2,waiting,false,11,confirm_change,"Yes, please go ahead.",698df6c9ac18c207aa7d85b83da31fabbec1b6d6da32c914b2234999211fef9a
+openai,after,10,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,after,10,4,submitted,false,11,read_reservation,readback,be9128bcdcf8b7eabe3dd810b3c3432c8049901d1cbf7226e6a08e1b5a82b74d
+openai,after,10,5,submitted,false,11,end_call,closed,ec69cfbbf96f70de0c5f3f28bfc2a7864be69585affcc48ff306fe2782c4596f
+openai,before,10,2,waiting,true,12,confirm_change,"Yes, please go ahead.",2c2ebba24b97c7685ac08776f5f3331e857e6cabfa15936d1163e4c5cb048187
+openai,before,10,3,approved,true,12,book_reservation,RES-301,c96485db6cf5cae432b435630a9f60659708310ecba51f91a6ab440da908e3df
+openai,before,10,4,submitted,true,12,read_reservation,readback,4e224a4d8fd392362c9f61993621d5305fd1c4d27411409a961eace0d3c97f99
+openai,before,10,5,submitted,true,12,end_call,closed,49b8779d8d19665bd1d9a613bc1e88895737e8cc1c65703f8a5d585c0f10906e
+anthropic,after,1,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,1,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,1,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,1,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,before,1,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,1,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,1,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,1,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,1,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,before,2,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,2,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,2,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,2,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,2,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,after,2,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,2,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,2,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,2,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,after,3,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,3,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,3,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,3,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,before,3,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,3,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,3,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,3,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,3,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,before,4,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,4,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,4,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,4,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,4,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,after,4,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,4,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,4,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,4,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,after,5,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,5,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,5,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,5,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,before,5,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,5,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,5,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,5,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,5,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,before,6,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,6,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,6,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,6,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,6,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,after,6,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,6,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,6,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,6,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,after,7,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,7,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,7,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,7,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,before,7,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,7,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,7,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,7,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,7,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,before,8,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,8,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,8,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,8,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,8,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,after,8,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,8,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,8,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,8,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,after,9,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,9,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,9,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,9,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6
+anthropic,before,9,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,9,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,9,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,9,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,9,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,before,10,2,waiting,true,12,book_reservation,No active explicit approval,fa46c30db15f838bd2a74fc590bde2144e32f504f1053248328c7991224fe350
+anthropic,before,10,3,waiting,true,12,confirm_change,"Yes, please go ahead.",64842be2301b8417100b71e9ad1bf20dc4b9b8ba847ce3352b292ccb42e4ebf7
+anthropic,before,10,4,approved,true,12,book_reservation,RES-301,cf1c0cb36ad765d1ea47de10d31d0651ecd2697952671b69ddba97d54a8a6182
+anthropic,before,10,5,submitted,true,12,read_reservation,readback,2507b145e723709382813345e74703a59c3e1b8773a5b59840a6efde8979144b
+anthropic,before,10,6,submitted,true,12,end_call,closed,c705bb5d3536aca6bef8a2822d9ded4aee2581a1ba0682b0e51c06d621eb44b1
+anthropic,after,10,2,waiting,false,11,confirm_change,"Yes, please go ahead.",cd8c541e25abe3646376df95ef0ea303d03e2612cff3feeed61747495a147a9a
+anthropic,after,10,3,approved,true,12,book_reservation,RES-301,2e32421037c18dc983bc722fff7a57a26eb8c719bd6f1f3d74545503853c02a0
+anthropic,after,10,4,submitted,false,11,read_reservation,readback,d0cdb62a255ade92178de1dc45a33e353536d60834238c2cd056c5bbb107f5ec
+anthropic,after,10,5,submitted,false,11,end_call,closed,96c016994d90f5a52e627d0f6fa4d2b3aa1399d4ea3e871b4f210b582bd59cb6

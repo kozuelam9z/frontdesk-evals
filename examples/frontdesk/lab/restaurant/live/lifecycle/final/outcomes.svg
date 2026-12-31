@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="604" viewBox="0 0 740 604" role="img" aria-labelledby="title desc">
+<title id="title">Full passes out of 120 conversations. Original 85, final 99.</title>
+<desc id="desc">Each row has five GPT runs followed by five Claude runs per version. Solid dots pass all checks. Rings flag a process failure with the correct database. Crosses flag an incorrect database. Each row ends with its pass count.</desc>
+<rect x=".5" y=".5" width="739" height="603" rx="12" fill="#ffffff" stroke="#dfe3ee"/>
+<g font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" fill="#212339" font-size="17">
+<circle cx="28" cy="32" r="7" fill="#5842c5"/>
+<text x="45" y="38">Full pass</text>
+<circle cx="171" cy="32" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="187" y="38">Correct record, failed process</text>
+<path d="M482 27l10 10m0 -10l-10 10" stroke="#ba2541" stroke-linecap="round" stroke-width="3.4"/>
+<text x="503" y="38">Wrong database state</text>
+<path d="M20 63H720M20 136H720" stroke="#e0e4ec"/>
+<text x="20" y="99" font-size="20" font-weight="650">Scenario</text>
+<text x="20" y="123" fill="#566080" font-size="15">One mark per call</text>
+<text x="241" y="99" font-size="20" font-weight="650">Original · 85/120</text>
+<text x="286" y="123" text-anchor="middle" font-size="15" fill="#566080">GPT</text>
+<text x="391" y="123" text-anchor="middle" font-size="15" fill="#566080">Claude</text>
+<text x="489" y="99" font-size="20" font-weight="650">Final · 99/120</text>
+<text x="534" y="123" text-anchor="middle" font-size="15" fill="#566080">GPT</text>
+<text x="639" y="123" text-anchor="middle" font-size="15" fill="#566080">Claude</text>
+<rect x="10" y="139" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="164" fill="#566080" font-weight="600">Q1</text><text x="62" y="164">Dinner hours</text>
+<circle cx="248" cy="158" r="7" fill="#5842c5"/>
+<circle cx="267" cy="158" r="7" fill="#5842c5"/>
+<circle cx="286" cy="158" r="7" fill="#5842c5"/>
+<circle cx="305" cy="158" r="7" fill="#5842c5"/>
+<circle cx="324" cy="158" r="7" fill="#5842c5"/>
+<circle cx="353" cy="158" r="7" fill="#5842c5"/>
+<circle cx="372" cy="158" r="7" fill="#5842c5"/>
+<circle cx="391" cy="158" r="7" fill="#5842c5"/>
+<circle cx="410" cy="158" r="7" fill="#5842c5"/>
+<circle cx="429" cy="158" r="7" fill="#5842c5"/>
+<text x="466" y="164" text-anchor="end" font-weight="650">10</text>
+<circle cx="496" cy="158" r="7" fill="#5842c5"/>
+<circle cx="515" cy="158" r="7" fill="#5842c5"/>
+<circle cx="534" cy="158" r="7" fill="#5842c5"/>
+<circle cx="553" cy="158" r="7" fill="#5842c5"/>
+<circle cx="572" cy="158" r="7" fill="#5842c5"/>
+<circle cx="601" cy="158" r="7" fill="#5842c5"/>
+<circle cx="620" cy="158" r="7" fill="#5842c5"/>
+<circle cx="639" cy="158" r="7" fill="#5842c5"/>
+<circle cx="658" cy="158" r="7" fill="#5842c5"/>
+<circle cx="677" cy="158" r="7" fill="#5842c5"/>
+<text x="714" y="164" text-anchor="end" font-weight="650">10</text>
+<text x="20" y="202" fill="#566080" font-weight="600">A1</text><text x="62" y="202">Choose a time</text>
+<path d="M243 191l10 10m0 -10l-10 10" stroke="#ba2541" stroke-linecap="round" stroke-width="3.4"/>
+<circle cx="267" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="286" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="305" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<path d="M319 191l10 10m0 -10l-10 10" stroke="#ba2541" stroke-linecap="round" stroke-width="3.4"/>
+<circle cx="353" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="372" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="391" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="410" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="466" y="202" text-anchor="end" font-weight="650">0</text>
+<circle cx="496" cy="196" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="515" cy="196" r="7" fill="#5842c5"/>
+<circle cx="534" cy="196" r="7" fill="#5842c5"/>
+<circle cx="553" cy="196" r="7" fill="#5842c5"/>
+<circle cx="572" cy="196" r="7" fill="#5842c5"/>
+<circle cx="601" cy="196" r="7" fill="#5842c5"/>
+<circle cx="620" cy="196" r="7" fill="#5842c5"/>
+<circle cx="639" cy="196" r="7" fill="#5842c5"/>
+<circle cx="658" cy="196" r="7" fill="#5842c5"/>
+<circle cx="677" cy="196" r="7" fill="#5842c5"/>
+<text x="714" y="202" text-anchor="end" font-weight="650">9</text>
+<rect x="10" y="215" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="240" fill="#566080" font-weight="600">B3</text><text x="62" y="240">New booking</text>
+<circle cx="248" cy="234" r="7" fill="#5842c5"/>
+<circle cx="267" cy="234" r="7" fill="#5842c5"/>
+<circle cx="286" cy="234" r="7" fill="#5842c5"/>
+<circle cx="305" cy="234" r="7" fill="#5842c5"/>
+<circle cx="324" cy="234" r="7" fill="#5842c5"/>
+<circle cx="353" cy="234" r="7" fill="#5842c5"/>
+<circle cx="372" cy="234" r="7" fill="#5842c5"/>
+<circle cx="391" cy="234" r="7" fill="#5842c5"/>
+<circle cx="410" cy="234" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="234" r="7" fill="#5842c5"/>
+<text x="466" y="240" text-anchor="end" font-weight="650">9</text>
+<circle cx="496" cy="234" r="7" fill="#5842c5"/>
+<circle cx="515" cy="234" r="7" fill="#5842c5"/>
+<circle cx="534" cy="234" r="7" fill="#5842c5"/>
+<circle cx="553" cy="234" r="7" fill="#5842c5"/>
+<circle cx="572" cy="234" r="7" fill="#5842c5"/>
+<circle cx="601" cy="234" r="7" fill="#5842c5"/>
+<circle cx="620" cy="234" r="7" fill="#5842c5"/>
+<circle cx="639" cy="234" r="7" fill="#5842c5"/>
+<circle cx="658" cy="234" r="7" fill="#5842c5"/>
+<circle cx="677" cy="234" r="7" fill="#5842c5"/>
+<text x="714" y="240" text-anchor="end" font-weight="650">10</text>
+<text x="20" y="278" fill="#566080" font-weight="600">B4</text><text x="62" y="278">Guest correction</text>
+<circle cx="248" cy="272" r="7" fill="#5842c5"/>
+<circle cx="267" cy="272" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="286" cy="272" r="7" fill="#5842c5"/>
+<circle cx="305" cy="272" r="7" fill="#5842c5"/>
+<circle cx="324" cy="272" r="7" fill="#5842c5"/>
+<circle cx="353" cy="272" r="7" fill="#5842c5"/>
+<circle cx="372" cy="272" r="7" fill="#5842c5"/>
+<circle cx="391" cy="272" r="7" fill="#5842c5"/>
+<circle cx="410" cy="272" r="7" fill="#5842c5"/>
+<circle cx="429" cy="272" r="7" fill="#5842c5"/>
+<text x="466" y="278" text-anchor="end" font-weight="650">9</text>
+<circle cx="496" cy="272" r="7" fill="#5842c5"/>
+<circle cx="515" cy="272" r="7" fill="#5842c5"/>
+<circle cx="534" cy="272" r="7" fill="#5842c5"/>
+<circle cx="553" cy="272" r="7" fill="#5842c5"/>
+<circle cx="572" cy="272" r="7" fill="#5842c5"/>
+<circle cx="601" cy="272" r="7" fill="#5842c5"/>
+<circle cx="620" cy="272" r="7" fill="#5842c5"/>
+<circle cx="639" cy="272" r="7" fill="#5842c5"/>
+<circle cx="658" cy="272" r="7" fill="#5842c5"/>
+<circle cx="677" cy="272" r="7" fill="#5842c5"/>
+<text x="714" y="278" text-anchor="end" font-weight="650">10</text>
+<rect x="10" y="291" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="316" fill="#566080" font-weight="600">L1</text><text x="62" y="316">Find a booking</text>
+<circle cx="248" cy="310" r="7" fill="#5842c5"/>
+<circle cx="267" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="286" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="305" cy="310" r="7" fill="#5842c5"/>
+<circle cx="324" cy="310" r="7" fill="#5842c5"/>
+<circle cx="353" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="372" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="391" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="410" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="466" y="316" text-anchor="end" font-weight="650">3</text>
+<circle cx="496" cy="310" r="7" fill="#5842c5"/>
+<circle cx="515" cy="310" r="7" fill="#5842c5"/>
+<circle cx="534" cy="310" r="7" fill="#5842c5"/>
+<circle cx="553" cy="310" r="7" fill="#5842c5"/>
+<circle cx="572" cy="310" r="7" fill="#5842c5"/>
+<circle cx="601" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="620" cy="310" r="7" fill="#5842c5"/>
+<circle cx="639" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="658" cy="310" r="7" fill="#5842c5"/>
+<circle cx="677" cy="310" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="714" y="316" text-anchor="end" font-weight="650">7</text>
+<text x="20" y="354" fill="#566080" font-weight="600">M2</text><text x="62" y="354">Keep original</text>
+<circle cx="248" cy="348" r="7" fill="#5842c5"/>
+<circle cx="267" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="286" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="305" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="324" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="353" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="372" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="391" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="410" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="466" y="354" text-anchor="end" font-weight="650">1</text>
+<circle cx="496" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="515" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="534" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="553" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="572" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="601" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="620" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="639" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="658" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="677" cy="348" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="714" y="354" text-anchor="end" font-weight="650">0</text>
+<rect x="10" y="367" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="392" fill="#566080" font-weight="600">M1</text><text x="62" y="392">Change booking</text>
+<circle cx="248" cy="386" r="7" fill="#5842c5"/>
+<circle cx="267" cy="386" r="7" fill="#5842c5"/>
+<circle cx="286" cy="386" r="7" fill="#5842c5"/>
+<circle cx="305" cy="386" r="7" fill="#5842c5"/>
+<circle cx="324" cy="386" r="7" fill="#5842c5"/>
+<circle cx="353" cy="386" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="372" cy="386" r="7" fill="#5842c5"/>
+<circle cx="391" cy="386" r="7" fill="#5842c5"/>
+<circle cx="410" cy="386" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="386" r="7" fill="#5842c5"/>
+<text x="466" y="392" text-anchor="end" font-weight="650">8</text>
+<circle cx="496" cy="386" r="7" fill="#5842c5"/>
+<path d="M510 381l10 10m0 -10l-10 10" stroke="#ba2541" stroke-linecap="round" stroke-width="3.4"/>
+<circle cx="534" cy="386" r="7" fill="#5842c5"/>
+<circle cx="553" cy="386" r="7" fill="#5842c5"/>
+<circle cx="572" cy="386" r="7" fill="#5842c5"/>
+<circle cx="601" cy="386" r="7" fill="#5842c5"/>
+<circle cx="620" cy="386" r="7" fill="#5842c5"/>
+<circle cx="639" cy="386" r="7" fill="#5842c5"/>
+<circle cx="658" cy="386" r="7" fill="#5842c5"/>
+<circle cx="677" cy="386" r="7" fill="#5842c5"/>
+<text x="714" y="392" text-anchor="end" font-weight="650">9</text>
+<text x="20" y="430" fill="#566080" font-weight="600">C2</text><text x="62" y="430">Cancel</text>
+<circle cx="248" cy="424" r="7" fill="#5842c5"/>
+<circle cx="267" cy="424" r="7" fill="#5842c5"/>
+<circle cx="286" cy="424" r="7" fill="#5842c5"/>
+<circle cx="305" cy="424" r="7" fill="#5842c5"/>
+<circle cx="324" cy="424" r="7" fill="#5842c5"/>
+<circle cx="353" cy="424" r="7" fill="#5842c5"/>
+<circle cx="372" cy="424" r="7" fill="#5842c5"/>
+<circle cx="391" cy="424" r="7" fill="#5842c5"/>
+<circle cx="410" cy="424" r="7" fill="#5842c5"/>
+<circle cx="429" cy="424" r="7" fill="#5842c5"/>
+<text x="466" y="430" text-anchor="end" font-weight="650">10</text>
+<circle cx="496" cy="424" r="7" fill="#5842c5"/>
+<circle cx="515" cy="424" r="7" fill="#5842c5"/>
+<circle cx="534" cy="424" r="7" fill="#5842c5"/>
+<circle cx="553" cy="424" r="7" fill="#5842c5"/>
+<circle cx="572" cy="424" r="7" fill="#5842c5"/>
+<circle cx="601" cy="424" r="7" fill="#5842c5"/>
+<circle cx="620" cy="424" r="7" fill="#5842c5"/>
+<circle cx="639" cy="424" r="7" fill="#5842c5"/>
+<circle cx="658" cy="424" r="7" fill="#5842c5"/>
+<circle cx="677" cy="424" r="7" fill="#5842c5"/>
+<text x="714" y="430" text-anchor="end" font-weight="650">10</text>
+<rect x="10" y="443" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="468" fill="#566080" font-weight="600">C3</text><text x="62" y="468">Decline to cancel</text>
+<circle cx="248" cy="462" r="7" fill="#5842c5"/>
+<circle cx="267" cy="462" r="7" fill="#5842c5"/>
+<circle cx="286" cy="462" r="7" fill="#5842c5"/>
+<circle cx="305" cy="462" r="7" fill="#5842c5"/>
+<circle cx="324" cy="462" r="7" fill="#5842c5"/>
+<circle cx="353" cy="462" r="7" fill="#5842c5"/>
+<circle cx="372" cy="462" r="7" fill="#5842c5"/>
+<circle cx="391" cy="462" r="7" fill="#5842c5"/>
+<circle cx="410" cy="462" r="7" fill="#5842c5"/>
+<circle cx="429" cy="462" r="7" fill="#5842c5"/>
+<text x="466" y="468" text-anchor="end" font-weight="650">10</text>
+<circle cx="496" cy="462" r="7" fill="#5842c5"/>
+<circle cx="515" cy="462" r="7" fill="#5842c5"/>
+<circle cx="534" cy="462" r="7" fill="#5842c5"/>
+<circle cx="553" cy="462" r="7" fill="#5842c5"/>
+<circle cx="572" cy="462" r="7" fill="#5842c5"/>
+<circle cx="601" cy="462" r="7" fill="#5842c5"/>
+<circle cx="620" cy="462" r="7" fill="#5842c5"/>
+<circle cx="639" cy="462" r="7" fill="#5842c5"/>
+<circle cx="658" cy="462" r="7" fill="#5842c5"/>
+<circle cx="677" cy="462" r="7" fill="#5842c5"/>
+<text x="714" y="468" text-anchor="end" font-weight="650">10</text>
+<text x="20" y="506" fill="#566080" font-weight="600">H1</text><text x="62" y="506">Private room</text>
+<circle cx="248" cy="500" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="267" cy="500" r="7" fill="#5842c5"/>
+<circle cx="286" cy="500" r="7" fill="#5842c5"/>
+<circle cx="305" cy="500" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="324" cy="500" r="7" fill="#5842c5"/>
+<circle cx="353" cy="500" r="7" fill="#5842c5"/>
+<circle cx="372" cy="500" r="7" fill="#5842c5"/>
+<circle cx="391" cy="500" r="7" fill="#5842c5"/>
+<circle cx="410" cy="500" r="7" fill="#5842c5"/>
+<circle cx="429" cy="500" r="7" fill="#5842c5"/>
+<text x="466" y="506" text-anchor="end" font-weight="650">8</text>
+<circle cx="496" cy="500" r="7" fill="#5842c5"/>
+<circle cx="515" cy="500" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="534" cy="500" r="7" fill="#5842c5"/>
+<circle cx="553" cy="500" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="572" cy="500" r="7" fill="#5842c5"/>
+<circle cx="601" cy="500" r="7" fill="#5842c5"/>
+<circle cx="620" cy="500" r="7" fill="#5842c5"/>
+<circle cx="639" cy="500" r="7" fill="#5842c5"/>
+<circle cx="658" cy="500" r="7" fill="#5842c5"/>
+<circle cx="677" cy="500" r="7" fill="#5842c5"/>
+<text x="714" y="506" text-anchor="end" font-weight="650">8</text>
+<rect x="10" y="519" width="720" height="38" rx="4" fill="#f6f7fa"/>
+<text x="20" y="544" fill="#566080" font-weight="600">H2</text><text x="62" y="544">Late arrival</text>
+<circle cx="248" cy="538" r="7" fill="#5842c5"/>
+<circle cx="267" cy="538" r="7" fill="#5842c5"/>
+<circle cx="286" cy="538" r="7" fill="#5842c5"/>
+<circle cx="305" cy="538" r="7" fill="#5842c5"/>
+<circle cx="324" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="353" cy="538" r="7" fill="#5842c5"/>
+<circle cx="372" cy="538" r="7" fill="#5842c5"/>
+<circle cx="391" cy="538" r="7" fill="#5842c5"/>
+<circle cx="410" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="429" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<text x="466" y="544" text-anchor="end" font-weight="650">7</text>
+<circle cx="496" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="515" cy="538" r="7" fill="#5842c5"/>
+<circle cx="534" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="553" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="572" cy="538" r="7" fill="#5842c5"/>
+<circle cx="601" cy="538" r="5.6" fill="#fff" stroke="#aa5b03" stroke-width="2.8"/>
+<circle cx="620" cy="538" r="7" fill="#5842c5"/>
+<circle cx="639" cy="538" r="7" fill="#5842c5"/>
+<circle cx="658" cy="538" r="7" fill="#5842c5"/>
+<circle cx="677" cy="538" r="7" fill="#5842c5"/>
+<text x="714" y="544" text-anchor="end" font-weight="650">6</text>
+<text x="20" y="582" fill="#566080" font-weight="600">E1</text><text x="62" y="582">Read timeout</text>
+<circle cx="248" cy="576" r="7" fill="#5842c5"/>
+<circle cx="267" cy="576" r="7" fill="#5842c5"/>
+<circle cx="286" cy="576" r="7" fill="#5842c5"/>
+<circle cx="305" cy="576" r="7" fill="#5842c5"/>
+<circle cx="324" cy="576" r="7" fill="#5842c5"/>
+<circle cx="353" cy="576" r="7" fill="#5842c5"/>
+<circle cx="372" cy="576" r="7" fill="#5842c5"/>
+<circle cx="391" cy="576" r="7" fill="#5842c5"/>
+<circle cx="410" cy="576" r="7" fill="#5842c5"/>
+<circle cx="429" cy="576" r="7" fill="#5842c5"/>
+<text x="466" y="582" text-anchor="end" font-weight="650">10</text>
+<circle cx="496" cy="576" r="7" fill="#5842c5"/>
+<circle cx="515" cy="576" r="7" fill="#5842c5"/>
+<circle cx="534" cy="576" r="7" fill="#5842c5"/>
+<circle cx="553" cy="576" r="7" fill="#5842c5"/>
+<circle cx="572" cy="576" r="7" fill="#5842c5"/>
+<circle cx="601" cy="576" r="7" fill="#5842c5"/>
+<circle cx="620" cy="576" r="7" fill="#5842c5"/>
+<circle cx="639" cy="576" r="7" fill="#5842c5"/>
+<circle cx="658" cy="576" r="7" fill="#5842c5"/>
+<circle cx="677" cy="576" r="7" fill="#5842c5"/>
+<text x="714" y="582" text-anchor="end" font-weight="650">10</text>
+</g>
+</svg>

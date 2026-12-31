@@ -1,0 +1,7 @@
+arm,stateBeforeAction,requests,bookVisible,bookAttempts,bookCommits
+before,waiting,32,32,10,0
+before,approved,20,20,20,20
+before,submitted,40,40,0,0
+after,waiting,20,0,0,0
+after,approved,20,20,20,20
+after,submitted,40,0,0,0

@@ -1,0 +1,10 @@
+provider,case,nPerArm,bookBefore,bookAfter,approvedBefore,approvedAfter,passBefore,passAfter,databaseBefore,databaseAfter
+all,all,20,4,8,15,9,16,12,20,20
+all,B3,10,0,1,10,8,10,9,10,10
+all,E1,10,4,7,5,1,6,3,10,10
+openai,all,10,1,2,8,5,9,8,10,10
+openai,B3,5,0,0,5,4,5,5,5,5
+openai,E1,5,1,2,3,1,4,3,5,5
+anthropic,all,10,3,6,7,4,7,4,10,10
+anthropic,B3,5,0,1,5,4,5,4,5,5
+anthropic,E1,5,3,5,2,0,2,0,5,5

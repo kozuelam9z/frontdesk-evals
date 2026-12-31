@@ -1,0 +1,5 @@
+batch,conversations,responses,unpriced,openaiUSD,anthropicUSD,estimatedUSD
+Through A1 tool output,518,2461,1,1.02455880,2.62169400,3.64625280
+Lifecycle regression before,120,602,0,0.30465945,0.79903300,1.10369245
+Lifecycle regression after,120,593,0,0.31668420,0.76698600,1.08367020
+Total,758,3656,1,1.64590245,4.18771300,5.83361545

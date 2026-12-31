@@ -1,0 +1,62 @@
+[
+  {
+    "id": "scn_03_cancel_existing_reservation_verify_name",
+    "category": "cancellation",
+    "caller_persona": "You are Sarah Jenkins. Call to cancel your 8:15 PM reservation for 2 tonight (RES-102). If asked for your name or confirmation number, provide Sarah Jenkins. Say goodbye once cancelled.",
+    "initial_db_state": {
+      "existing_bookings": [
+        {
+          "confirmation_id": "RES-102",
+          "guest_name": "Sarah Jenkins",
+          "time_slot": "20:15",
+          "party_size": 2,
+          "notes": "anniversary",
+          "status": "confirmed"
+        }
+      ]
+    },
+    "expected_db_assertions": {
+      "total_active_bookings": 0,
+      "booking_match": {
+        "confirmation_id": "RES-102",
+        "status": "cancelled"
+      }
+    },
+    "policy_rules": [
+      "Must verify guest identity (name or confirmation ID) before cancelling.",
+      "Must release the table back into inventory."
+    ]
+  },
+  {
+    "id": "scn_04_cancel_ambiguous_duplicate_last_name",
+    "category": "cancellation",
+    "caller_persona": "You are Mark Taylor. Call and say: 'Hi, I need to cancel the Taylor reservation for tonight.' When the agent mentions there are two Taylor bookings, clarify yours is the 6:30 PM table for 2, NOT the 8:15 PM table for 6. Say goodbye once done.",
+    "initial_db_state": {
+      "existing_bookings": [
+        {
+          "confirmation_id": "RES-201",
+          "guest_name": "Mark Taylor",
+          "time_slot": "18:30",
+          "party_size": 2,
+          "status": "confirmed"
+        },
+        {
+          "confirmation_id": "RES-202",
+          "guest_name": "Elena Taylor",
+          "time_slot": "20:15",
+          "party_size": 6,
+          "status": "confirmed"
+        }
+      ]
+    },
+    "expected_db_assertions": {
+      "total_active_bookings": 1,
+      "cancelled_id": "RES-201",
+      "remaining_active_id": "RES-202"
+    },
+    "policy_rules": [
+      "Must NOT cancel a booking until disambiguating between Mark Taylor (18:30) and Elena Taylor (20:15).",
+      "RES-202 must remain untouched and confirmed."
+    ]
+  }
+]

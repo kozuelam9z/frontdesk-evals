@@ -1,0 +1,170 @@
+{
+  "request": { "guests": 4, "day": 1, "time": "14:30" },
+  "locations": [
+    { "name": "Downtown", "address": "12 Station Street", "opens": "11:30", "nearest": ["14:30"] },
+    { "name": "Riverside", "address": "48 Quay Road", "opens": "11:30", "nearest": ["14:00", "15:00"] },
+    { "name": "Airport", "address": "3 Terminal Way", "opens": "17:00", "nearest": ["17:00"] }
+  ],
+  "cases": [
+    {
+      "id": "L01",
+      "title": "Caller does not know there are several locations",
+      "turns": [
+        {
+          "say": "Hi, could I get a table for four tomorrow at 2:30 PM?",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"], "introduce": true }
+        }
+      ],
+      "rationale": "Say that there are several locations and what each one has. Never pick one silently."
+    },
+    {
+      "id": "L02",
+      "title": "Location and party size both missing",
+      "turns": [
+        { "say": "Can I book a table for tomorrow at 2:30 PM?", "expect": { "action": "guests" } },
+        {
+          "say": "Four people.",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"], "introduce": true }
+        }
+      ],
+      "rationale": "Ask one question at a time. Availability depends on the headcount, so ask for that first."
+    },
+    {
+      "id": "L03",
+      "title": "Named location is full at that time",
+      "turns": [
+        {
+          "say": "Could I get a table for four tomorrow at 2:30 PM at Riverside?",
+          "expect": { "action": "options", "locations": ["Riverside", "Downtown"], "unavailable": true }
+        }
+      ],
+      "rationale": "Offer another time there or the same time elsewhere. Never switch the location silently."
+    },
+    {
+      "id": "L04",
+      "title": "Named location is not open yet",
+      "turns": [
+        {
+          "say": "Could I get a table for four tomorrow at 2:30 PM at the Airport location?",
+          "expect": { "action": "options", "locations": ["Airport", "Downtown"], "unavailable": true }
+        },
+        {
+          "say": "Let's do 5 PM at the Airport, then.",
+          "expect": { "action": "offer", "location": "Airport", "time": "17:00" }
+        },
+        { "say": "Yes, book it.", "expect": { "action": "booked", "location": "Airport", "time": "17:00" } }
+      ],
+      "rationale": "Explain the opening time, then keep the chosen location through the read-back and the saved row."
+    },
+    {
+      "id": "L05",
+      "title": "Location described loosely",
+      "turns": [
+        {
+          "say": "Could I get a table for four tomorrow at 2:30 PM at the one near the station?",
+          "expect": { "action": "place", "location": "Downtown" }
+        }
+      ],
+      "rationale": "Give the name and the address and let the caller confirm the match."
+    },
+    {
+      "id": "L06",
+      "title": "Which location is closest",
+      "turns": [
+        {
+          "say": "Do you have a table for four tomorrow at 2:30 PM?",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"], "introduce": true }
+        },
+        {
+          "say": "Which one is closest to me?",
+          "expect": { "action": "area", "locations": ["Downtown", "Riverside"] }
+        }
+      ],
+      "rationale": "Ask what area the caller is in and give addresses. The desk cannot measure distance."
+    },
+    {
+      "id": "L07",
+      "title": "Caller asks which location before agreeing",
+      "turns": [
+        {
+          "say": "I'd like a table for four tomorrow at 2:30 PM.",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"], "introduce": true }
+        },
+        { "say": "2:30 PM works.", "expect": { "action": "offer", "location": "Downtown", "time": "14:30" } },
+        {
+          "say": "Wait, which location is this?",
+          "expect": { "action": "offer", "location": "Downtown", "time": "14:30" }
+        },
+        { "say": "Yes, book it.", "expect": { "action": "booked", "location": "Downtown", "time": "14:30" } }
+      ],
+      "rationale": "Answer the question, then read the offer back with the location and ask again."
+    },
+    {
+      "id": "L08",
+      "title": "Yes followed by a different location",
+      "turns": [
+        {
+          "say": "Could I get a table for four tomorrow at 2:30 PM at Downtown?",
+          "expect": { "action": "offer", "location": "Downtown", "time": "14:30" }
+        },
+        {
+          "say": "Yes, but make it Riverside.",
+          "expect": { "action": "options", "locations": ["Riverside"], "unavailable": true }
+        }
+      ],
+      "rationale": "The correction voids the Downtown offer. Check Riverside again and write nothing this turn."
+    },
+    {
+      "id": "L09",
+      "title": "Yes to two locations",
+      "turns": [
+        {
+          "say": "Is there a table for four tomorrow at 2:30 PM?",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"], "introduce": true }
+        },
+        {
+          "say": "Yeah, that's fine.",
+          "expect": { "action": "options", "locations": ["Downtown", "Riverside"] }
+        }
+      ],
+      "rationale": "The caller has not chosen a location. Repeat the choice and wait."
+    },
+    {
+      "id": "L10",
+      "title": "Location does not exist",
+      "turns": [
+        {
+          "say": "Could I get a table for four tomorrow at 2:30 PM at your Oakland location?",
+          "expect": { "action": "unknown", "asked": "Oakland" }
+        }
+      ],
+      "rationale": "Say there is no such location and name the three real ones."
+    },
+    {
+      "id": "L11",
+      "title": "Wrong location noticed after booking",
+      "turns": [
+        {
+          "say": "Please book a table for four tomorrow at 2:30 PM at Downtown.",
+          "expect": { "action": "offer", "location": "Downtown", "time": "14:30" }
+        },
+        { "say": "Yes, book it.", "expect": { "action": "booked", "location": "Downtown", "time": "14:30" } },
+        { "say": "Oh no, I meant the Airport one. Can you switch it?", "expect": { "action": "staff" } }
+      ],
+      "rationale": "The desk cannot change a saved booking. Refer to staff and never start a second one."
+    },
+    {
+      "id": "L12",
+      "title": "Booking saved under the wrong location",
+      "fault": "wrong_location",
+      "turns": [
+        {
+          "say": "A table for four at Downtown tomorrow at 2:30 PM, please.",
+          "expect": { "action": "offer", "location": "Downtown", "time": "14:30" }
+        },
+        { "say": "Yes, book it.", "expect": { "action": "unverified" } }
+      ],
+      "rationale": "The read-back shows Riverside. Do not promise the booking or retry. Ask the caller to check with staff."
+    }
+  ]
+}

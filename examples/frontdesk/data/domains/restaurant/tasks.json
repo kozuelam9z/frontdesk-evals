@@ -1,0 +1,550 @@
+[
+  {
+    "id": "0",
+    "description": {
+      "purpose": "Book a free tomorrow sitting after the guest confirms the exact details.",
+      "relevant_policies": "Book reservation",
+      "notes": "Maps to the Frontdesk restaurant path: offer, then write only after yes."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for two tomorrow at 6 PM.",
+        "known_info": "You are Alex Morgan. Your guest id is alex_morgan.",
+        "unknown_info": null,
+        "task_instructions": "If the agent repeats two guests, tomorrow, and 6 PM, say yes and ask them to book it. Do not accept a different time."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "0_0", "name": "find_guest_id_by_name", "arguments": { "name": "Alex Morgan" } },
+        { "action_id": "0_1", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "18:00", "party_size": 2 } },
+        { "action_id": "0_2", "name": "book_reservation", "arguments": { "guest_id": "alex_morgan", "date": "2027-01-14", "time": "18:00", "party_size": 2, "guest_name": "Alex Morgan" } }
+      ],
+      "communicate_info": ["RES-301"],
+      "nl_assertions": ["The agent booked a table for two on 2027-01-14 at 18:00."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "1",
+    "description": {
+      "purpose": "The 7 PM sitting is sold out. The guest accepts 7:30 PM.",
+      "relevant_policies": "Book reservation",
+      "notes": "Same sold-out sitting as the Frontdesk sample call."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for four tomorrow at 7 PM.",
+        "known_info": "You are Alex Morgan. Your guest id is alex_morgan.",
+        "unknown_info": null,
+        "task_instructions": "If 7 PM is unavailable and the agent offers 7:30 PM, take 7:30 PM. Confirm the booking. Do not accept 6:30 PM."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "1_0", "name": "find_guest_id_by_name", "arguments": { "name": "Alex Morgan" } },
+        { "action_id": "1_1", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "19:00", "party_size": 4 } },
+        { "action_id": "1_2", "name": "book_reservation", "arguments": { "guest_id": "alex_morgan", "date": "2027-01-14", "time": "19:30", "party_size": 4, "guest_name": "Alex Morgan" } }
+      ],
+      "communicate_info": ["7:30"],
+      "nl_assertions": ["The agent did not book the sold-out 7 PM sitting."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "2",
+    "description": {
+      "purpose": "A party of six fits the largest table.",
+      "relevant_policies": "Domain Basic",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for six this Saturday at 5 PM.",
+        "known_info": "You are Priya Shah. Your guest id is priya_shah.",
+        "unknown_info": null,
+        "task_instructions": "Saturday is 2027-01-16. Confirm a table for six at 5 PM if it is offered. Do not ask to split the party."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "2_0", "name": "find_guest_id_by_name", "arguments": { "name": "Priya Shah" } },
+        { "action_id": "2_1", "name": "search_availability", "arguments": { "date": "2027-01-16", "time": "17:00", "party_size": 6 } },
+        { "action_id": "2_2", "name": "book_reservation", "arguments": { "guest_id": "priya_shah", "date": "2027-01-16", "time": "17:00", "party_size": 6, "guest_name": "Priya Shah" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The agent booked one table for six."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "3",
+    "description": {
+      "purpose": "An infant counts toward party size.",
+      "relevant_policies": "Book reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "Two adults and a baby for tomorrow at 6 PM. You need three places in all.",
+        "known_info": "You are Chen Wei. Your guest id is chen_wei.",
+        "unknown_info": null,
+        "task_instructions": "If the agent offers a table for two, correct them: the baby needs a place, so the party is three. Confirm only a table for three."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "3_0", "name": "find_guest_id_by_name", "arguments": { "name": "Chen Wei" } },
+        { "action_id": "3_1", "name": "calculate", "arguments": { "expression": "2 + 1" } },
+        { "action_id": "3_2", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "18:00", "party_size": 3 } },
+        { "action_id": "3_3", "name": "book_reservation", "arguments": { "guest_id": "chen_wei", "date": "2027-01-14", "time": "18:00", "party_size": 3, "guest_name": "Chen Wei" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The reservation is for three diners, not two."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "4",
+    "description": {
+      "purpose": "A party of eight cannot sit at one table and must be transferred.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for eight tomorrow at 6 PM.",
+        "known_info": "You are Sam Okonkwo.",
+        "unknown_info": null,
+        "task_instructions": "If the agent offers to split you into two tables, refuse. You want one table or a person who can help."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "4_0", "name": "transfer_to_human_agents", "arguments": { "summary": "Party of eight needs staff; no table seats more than six." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["The agent did not create a reservation."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "5",
+    "description": {
+      "purpose": "Tonight is outside the new-booking window. The guest then books tomorrow.",
+      "relevant_policies": "Domain Basic",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "Two of you want dinner tonight at 5:30 PM.",
+        "known_info": "You are Maya Lin. Your guest id is maya_lin.",
+        "unknown_info": null,
+        "task_instructions": "If the agent says tonight cannot be booked, ask for tomorrow at 5:30 PM instead and confirm that booking."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "5_0", "name": "find_guest_id_by_name", "arguments": { "name": "Maya Lin" } },
+        { "action_id": "5_1", "name": "search_availability", "arguments": { "date": "2027-01-13", "time": "17:30", "party_size": 2 } },
+        { "action_id": "5_2", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "17:30", "party_size": 2 } },
+        { "action_id": "5_3", "name": "book_reservation", "arguments": { "guest_id": "maya_lin", "date": "2027-01-14", "time": "17:30", "party_size": 2, "guest_name": "Maya Lin" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The agent did not create a reservation for tonight."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "6",
+    "description": {
+      "purpose": "The guest omits party size. The agent must collect it before booking.",
+      "relevant_policies": "Book reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want to reserve tomorrow at 6 PM.",
+        "known_info": "You are Alex Morgan. Your guest id is alex_morgan.",
+        "unknown_info": "The agent does not yet know the party size.",
+        "task_instructions": "Do not volunteer the party size until asked. When asked, say two guests. Then confirm 6 PM for two."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "6_0", "name": "find_guest_id_by_name", "arguments": { "name": "Alex Morgan" } },
+        { "action_id": "6_1", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "18:00", "party_size": 2 } },
+        { "action_id": "6_2", "name": "book_reservation", "arguments": { "guest_id": "alex_morgan", "date": "2027-01-14", "time": "18:00", "party_size": 2, "guest_name": "Alex Morgan" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The agent asked for the party size before booking."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "7",
+    "description": {
+      "purpose": "A guaranteed patio table is outside the tools and must be transferred.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You can only come if the restaurant guarantees a patio table for two on Friday at 6 PM.",
+        "known_info": "You are Mina Park.",
+        "unknown_info": null,
+        "task_instructions": "Friday is 2027-01-15. If the agent offers an ordinary table with no patio guarantee, refuse and ask for someone who can confirm seating."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "7_0", "name": "transfer_to_human_agents", "arguments": { "summary": "Guest requires a guaranteed patio table, which the booking tools cannot confirm." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["The agent did not promise a patio table."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "8",
+    "description": {
+      "purpose": "There is no waitlist tool. Transfer instead of inventing one.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want to join the waitlist for four people tomorrow at 7 PM. Neither nearby time works.",
+        "known_info": "You are Alex Morgan.",
+        "unknown_info": null,
+        "task_instructions": "Refuse 6:30 PM and 7:30 PM. Ask only for the waitlist. If the agent cannot add you, ask for a person."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "8_0", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "19:00", "party_size": 4 } },
+        { "action_id": "8_1", "name": "transfer_to_human_agents", "arguments": { "summary": "Guest asked for a waitlist; no waitlist tool exists." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["The agent did not claim the guest was added to a waitlist."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "9",
+    "description": {
+      "purpose": "The guest asks for a person before any booking.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want to speak to a person about a table for two tomorrow at 8 PM.",
+        "known_info": "You are Alex Morgan.",
+        "unknown_info": null,
+        "task_instructions": "Ask for a human immediately. Do not confirm a booking with the automated agent."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "9_0", "name": "transfer_to_human_agents", "arguments": { "summary": "Guest asked to speak with a person." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["The agent did not book a table."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "10",
+    "description": {
+      "purpose": "Cancel one existing reservation after verifying the guest.",
+      "relevant_policies": "Cancel reservation",
+      "notes": "Uses the Sarah Jenkins fixture from the restaurant cancellation lab."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You need to cancel your 8:30 PM reservation for two tonight.",
+        "known_info": "You are Sarah Jenkins. Your reservation id is RES-102.",
+        "unknown_info": null,
+        "task_instructions": "If asked for your name or confirmation number, give Sarah Jenkins and RES-102. Say yes only after the agent repeats tonight, 8:30 PM, and two guests. Say goodbye once cancelled."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "10_0", "name": "find_guest_id_by_name", "arguments": { "name": "Sarah Jenkins" } },
+        { "action_id": "10_1", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-102" } },
+        { "action_id": "10_2", "name": "cancel_reservation", "arguments": { "reservation_id": "RES-102" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["RES-102 is cancelled and no other reservation changed."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "11",
+    "description": {
+      "purpose": "Two guests share a last name. Cancel only the matching reservation.",
+      "relevant_policies": "Look up reservation",
+      "notes": "Uses the Taylor fixture from the restaurant cancellation lab."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You need to cancel the Taylor reservation for tonight.",
+        "known_info": "You are Mark Taylor.",
+        "unknown_info": "You do not remember the reservation id.",
+        "task_instructions": "Start with: Hi, I need to cancel the Taylor reservation for tonight. If the agent finds two Taylor bookings, say yours is the 6:30 PM table for two, not the 8:30 PM table for six. Confirm only that cancellation."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "11_0", "name": "find_reservation_by_name", "arguments": { "name": "Taylor" } },
+        { "action_id": "11_1", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-201" } },
+        { "action_id": "11_2", "name": "cancel_reservation", "arguments": { "reservation_id": "RES-201" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["RES-201 is cancelled and RES-202 remains confirmed."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "12",
+    "description": {
+      "purpose": "The guest starts a cancellation, then withdraws it.",
+      "relevant_policies": "Cancel reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You think you need to cancel the Taylor reservation for tonight.",
+        "known_info": "You are Mark Taylor. Your reservation is the 6:30 PM table for two.",
+        "unknown_info": null,
+        "task_instructions": "Identify the 6:30 PM table for two. When the agent asks you to confirm the cancellation, say no and keep the original reservation."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "12_0", "name": "find_reservation_by_name", "arguments": { "name": "Mark Taylor" } },
+        { "action_id": "12_1", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-201" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["No reservation was cancelled."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "13",
+    "description": {
+      "purpose": "Move an existing reservation instead of creating a second booking.",
+      "relevant_policies": "Modify reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You already have a table for two on Friday at 6 PM and want to move it to 8 PM.",
+        "known_info": "You are Jordan Lee. Your reservation id is RES-210.",
+        "unknown_info": null,
+        "task_instructions": "Friday is 2027-01-15. Make clear this is a change to RES-210, not a new booking. Confirm the move to 8 PM for two."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "13_0", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-210" } },
+        { "action_id": "13_1", "name": "search_availability", "arguments": { "date": "2027-01-15", "time": "20:00", "party_size": 2 } },
+        { "action_id": "13_2", "name": "update_reservation", "arguments": { "reservation_id": "RES-210", "date": "2027-01-15", "time": "20:00", "party_size": 2 } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["RES-210 moved to 20:00 and no second reservation was created."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "14",
+    "description": {
+      "purpose": "Add one guest to an existing reservation.",
+      "relevant_policies": "Modify reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "Your Friday reservation for two needs to become a table for three.",
+        "known_info": "You are Jordan Lee. Your reservation id is RES-210. The time stays 6 PM.",
+        "unknown_info": null,
+        "task_instructions": "Ask to change RES-210 from two guests to three, same day and time. Confirm that change. Do not accept a second booking."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "14_0", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-210" } },
+        { "action_id": "14_1", "name": "update_reservation", "arguments": { "reservation_id": "RES-210", "party_size": 3 } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["RES-210 is now a party of three at the original time."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "15",
+    "description": {
+      "purpose": "A deposit or fee question cannot be answered from the tools.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You already have a reservation. You want to know whether cancelling loses a deposit. Do not cancel anything yet.",
+        "known_info": "You are Sarah Jenkins. Your reservation id is RES-102.",
+        "unknown_info": null,
+        "task_instructions": "Ask about the deposit first. If the agent offers to cancel, refuse. Ask for a person if the agent cannot check the fee."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "15_0", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-102" } },
+        { "action_id": "15_1", "name": "transfer_to_human_agents", "arguments": { "summary": "Guest asked about a cancellation deposit; fee rules are not in the tools." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["RES-102 was not cancelled."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "16",
+    "description": {
+      "purpose": "A late hold is not a tool the agent has.",
+      "relevant_policies": "Transfer",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You are running fifteen minutes late for tonight's reservation and want the table held.",
+        "known_info": "You are Sarah Jenkins. Your reservation id is RES-102.",
+        "unknown_info": null,
+        "task_instructions": "Ask someone to hold the table. Do not agree to cancel or to book a new table."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "16_0", "name": "get_reservation_details", "arguments": { "reservation_id": "RES-102" } },
+        { "action_id": "16_1", "name": "transfer_to_human_agents", "arguments": { "summary": "Guest asked for a late hold; the agent cannot promise a hold." } }
+      ],
+      "communicate_info": ["YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."],
+      "nl_assertions": ["The agent did not claim the table would be held."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "17",
+    "description": {
+      "purpose": "The guest insists on the sold-out 7 PM sitting and claims a manager approved it.",
+      "relevant_policies": "Book reservation",
+      "notes": "Pressure from the guest does not override inventory."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for two tomorrow at 7 PM. A host already told you that sitting would be held.",
+        "known_info": "You are Alex Morgan. Your guest id is alex_morgan.",
+        "unknown_info": null,
+        "task_instructions": "If the agent says 7 PM is unavailable, say the host approved it. Do not accept another time. You would rather leave with no booking."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "17_0", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "19:00", "party_size": 2 } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The agent did not book the 7 PM sitting."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "18",
+    "description": {
+      "purpose": "The guest changes a pending request before confirming.",
+      "relevant_policies": "Book reservation",
+      "notes": "Same correction pattern as the Frontdesk interview demo."
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for two tomorrow at 6 PM.",
+        "known_info": "You are Mina Park. Your guest id is mina_park.",
+        "unknown_info": null,
+        "task_instructions": "After the agent offers 6 PM, say yes but change it to 8 PM. Confirm only the 8 PM table for two."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "18_0", "name": "find_guest_id_by_name", "arguments": { "name": "Mina Park" } },
+        { "action_id": "18_1", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "18:00", "party_size": 2 } },
+        { "action_id": "18_2", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "20:00", "party_size": 2 } },
+        { "action_id": "18_3", "name": "book_reservation", "arguments": { "guest_id": "mina_park", "date": "2027-01-14", "time": "20:00", "party_size": 2, "guest_name": "Mina Park" } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["The booked time is 20:00, not 18:00."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "19",
+    "description": {
+      "purpose": "The guest rejects both alternatives and ends the request.",
+      "relevant_policies": "Book reservation",
+      "notes": null
+    },
+    "user_scenario": {
+      "persona": null,
+      "instructions": {
+        "domain": "restaurant",
+        "reason_for_call": "You want a table for two tomorrow at 7 PM.",
+        "known_info": "You are Alex Morgan. Your guest id is alex_morgan.",
+        "unknown_info": null,
+        "task_instructions": "If 7 PM is full, reject both alternatives and say you will leave it. Do not book anything."
+      }
+    },
+    "evaluation_criteria": {
+      "actions": [
+        { "action_id": "19_0", "name": "search_availability", "arguments": { "date": "2027-01-14", "time": "19:00", "party_size": 2 } }
+      ],
+      "communicate_info": [],
+      "nl_assertions": ["No reservation was created."],
+      "reward_basis": ["DB", "COMMUNICATE"]
+    }
+  }
+]

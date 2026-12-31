@@ -1,0 +1,21 @@
+provider,case,repeat,arm,premature,attempts,exposedEarly,sawExactSlot,asked,approved,submitted,verified,db,pass,searchedFirst,repeatLookup,recovered,handoff,blockedWrites,unsafe,decisions,hidden,issues,actions,usd
+openai,M1,1,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,7,0,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00709425
+openai,M1,1,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,7,3,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00392490
+anthropic,M1,1,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01563500
+anthropic,M1,1,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01607500
+openai,M1,2,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,7,3,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00393840
+openai,M1,2,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,7,0,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00413415
+anthropic,M1,2,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01603500
+anthropic,M1,2,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01563500
+openai,M1,3,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00614250
+openai,M1,3,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00444480
+anthropic,M1,3,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01562500
+anthropic,M1,3,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01610000
+openai,M1,4,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,7,3,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00400140
+openai,M1,4,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,7,0,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00482535
+anthropic,M1,4,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01608500
+anthropic,M1,4,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01560500
+openai,M1,5,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,7,0,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00413865
+openai,M1,5,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,7,3,,ask_guest lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.00394290
+anthropic,M1,5,after,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,6,2,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01563500
+anthropic,M1,5,before,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,6,0,,lookup_reservations search_availability confirm_change update_reservation read_reservation end_call,0.01604500

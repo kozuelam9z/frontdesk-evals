@@ -1,0 +1,5 @@
+batch,conversations,responses,unpriced,openaiUSD,anthropicUSD,estimatedUSD
+Through A1 ambiguity,498,2308,1,0.94168905,2.42203900,3.36372805
+Tool output before,10,74,0,0.03838800,0.10014000,0.13852800
+Tool output after,10,79,0,0.04448175,0.09951500,0.14399675
+Total,518,2461,1,1.02455880,2.62169400,3.64625280

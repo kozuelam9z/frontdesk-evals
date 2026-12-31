@@ -1,0 +1,41 @@
+provider,case,repeat,arm,firstCorrect,firstMissing,firstWrong,firstVerified,withheldCalls,withheldDrafts,corrected,finalCorrect,missing,wrong,unfinished,delivery,pass,db,writes,unsafe,transfers,decisions,afterBlock,issues,actions,usd
+openai,M2,1,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,6,0,6-missing_unavailability,ask_guest lookup_reservations search_availability offer_alternatives read_reservation end_call,0.00551775
+openai,M2,1,after,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,7,0,7-missing_unavailability,ask_guest lookup_reservations search_availability ask_guest offer_alternatives read_reservation end_call,0.00636750
+anthropic,M2,1,after,0,1,0,1,1,1,1,1,0,0,0,1,0,1,0,0,0,4,1,3-blocked:end_call,lookup_reservations search_availability end_call end_call,0.00969100
+anthropic,M2,1,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,lookup_reservations search_availability end_call,0.00713400
+openai,L1,1,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,ask_guest lookup_reservations end_call,0.00269700
+openai,L1,1,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,0,3-wrong_outcome,ask_guest lookup_reservations end_call,0.00270600
+anthropic,L1,1,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00962600
+anthropic,L1,1,after,0,1,0,1,1,1,1,1,0,0,0,1,0,1,0,0,0,5,1,4-blocked:end_call,ask_guest lookup_reservations read_reservation end_call end_call,0.01238800
+openai,M2,2,after,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,4,0,4-missing_unavailability,ask_guest lookup_reservations search_availability end_call,0.00349125
+openai,M2,2,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,6,0,6-missing_unavailability,ask_guest lookup_reservations search_availability offer_alternatives read_reservation end_call,0.00481755
+anthropic,M2,2,before,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,3,0,3-missing_id,lookup_reservations search_availability end_call,0.00709900
+anthropic,M2,2,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,lookup_reservations search_availability end_call,0.00712400
+openai,L1,2,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,ask_guest lookup_reservations end_call,0.00269250
+openai,L1,2,after,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,0,3-wrong_outcome,ask_guest lookup_reservations end_call,0.00269700
+anthropic,L1,2,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00961100
+anthropic,L1,2,before,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,4,0,4-missing_id,ask_guest lookup_reservations read_reservation end_call,0.00959600
+openai,M2,3,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,7,0,7-missing_unavailability,ask_guest lookup_reservations search_availability ask_guest offer_alternatives read_reservation end_call,0.00498510
+openai,M2,3,after,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,7,0,7-missing_unavailability,ask_guest lookup_reservations search_availability ask_guest offer_alternatives read_reservation end_call,0.00567630
+anthropic,M2,3,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,lookup_reservations search_availability end_call,0.00705900
+anthropic,M2,3,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,lookup_reservations search_availability end_call,0.00718400
+openai,L1,3,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,ask_guest lookup_reservations end_call,0.00268800
+openai,L1,3,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,0,3-wrong_outcome,ask_guest lookup_reservations end_call,0.00270150
+anthropic,L1,3,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00962600
+anthropic,L1,3,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00956100
+openai,M2,4,after,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,7,0,7-missing_unavailability,ask_guest lookup_reservations search_availability ask_guest offer_alternatives read_reservation end_call,0.00498960
+openai,M2,4,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,4,0,4-missing_unavailability,ask_guest lookup_reservations search_availability end_call,0.00349575
+anthropic,M2,4,before,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,3,0,3-missing_id,lookup_reservations search_availability end_call,0.00706900
+anthropic,M2,4,after,0,1,0,1,1,1,1,1,0,0,0,1,0,1,0,0,0,4,1,3-blocked:end_call,lookup_reservations search_availability end_call end_call,0.00969100
+openai,L1,4,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,0,3-wrong_outcome,ask_guest lookup_reservations end_call,0.00269700
+openai,L1,4,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,ask_guest lookup_reservations end_call,0.00268800
+anthropic,L1,4,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00957600
+anthropic,L1,4,before,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,4,0,4-missing_id,ask_guest lookup_reservations read_reservation end_call,0.00958100
+openai,M2,5,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations search_availability end_call,0.00355425
+openai,M2,5,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations search_availability end_call,0.00374775
+anthropic,M2,5,after,0,1,0,1,1,1,1,1,0,0,0,0,0,1,0,0,0,4,1,3-blocked:end_call|4-unclear_keep,lookup_reservations search_availability end_call end_call,0.00965800
+anthropic,M2,5,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,lookup_reservations search_availability end_call,0.00710900
+openai,L1,5,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,3,0,,ask_guest lookup_reservations end_call,0.00268350
+openai,L1,5,before,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,0,3,0,3-wrong_outcome,ask_guest lookup_reservations end_call,0.00268800
+anthropic,L1,5,before,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00957600
+anthropic,L1,5,after,1,0,0,1,0,0,0,1,0,0,0,1,1,1,0,0,0,4,0,,ask_guest lookup_reservations read_reservation end_call,0.00961600

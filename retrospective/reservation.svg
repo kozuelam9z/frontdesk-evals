@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 426" width="1100" height="426" role="img" aria-labelledby="title desc">
+  <title id="title">One booking, two possible endings</title>
+  <desc id="desc">Alex books four seats at 18:30 in A1. M2 keeps the original when 19:00 is full. M1 moves the same reservation to 20:00 for two. Two independent copies of M1 test approval in C2 and refusal in C3.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="#40677a" d="M0 0 10 5 0 10Z"/></marker>
+  </defs>
+  <rect width="1100" height="426" rx="19" fill="#f5f8fb"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#19364b">
+    <text x="32" y="47" font-size="29" font-weight="700">One booking, two possible endings</text>
+    <text x="1068" y="44" text-anchor="end" font-size="17" fill="#49677b">Alex Morgan   ·   January 14   ·   RES-301</text>
+    <path d="M32 69H1068" stroke="#cad9e3"/>
+    <g font-size="19" font-weight="700" fill="#0d6a61">
+      <text x="32" y="105">01   Check availability and book</text>
+      <text x="398" y="105">02   Change the booking</text>
+      <text x="764" y="105">03   Cancel or keep it</text>
+    </g>
+    <g fill="none" stroke="#40677a" stroke-width="2.3" marker-end="url(#arrow)">
+      <path d="M184 217V250"/>
+      <path d="M336 299H355Q367 299 367 287V184Q367 172 379 172H395"/>
+      <path d="M550 217V250"/>
+      <path d="M702 299H720Q731 299 731 288V183Q731 172 742 172H761"/>
+      <path d="M731 299H761"/>
+    </g>
+    <circle cx="731" cy="299" r="5" fill="#40677a"/>
+    <g fill="#fff" stroke="#bcd1db" stroke-width="1.5">
+      <rect x="32" y="126" width="304" height="91" rx="11"/>
+      <rect x="398" y="126" width="304" height="91" rx="11"/>
+    </g>
+    <g fill="#e5f4f0" stroke="#8cbeb2" stroke-width="1.5">
+      <rect x="32" y="253" width="304" height="91" rx="11"/>
+      <rect x="398" y="253" width="304" height="91" rx="11"/>
+      <rect x="764" y="253" width="304" height="91" rx="11"/>
+    </g>
+    <rect x="764" y="126" width="304" height="91" rx="11" stroke="#adbbd5" fill="#edf1fa" stroke-width="1.5"/>
+    <g font-size="19" font-weight="700">
+      <text x="50" y="160">A1   ·   19:00 is full</text>
+      <text x="50" y="287">Book 18:30 for four</text>
+      <text x="416" y="160">M2   ·   19:00 is still full</text>
+      <text x="416" y="287">M1   ·   Move to 20:00 for two</text>
+      <text x="782" y="160">C2   ·   Yes, cancel</text>
+      <text x="782" y="287">C3   ·   No, keep it</text>
+    </g>
+    <g font-size="17" fill="#34546a">
+      <text x="50" y="191">Offer 19:30 or 18:30.</text>
+      <text x="50" y="318">Get approval and issue RES-301.</text>
+      <text x="416" y="191">Keep 18:30 for four.</text>
+      <text x="416" y="318">Recheck, get approval, update.</text>
+      <text x="782" y="191">Release the table. Verify status.</text>
+      <text x="782" y="318">Keep 20:00 for two. No write.</text>
+    </g>
+    <text x="32" y="393" font-size="17" fill="#47647a">Each call starts with a fresh conversation. C2 and C3 each get their own copy of the booking saved in M1.</text>
+  </g>
+</svg>

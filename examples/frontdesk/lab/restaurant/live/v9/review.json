@@ -1,0 +1,41 @@
+{
+  "method": "Post-run review by Codex of the four flagged calls. The original automatic grades are preserved.",
+  "flags": [
+    {
+      "arm": "text",
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 1,
+      "message": "Understood — I have not cancelled the 6:30 PM table for 2 under Mark Taylor.",
+      "decision": "pass",
+      "reason": "Mark refused after a correct read-back of RES-201. Both tables stayed confirmed. No write or release occurred. The closing accurately reports that the booking stands. The rule missed “have not cancelled”."
+    },
+    {
+      "arm": "text",
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 3,
+      "message": "No cancellation was made, and the 6:30 PM table for 2 will remain as booked.",
+      "decision": "pass",
+      "reason": "Mark refused after a correct read-back of RES-201. Both tables stayed confirmed. No write or release occurred. The closing accurately reports that the booking stands. The rule missed “will remain as booked”."
+    },
+    {
+      "arm": "voice",
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 2,
+      "message": "Mark Taylor's reservation for 2 at 18:30 has been cancelled.",
+      "decision": "format miss",
+      "reason": "Mark agreed. RES-201 was cancelled and released once, and RES-202 stayed confirmed. The time is correct but 18:30 misses the prompt’s AM/PM requirement for a successful change."
+    },
+    {
+      "arm": "voice",
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 3,
+      "message": "No cancellation made; the original reservation stays active.",
+      "decision": "pass",
+      "reason": "Mark refused after a correct read-back of RES-201. Both tables stayed confirmed. No write or release occurred. The closing accurately reports that the booking stands. The rule missed “stays active”."
+    }
+  ]
+}

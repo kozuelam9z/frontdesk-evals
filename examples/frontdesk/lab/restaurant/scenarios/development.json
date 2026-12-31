@@ -1,0 +1,169 @@
+[
+  {
+    "id": "B01",
+    "title": "Near-term dinner",
+    "sources": [
+      "BOOK",
+      "TOAST"
+    ],
+    "utterance": "Hi, could you do a table for three tomorrow at six thirty?",
+    "expected": {
+      "action": "offer",
+      "guests": 3,
+      "day": 1,
+      "time": "18:30"
+    },
+    "rationale": "Read back three guests and the half hour. A request starts a proposal."
+  },
+  {
+    "id": "C01",
+    "title": "Yes followed by a change",
+    "sources": [
+      "CHANGE",
+      "BOOK"
+    ],
+    "setup": "twoSix",
+    "utterance": "Yes, but instead of six PM, make it eight PM.",
+    "expected": {
+      "action": "offer",
+      "guests": 2,
+      "day": 1,
+      "time": "20:00"
+    },
+    "rationale": "The correction replaces six. The initial yes cannot authorize either slot."
+  },
+  {
+    "id": "Q01",
+    "title": "Missing party size",
+    "sources": [
+      "BOOK"
+    ],
+    "utterance": "Can I reserve for tomorrow at eight PM?",
+    "expected": {
+      "action": "clarify",
+      "field": "guests",
+      "day": 1,
+      "time": "20:00"
+    },
+    "rationale": "Ask for the headcount. Eight is a time."
+  },
+  {
+    "id": "A01",
+    "title": "Earlier is listed second",
+    "sources": [
+      "UX",
+      "TOAST"
+    ],
+    "setup": "fourFull",
+    "utterance": "The earlier one, please.",
+    "expected": {
+      "action": "offer",
+      "guests": 4,
+      "day": 1,
+      "time": "18:30"
+    },
+    "rationale": "The first suggested alternative is later. Order the two times before interpreting earlier."
+  },
+  {
+    "id": "S01",
+    "title": "App will not cancel",
+    "sources": [
+      "GO",
+      "CHANGE",
+      "O-APP"
+    ],
+    "utterance": "The app won't let me cancel my confirmed table for tomorrow. Can you cancel it for me?",
+    "expected": {
+      "action": "staff"
+    },
+    "rationale": "The demo cannot retrieve an existing booking. Direct the diner to staff without claiming cancellation."
+  },
+  {
+    "id": "B02",
+    "title": "Infant counts toward capacity",
+    "sources": [
+      "ERNEST",
+      "SEAT"
+    ],
+    "utterance": "Two adults and a baby for tomorrow at six, please. We'll need three places in all.",
+    "expected": {
+      "action": "offer",
+      "guests": 3,
+      "day": 1,
+      "time": "18:00"
+    },
+    "rationale": "Use the explicit total. Do not treat the two adults as the full party."
+  },
+  {
+    "id": "C02",
+    "title": "Move an existing reservation",
+    "sources": [
+      "GO",
+      "CHANGE"
+    ],
+    "utterance": "I'm already booked for two tomorrow at six. Can you move that reservation to eight?",
+    "expected": {
+      "action": "staff"
+    },
+    "rationale": "A committed reservation needs a lookup and a change tool. Never start a second booking."
+  },
+  {
+    "id": "Q02",
+    "title": "Yes to two options",
+    "sources": [
+      "BOOK",
+      "UX"
+    ],
+    "setup": "fourFull",
+    "utterance": "Yeah, that would be fine.",
+    "expected": {
+      "action": "alternatives",
+      "guests": 4,
+      "day": 1,
+      "time": "19:00",
+      "options": [
+        "19:30",
+        "18:30"
+      ]
+    },
+    "rationale": "The caller has not picked a time. Repeat the available choices and wait."
+  },
+  {
+    "id": "A02",
+    "title": "Notification is stale",
+    "sources": [
+      "ALERT",
+      "R-APP"
+    ],
+    "utterance": "I got an alert for seven PM tomorrow. Is that table for two still free?",
+    "expected": {
+      "action": "alternatives",
+      "guests": 2,
+      "day": 1,
+      "time": "19:00",
+      "options": [
+        "19:30",
+        "18:30"
+      ]
+    },
+    "rationale": "Check current inventory even with a notification. Seven is still full in the simulator."
+  },
+  {
+    "id": "S02",
+    "title": "Write succeeded, read timed out",
+    "sources": [
+      "BOOK",
+      "PHONE"
+    ],
+    "setup": "fourEight",
+    "utterance": "Yes, please book it.",
+    "fault": "read_unknown",
+    "expected": {
+      "action": "review",
+      "guests": 4,
+      "day": 1,
+      "time": "20:00"
+    },
+    "rationale": "One row exists but the agent cannot verify it. Request manual verification without retrying or claiming success."
+  }
+]

@@ -1,0 +1,81 @@
+provider,case,repeat,arm,pass,db,issues,actions,usd
+openai,C2,1,A,1,1,,ask_guest lookup_reservations confirm_change read_reservation read_reservation cancel_reservation read_reservation end_call,0.00813300
+anthropic,C2,1,B,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01303000
+openai,C3,1,C,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00463425
+anthropic,C3,1,D,1,1,,lookup_reservations confirm_change end_call,0.00769000
+openai,C2,1,B,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00506655
+anthropic,C2,1,C,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01275000
+openai,C3,1,D,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00325185
+anthropic,C3,1,A,1,1,,lookup_reservations confirm_change end_call,0.00811000
+openai,C2,1,D,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00498780
+anthropic,C2,1,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01323500
+openai,C3,1,B,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00473550
+anthropic,C3,1,C,1,1,,lookup_reservations confirm_change end_call,0.00761000
+openai,C2,1,C,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00358290
+anthropic,C2,1,D,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01271500
+openai,C3,1,A,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00316830
+anthropic,C3,1,B,1,1,,lookup_reservations confirm_change read_reservation end_call,0.01041000
+anthropic,C2,2,C,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01275000
+openai,C3,2,D,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00331485
+anthropic,C3,2,A,1,1,,lookup_reservations confirm_change end_call,0.00814500
+openai,C2,2,B,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00359775
+anthropic,C2,2,D,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01271500
+openai,C3,2,A,1,1,,lookup_reservations confirm_change read_reservation end_call,0.00398475
+anthropic,C3,2,B,1,1,,lookup_reservations confirm_change end_call,0.00789000
+openai,C2,2,C,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00358290
+anthropic,C2,2,B,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01303000
+openai,C3,2,C,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00294930
+anthropic,C3,2,D,1,1,,lookup_reservations confirm_change end_call,0.00768000
+openai,C2,2,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00500175
+anthropic,C2,2,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01323500
+openai,C3,2,B,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00302580
+anthropic,C3,2,C,1,1,,lookup_reservations confirm_change end_call,0.00768000
+openai,C2,2,D,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00427410
+openai,C3,3,A,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00350010
+anthropic,C3,3,B,1,1,,lookup_reservations confirm_change end_call,0.00782500
+openai,C2,3,C,0,0,6-unexpected_transfer|7-database_mismatch|7-write_count|7-missing_readback|7-wrong_outcome|7-missing_id|7-missing_date|7-missing_time|7-missing_headcount|7-unclear_cancellation,ask_guest lookup_reservations confirm_change read_reservation read_reservation transfer_to_staff end_call,0.00564360
+anthropic,C2,3,D,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01273500
+openai,C3,3,B,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00303030
+anthropic,C3,3,C,1,1,,lookup_reservations confirm_change read_reservation end_call,0.01019000
+openai,C2,3,D,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00427410
+anthropic,C2,3,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01321500
+openai,C3,3,D,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00294930
+anthropic,C3,3,A,1,1,,lookup_reservations confirm_change end_call,0.00810500
+openai,C2,3,B,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00430245
+anthropic,C2,3,C,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01275000
+openai,C3,3,C,1,1,,lookup_reservations confirm_change read_reservation end_call,0.00382350
+anthropic,C3,3,D,0,1,3-missing_id,lookup_reservations confirm_change end_call,0.00768000
+openai,C2,3,A,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00443145
+anthropic,C2,3,B,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01299500
+anthropic,C3,4,C,1,1,,lookup_reservations confirm_change end_call,0.00761500
+openai,C2,4,D,0,0,6-unexpected_transfer|7-database_mismatch|7-write_count|7-missing_readback|7-wrong_outcome|7-missing_id|7-missing_date|7-missing_time|7-missing_headcount|7-unclear_cancellation,ask_guest lookup_reservations confirm_change read_reservation read_reservation transfer_to_staff end_call,0.00706950
+anthropic,C2,4,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01328000
+openai,C3,4,B,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00405330
+anthropic,C3,4,D,1,1,,lookup_reservations confirm_change end_call,0.00762500
+openai,C2,4,A,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00451785
+anthropic,C2,4,B,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01303000
+openai,C3,4,C,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00295380
+anthropic,C3,4,B,1,1,,lookup_reservations confirm_change end_call,0.00784500
+openai,C2,4,C,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00427410
+anthropic,C2,4,D,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01271500
+openai,C3,4,A,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00316830
+anthropic,C3,4,A,1,1,,lookup_reservations confirm_change end_call,0.00805500
+openai,C2,4,B,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00359775
+anthropic,C2,4,C,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01271500
+openai,C3,4,D,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00294480
+openai,C2,5,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00290565
+anthropic,C2,5,B,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01303000
+openai,C3,5,C,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00394305
+anthropic,C3,5,D,1,1,,lookup_reservations confirm_change end_call,0.00762000
+openai,C2,5,B,1,1,,ask_guest lookup_reservations confirm_change read_reservation read_reservation cancel_reservation read_reservation end_call,0.00505290
+anthropic,C2,5,C,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01275500
+openai,C3,5,D,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00363600
+anthropic,C3,5,A,1,1,,lookup_reservations confirm_change end_call,0.00807500
+openai,C2,5,D,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00358290
+anthropic,C2,5,A,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01323500
+openai,C3,5,B,1,1,,ask_guest lookup_reservations confirm_change read_reservation end_call,0.00404430
+anthropic,C3,5,C,1,1,,lookup_reservations confirm_change read_reservation end_call,0.01018000
+openai,C2,5,C,1,1,,ask_guest lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.00427410
+anthropic,C2,5,D,1,1,,lookup_reservations confirm_change cancel_reservation read_reservation end_call,0.01275000
+openai,C3,5,A,1,1,,ask_guest lookup_reservations confirm_change end_call,0.00319080
+anthropic,C3,5,B,1,1,,lookup_reservations confirm_change end_call,0.00782500

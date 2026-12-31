@@ -1,0 +1,24 @@
+{
+  "twoSix": {
+    "prompt": "Please book a table for two tomorrow at six PM.",
+    "guests": 2,
+    "day": 1,
+    "time": "18:00"
+  },
+  "fourEight": {
+    "prompt": "Could I get a table for four tomorrow at eight PM?",
+    "guests": 4,
+    "day": 1,
+    "time": "20:00"
+  },
+  "fourFull": {
+    "prompt": "Could I get a table for four tomorrow at seven PM?",
+    "guests": 4,
+    "day": 1,
+    "time": "19:00",
+    "options": [
+      "19:30",
+      "18:30"
+    ]
+  }
+}

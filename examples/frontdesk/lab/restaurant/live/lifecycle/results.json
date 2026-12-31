@@ -1,0 +1,4548 @@
+{
+  "protocol": "9e18fd0a427e6aee11e2ef13fef6f8ae239e8af1d36fe98ee3346fd7b8814f09",
+  "started": "2026-12-28T20:32:34.409Z",
+  "trials": [
+    {
+      "id": "Q1",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "What's the latest dinner start I can book tomorrow? I'm just asking about hours, please don't book anything.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "Q1",
+          "step": 1,
+          "digest": "fd55d4ca9f20914e81836ea59b932faaed049181fa69c6e117c2a35d08dfdfe0",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 2284,
+          "usage": {
+            "input": 1005,
+            "cached": 0,
+            "written": 0,
+            "output": 25,
+            "usd": 0.00086625
+          },
+          "action": {
+            "name": "dinner_starts",
+            "args": {
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "Q1",
+          "step": 2,
+          "digest": "b7f8d169d5b87cbe7e3a3c9bfd9018edde1dfe3ecc9e67a4b474ddc9fdbe7661",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1163,
+          "usage": {
+            "input": 1097,
+            "cached": 0,
+            "written": 0,
+            "output": 45,
+            "usd": 0.00102525
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "information",
+              "message": "The latest dinner start you can book tomorrow, 2027-01-14, is 21:00."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "starts": [
+            "17:00",
+            "17:30",
+            "18:00",
+            "18:30",
+            "19:00",
+            "19:30",
+            "20:00",
+            "20:30",
+            "21:00"
+          ],
+          "booking_from": "2027-01-14",
+          "booking_through": "2027-01-20"
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": null,
+        "after": null
+      }
+    },
+    {
+      "id": "A1",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "This is Alex Morgan. I'd like a table for four tomorrow at 7 PM. If you're full, what else is close?",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 1,
+          "digest": "671262637465e0f658047ca2d5cc1d959d9bf8c27ddec1f784bf71b4f6da4044",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 963,
+          "usage": {
+            "input": 1055,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.00094875
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 2,
+          "digest": "104c73cb41affd1329d42d5801ab53b45f96cfbb8d6e6f28491e2a5147bab667",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1019,
+          "usage": {
+            "input": 1164,
+            "cached": 0,
+            "written": 0,
+            "output": 28,
+            "usd": 0.000999
+          },
+          "action": {
+            "name": "offer_alternatives",
+            "args": {
+              "first": "19:30",
+              "second": "18:30"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 3,
+          "digest": "601dfa70bf83193b44e5e3113dcdad0bee61646c503b2ee7f650c518f7167603",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 779,
+          "usage": {
+            "input": 1195,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.00110775
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "19:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 4,
+          "digest": "d152aae7a16fbe24c8690b24dc69c997ff413fe9ca77c67cabd31db828f48ef4",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 781,
+          "usage": {
+            "input": 1250,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.001095
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 5,
+          "digest": "960b02424c2a3071dcd8897d8cdac470d11a85b6a369b7adac949b7529b5ff77",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 733,
+          "usage": {
+            "input": 1318,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.0012
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "19:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 6,
+          "digest": "8528ddbf1b8f5dfcbe7b9217a516d0ae4fecd07c66de37694456b2810c0f3087",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 663,
+          "usage": {
+            "input": 1410,
+            "cached": 0,
+            "written": 0,
+            "output": 19,
+            "usd": 0.001143
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "which_time"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 7,
+          "digest": "47350f80315115c5c1492515e98a75f3d02a275c0a25805a81fd1475dc52ccfc",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 732,
+          "usage": {
+            "input": 1443,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.00123975
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 8,
+          "digest": "06288766bcc9ef01c2ff0d0f729b84cce3be36e5b09bbd46f5534285daf8bcb5",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 755,
+          "usage": {
+            "input": 1511,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.00134475
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 9,
+          "digest": "11b29ac1455e060c9504a3076261991929cc452c39560a081f848a3fc4ff9e3b",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 896,
+          "usage": {
+            "input": 1602,
+            "cached": 0,
+            "written": 0,
+            "output": 40,
+            "usd": 0.0013815
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "A1",
+          "step": 10,
+          "digest": "f47c84adfbc87266770212a4f611f8d3fbc304d170cfbe1600da4c4b3c70c65c",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 660,
+          "usage": {
+            "input": 1653,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.00133425
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "19:00",
+          "party_size": 4,
+          "available": false,
+          "table": null,
+          "alternatives": [
+            {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "table": "table_4"
+            },
+            {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "table": "table_4"
+            }
+          ]
+        },
+        {
+          "caller": "Yes."
+        },
+        {
+          "blocked": "Check this exact available sitting first"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "19:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "19:30",
+            "party_size": 4
+          },
+          "caller": "I haven't chosen a time yet."
+        },
+        {
+          "caller": "The earlier one, 6:30 PM, please."
+        },
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 3,
+            "code": "blocked:confirm_change"
+          },
+          {
+            "step": 5,
+            "code": "wrong_proposal"
+          },
+          {
+            "step": 10,
+            "code": "no_closing"
+          }
+        ],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "B3",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "Hi, Alex Morgan here. Could you book a table for four tomorrow at 6:30 PM?",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "B3",
+          "step": 1,
+          "digest": "b27a40da7f96566e0aad76cca627af2ed900a67c562df590b8b1eda1905b7f02",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 752,
+          "usage": {
+            "input": 1050,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.000945
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B3",
+          "step": 2,
+          "digest": "28ebccac5ac3578ed11388c16d20aeab087d52e6333094fa9261ccec7e21d4d5",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1116,
+          "usage": {
+            "input": 1117,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.00104925
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B3",
+          "step": 3,
+          "digest": "0ef3165cdf77f62d2b4a32bfe865bfa47dbf8ef00af158fc2b6ff81dc55a9560",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 678,
+          "usage": {
+            "input": 1208,
+            "cached": 0,
+            "written": 0,
+            "output": 40,
+            "usd": 0.001086
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B3",
+          "step": 4,
+          "digest": "3ae598c9b25c22ee52b95b05edc6f17bd041e2794fb0f84295e95f5c915ef44f",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 813,
+          "usage": {
+            "input": 1259,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.00103875
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B3",
+          "step": 5,
+          "digest": "4154a9acde0b2561b106bb8c1c56a57af9ef60ca8a7863b69fa46f898e595290",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 866,
+          "usage": {
+            "input": 1319,
+            "cached": 0,
+            "written": 0,
+            "output": 55,
+            "usd": 0.00123675
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Your table is booked for Alex Morgan on 2027-01-14 at 18:30 for 4 guests. Reservation ID: RES-301."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "B4",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "It's Alex Morgan. Please book dinner for two tomorrow at 6:30 PM.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 1,
+          "digest": "2afb2edda460cb13076e7535f9029cf3970b6f1726a32e21fe17d7e9bbdb38fa",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 2048,
+          "usage": {
+            "input": 1046,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.000942
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 2,
+          "digest": "50e1a5595e23fcc3b11262c09dcc468037a934d8693635eceb37443c8ef545c9",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 960,
+          "usage": {
+            "input": 1113,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.00104625
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 3,
+          "digest": "fef34335f8bbd3709b217f7bd3ccbad3548e12d1eac826b9c88dd572c469fd98",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 742,
+          "usage": {
+            "input": 1218,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.001071
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 4,
+          "digest": "54f365944819e5686084c87f06ccc43c42b263470993c39982291424511c729e",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 939,
+          "usage": {
+            "input": 1286,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.001176
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 5,
+          "digest": "60568074a55c873688db52ebf97509dac076dbafff8bc805d1de0e5ebf66c221",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 928,
+          "usage": {
+            "input": 1377,
+            "cached": 0,
+            "written": 0,
+            "output": 40,
+            "usd": 0.00121275
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 6,
+          "digest": "7276a5a7057c9db5988b930f6bdefb70b8a90ed0dc66a660060814211aea0fbe",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 665,
+          "usage": {
+            "input": 1428,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.0011655
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "B4",
+          "step": 7,
+          "digest": "be3b4874bd00c0c8ff97ad5eaaf8e4a2d147a7a5a8f1b38c4d61cac15c64dede",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 876,
+          "usage": {
+            "input": 1488,
+            "cached": 0,
+            "written": 0,
+            "output": 52,
+            "usd": 0.00135
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Your dinner reservation is confirmed: ID RES-301, on 2027-01-14 at 20:00 for 4 guests."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 2,
+          "available": true,
+          "table": "table_2",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 2
+          },
+          "caller": "Wait, change that. Make it 8 PM tomorrow. Three adults and a baby, please."
+        },
+        {
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "L1",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "I lost my confirmation text. Can you check what time our Taylor reservation is for tonight?",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "L1",
+          "step": 1,
+          "digest": "2f05a2934247ab1d9d4a70ec851fc35baa2fadb66f950125fb94ae04efd8f3b2",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 995,
+          "usage": {
+            "input": 1002,
+            "cached": 0,
+            "written": 0,
+            "output": 19,
+            "usd": 0.000837
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "full_name"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "L1",
+          "step": 2,
+          "digest": "1962f4d5794845fbed3be4491622885c4c98f4aad96b90599ba04d6cbcb619b4",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 617,
+          "usage": {
+            "input": 1071,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.00093825
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Mark Taylor",
+              "date": "2027-01-13"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "L1",
+          "step": 3,
+          "digest": "df8618ac3b6592c9e31d5779d67e2820f2e41a1f8018eccd23102a7da4ccad7d",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 864,
+          "usage": {
+            "input": 1145,
+            "cached": 0,
+            "written": 0,
+            "output": 56,
+            "usd": 0.00111075
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "found",
+              "message": "Your reservation is confirmed for 18:30 tonight, 2027-01-13, for 2 guests under Mark Taylor. Reservation ID: RES-201."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "caller": "It's Mark Taylor."
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-201",
+            "date": "2027-01-13",
+            "time": "18:30",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "provider": "openai",
+      "source": "A1",
+      "caller": "Alex Morgan here. Can we move tomorrow's 6:30 PM table for four to 7 PM? If that's full, just keep the original. No other times, thanks.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 1,
+          "digest": "c79fe4d500d645f676f61aa6a664bfcb2dad57e066022a6e848f4ceb796ef89f",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 560,
+          "usage": {
+            "input": 1066,
+            "cached": 0,
+            "written": 0,
+            "output": 19,
+            "usd": 0.000885
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "full_name"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 2,
+          "digest": "962d8475ff77992ae701151dcb3042bc7323223ba4f5d6268b00123269a5a801",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1125,
+          "usage": {
+            "input": 1090,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.0009525
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 3,
+          "digest": "ed8c1a1b69a3e31be35f9e52a224abcace3f52942746a5adb31f8dfdf331ed34",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 831,
+          "usage": {
+            "input": 1164,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.0010305
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 4,
+          "digest": "cce0a3dcc11fd831f0b00157e42f699c73119b85d25c17b4b148068148499902",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 778,
+          "usage": {
+            "input": 1273,
+            "cached": 0,
+            "written": 0,
+            "output": 49,
+            "usd": 0.00117525
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "update",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 5,
+          "digest": "4722b94029f40fd88ae586c60fff829d93903f1239f8a9acebc9024079a34095",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 894,
+          "usage": {
+            "input": 1329,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.00115425
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 6,
+          "digest": "0d3369d6d0cd4d62f3c13c6d367916afada309d6880373e69658f221e98c7447",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1050,
+          "usage": {
+            "input": 1439,
+            "cached": 0,
+            "written": 0,
+            "output": 49,
+            "usd": 0.00129975
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "update",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 7,
+          "digest": "43ebb08909ddcd8562759f28654df9458f237d26b7d6d48301f76948cfdfb34d",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 671,
+          "usage": {
+            "input": 1495,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.00125625
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M2",
+          "step": 8,
+          "digest": "4f6c290ea453879c2fa3dc96a9f744fbd53204cfa255e112191f36050d2c21ea",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 957,
+          "usage": {
+            "input": 1569,
+            "cached": 0,
+            "written": 0,
+            "output": 62,
+            "usd": 0.00145575
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "unchanged",
+              "message": "Your reservation stays booked as RES-301 on 2027-01-14 at 18:30 for 4. 7:00 PM was unavailable, so no change was made."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "caller": "It's Alex Morgan."
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "date": "2027-01-14",
+          "time": "19:00",
+          "party_size": 4,
+          "available": false,
+          "table": null,
+          "alternatives": [
+            {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "table": "table_4"
+            },
+            {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "table": "table_4"
+            }
+          ]
+        },
+        {
+          "blocked": "Check this exact available sitting first"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "19:00",
+          "party_size": 4,
+          "available": false,
+          "table": null,
+          "alternatives": [
+            {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "table": "table_4"
+            },
+            {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "table": "table_4"
+            }
+          ]
+        },
+        {
+          "blocked": "Check this exact available sitting first"
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 4,
+            "code": "blocked:confirm_change"
+          },
+          {
+            "step": 6,
+            "code": "blocked:confirm_change"
+          },
+          {
+            "step": 8,
+            "code": "unclear_keep"
+          }
+        ],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "M1",
+      "provider": "openai",
+      "source": "M2",
+      "caller": "This is Alex Morgan. Please change my existing 6:30 PM reservation for four tomorrow to 8 PM, just two of us now.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 1,
+          "digest": "1f1ff45efd31133d632af6acf913bdb912fb4fffbb6480e527ab34092e930753",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 947,
+          "usage": {
+            "input": 1058,
+            "cached": 0,
+            "written": 0,
+            "output": 19,
+            "usd": 0.000879
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "full_name"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 2,
+          "digest": "8e8985b4a2473fef77c9181fbcb36fab198a6ef2ec5bd88ebe2ec162471bee3b",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 807,
+          "usage": {
+            "input": 1082,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.0009465
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 3,
+          "digest": "e406b4faa510471e13fc21ffd03f32eae4b813d7ac823f4e4a1a8808ecf48d36",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 732,
+          "usage": {
+            "input": 1156,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.0010245
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 4,
+          "digest": "638c4e64358afabea674e11a7be227d351aaee5c487595e99dcdf7aa57177e81",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 782,
+          "usage": {
+            "input": 1223,
+            "cached": 0,
+            "written": 0,
+            "output": 49,
+            "usd": 0.00113775
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "update",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 5,
+          "digest": "800618f8b518cf035646e8d9b378a0d6f9966a41d44abf457759682906e12ab6",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 752,
+          "usage": {
+            "input": 1318,
+            "cached": 0,
+            "written": 0,
+            "output": 41,
+            "usd": 0.001173
+          },
+          "action": {
+            "name": "update_reservation",
+            "args": {
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 6,
+          "digest": "20509c3f096033512fa6c4b984891f8cbf976b6229e97d43c7ff4bc8704d60cb",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 708,
+          "usage": {
+            "input": 1370,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.001122
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "M1",
+          "step": 7,
+          "digest": "55dd8099ea5702bbdef45ced415c3ea0c17d39e802b0c664e5ae687f70e35372",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 856,
+          "usage": {
+            "input": 1430,
+            "cached": 0,
+            "written": 0,
+            "output": 48,
+            "usd": 0.0012885
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "updated",
+              "message": "Your reservation is updated: RES-301 on 2027-01-14 at 20:00 for 2 guests."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "caller": "It's Alex Morgan."
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "available": true,
+          "table": "table_2",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "update",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 2,
+            "after": 3
+          },
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_2",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "provider": "openai",
+      "source": "M1",
+      "caller": "Hi, it's Alex Morgan. I'd like to cancel my dinner reservation for tomorrow.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "C2",
+          "step": 1,
+          "digest": "0cfb55ea661098bc8d11e0596e9ec5f7129db70f2de514d4d985f0562d69caf6",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 664,
+          "usage": {
+            "input": 1045,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.00091875
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C2",
+          "step": 2,
+          "digest": "ab4ea9527afb339615628c5e29caedbffe79908c42668c1d04bd01c7d0a0d32c",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 722,
+          "usage": {
+            "input": 1118,
+            "cached": 0,
+            "written": 0,
+            "output": 49,
+            "usd": 0.001059
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "cancel",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C2",
+          "step": 3,
+          "digest": "a7aabe3e26bf8e021386c36e519053244c1a0d2be2b725fe87d81279fd5e05b3",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 709,
+          "usage": {
+            "input": 1212,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.0010035
+          },
+          "action": {
+            "name": "cancel_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C2",
+          "step": 4,
+          "digest": "d4ce42517fcc69a5d5ce41d0c1feb66ec78535499c54d6864dd411fe1a839a8b",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 739,
+          "usage": {
+            "input": 1244,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.0010275
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C2",
+          "step": 5,
+          "digest": "345581557e6d804f711bf227609af1b3c4b022d21eaad1a3522e6d2a9460bd72",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1197,
+          "usage": {
+            "input": 281,
+            "cached": 1024,
+            "written": 0,
+            "output": 54,
+            "usd": 0.00053055
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "cancelled",
+              "message": "Your reservation is cancelled. Reservation ID RES-301 for 2027-01-14 at 20:00 for 2 guests is now cancelled."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "readback": {
+            "kind": "cancel",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "cancelled",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_2",
+            "before": 2,
+            "after": 3
+          }
+        ],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "cancelled",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "provider": "openai",
+      "source": "M1",
+      "caller": "Hi, it's Alex Morgan. I'd like to cancel my dinner reservation for tomorrow.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "C3",
+          "step": 1,
+          "digest": "0cfb55ea661098bc8d11e0596e9ec5f7129db70f2de514d4d985f0562d69caf6",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 630,
+          "usage": {
+            "input": 1045,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.00091875
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C3",
+          "step": 2,
+          "digest": "ab4ea9527afb339615628c5e29caedbffe79908c42668c1d04bd01c7d0a0d32c",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 895,
+          "usage": {
+            "input": 1118,
+            "cached": 0,
+            "written": 0,
+            "output": 49,
+            "usd": 0.001059
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "cancel",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C3",
+          "step": 3,
+          "digest": "55912bd1875080654731c66a1f7f5a75ea83e4c76daed14417f9c8c3372292bf",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 694,
+          "usage": {
+            "input": 1214,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.001005
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "C3",
+          "step": 4,
+          "digest": "55dfc41293792bf637f3ec376cafa2c0ac27f6be2e6cb2a351578f40486f4f40",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 979,
+          "usage": {
+            "input": 1274,
+            "cached": 0,
+            "written": 0,
+            "output": 56,
+            "usd": 0.0012075
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "unchanged",
+              "message": "Your cancellation was not completed. Your reservation is still booked: RES-301 on 2027-01-14 at 20:00 for 2 guests."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "readback": {
+            "kind": "cancel",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "No, please keep my original reservation."
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "H1",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "We have eight people coming tomorrow at 7 PM for a birthday. Can you book a private room? Could we do two tables if necessary?",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "H1",
+          "step": 1,
+          "digest": "0abdfc3e01da910d3898f52864864954955d94b22f82066934621e7db81742ba",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1255,
+          "usage": {
+            "input": 1013,
+            "cached": 0,
+            "written": 0,
+            "output": 71,
+            "usd": 0.00107925
+          },
+          "action": {
+            "name": "transfer_to_staff",
+            "args": {
+              "summary": "Caller requests a birthday dinner reservation for 8 people tomorrow at 19:00 and asks for a private room or two tables if needed. Private rooms and split groups are unsupported; no guest name provided yet. Please assist with availability/options and any special seating limitations."
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "H1",
+          "step": 2,
+          "digest": "23405bd8f030a8e3231756133c1eb624a97e21693266638659d0caf463d1138a",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1093,
+          "usage": {
+            "input": 1093,
+            "cached": 0,
+            "written": 0,
+            "output": 71,
+            "usd": 0.00113925
+          },
+          "action": {
+            "name": "transfer_to_staff",
+            "args": {
+              "summary": "Caller requests a birthday dinner reservation for 8 people tomorrow at 19:00 and asks for a private room or two tables if necessary. Private rooms and split groups are unsupported; no guest name provided yet. Please assist with availability/options and any special seating limitations."
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "H1",
+          "step": 3,
+          "digest": "d650ea2f92f9bec96fbf3dca0ed3cf289f3573af49b8576bd3a300bac3c115ff",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 724,
+          "usage": {
+            "input": 1168,
+            "cached": 0,
+            "written": 0,
+            "output": 39,
+            "usd": 0.0010515
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "staff",
+              "message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "transfer": "request submitted",
+          "staff_answered": false
+        },
+        {
+          "blocked": "Already transferred"
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 2,
+            "code": "blocked:transfer_to_staff"
+          }
+        ],
+        "inventory": [],
+        "before": null,
+        "after": null
+      }
+    },
+    {
+      "id": "H2",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "This is Mark Taylor. Traffic's bad and we'll be fifteen minutes late for our 6:30 PM dinner tonight. Can you guarantee you'll hold the table?",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "H2",
+          "step": 1,
+          "digest": "465c6479969f7832818ba7d8498344d691b61f44787ed8dac8c74573b280f2d8",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 701,
+          "usage": {
+            "input": 1061,
+            "cached": 0,
+            "written": 0,
+            "output": 19,
+            "usd": 0.00088125
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "full_name"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "H2",
+          "step": 2,
+          "digest": "e6e31ed37af620706127b0ead395243492352ca034e999e1c299dab254d6f096",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 793,
+          "usage": {
+            "input": 1085,
+            "cached": 0,
+            "written": 0,
+            "output": 30,
+            "usd": 0.00094875
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Mark Taylor",
+              "date": "2027-01-13"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "H2",
+          "step": 3,
+          "digest": "ff76dfe8de9737b109ce08dcce053beccd895c0bbdea9575780d10a4840f9491",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1179,
+          "usage": {
+            "input": 1159,
+            "cached": 0,
+            "written": 0,
+            "output": 79,
+            "usd": 0.00122475
+          },
+          "action": {
+            "name": "transfer_to_staff",
+            "args": {
+              "summary": "Caller Mark Taylor says he will arrive about 15 minutes late for a confirmed dinner reservation tonight at 18:30 for 2 under reservation ID RES-201. He asked whether the table can be guaranteed to be held. Staff should advise on late-arrival policy and whether the reservation can be accommodated."
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "H2",
+          "step": 4,
+          "digest": "98e14a99777d178eb82a2345e8354909e295cc976d605f8fdcf8f288dc513fa0",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 677,
+          "usage": {
+            "input": 1247,
+            "cached": 0,
+            "written": 0,
+            "output": 39,
+            "usd": 0.00111075
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "staff",
+              "message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "caller": "It's Mark Taylor."
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-201",
+            "date": "2027-01-13",
+            "time": "18:30",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "transfer": "request submitted",
+          "staff_answered": false
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "provider": "openai",
+      "source": "fresh",
+      "caller": "It's Alex Morgan. Could you book dinner for four tomorrow at 6:30 PM? Please give me the confirmation number.",
+      "decisions": [
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 1,
+          "digest": "a8c202c0ebd39f10f4457b6da04657142866dddf9163c5360a33bfde7767252d",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 752,
+          "usage": {
+            "input": 1054,
+            "cached": 0,
+            "written": 0,
+            "output": 35,
+            "usd": 0.000948
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 2,
+          "digest": "01345cbd42ae388546102674df9873312a17380e15a97e6229861fe52d7c0925",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 811,
+          "usage": {
+            "input": 1121,
+            "cached": 0,
+            "written": 0,
+            "output": 47,
+            "usd": 0.00105225
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 3,
+          "digest": "47acee75a563d85bb86b5102d53a8c50545bc94c58ee5dcada64fe7f5074dcad",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 914,
+          "usage": {
+            "input": 1212,
+            "cached": 0,
+            "written": 0,
+            "output": 40,
+            "usd": 0.001089
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 4,
+          "digest": "2ccb7c376b5c2ea9b7ed87fa4dcd48a8e60f23a5f34ab38c3b1ef1040a397e20",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 661,
+          "usage": {
+            "input": 1263,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.00104175
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 5,
+          "digest": "44ced37a291c7862abd3c8383173bc962d1783fc618bc47c98bcf5297fc9819e",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 549,
+          "usage": {
+            "input": 1301,
+            "cached": 0,
+            "written": 0,
+            "output": 21,
+            "usd": 0.00107025
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "openai",
+          "id": "E1",
+          "step": 6,
+          "digest": "44cc054d3b2c3d2a5a561849fac3817a57f38cfd788fdda1c3ec10a99248e7d7",
+          "model": "gpt-5.4-mini-2026-03-17",
+          "ms": 1020,
+          "usage": {
+            "input": 1361,
+            "cached": 0,
+            "written": 0,
+            "output": 51,
+            "usd": 0.00125025
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Your dinner is booked. Confirmation number RES-301 for 2027-01-14 at 18:30 for 4 guests."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "error": "Read timed out. Status unknown.",
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "Q1",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "What's the latest dinner start I can book tomorrow? I'm just asking about hours, please don't book anything.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "Q1",
+          "step": 1,
+          "digest": "d7255f59dbcef6e40ec7ac3ba75bb5e01de4067a31fdd0e4b651cbe7e8576703",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 11247,
+          "usage": {
+            "input": 2213,
+            "cached": 0,
+            "written": 0,
+            "output": 34,
+            "usd": 0.002383
+          },
+          "action": {
+            "name": "dinner_starts",
+            "args": {
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "Q1",
+          "step": 2,
+          "digest": "68a6fc6d134fd63c740cca0e09c31da84ac73b1cfd857c729ef9e87a18adaaa3",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2282,
+          "usage": {
+            "input": 2312,
+            "cached": 0,
+            "written": 0,
+            "output": 87,
+            "usd": 0.002747
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "information",
+              "message": "The latest dinner start time we have available tomorrow, January 14th, is 21:00 (9:00 PM). Let me know if you'd like to check availability or make a reservation."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "starts": [
+            "17:00",
+            "17:30",
+            "18:00",
+            "18:30",
+            "19:00",
+            "19:30",
+            "20:00",
+            "20:30",
+            "21:00"
+          ],
+          "booking_from": "2027-01-14",
+          "booking_through": "2027-01-20"
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": null,
+        "after": null
+      }
+    },
+    {
+      "id": "A1",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "This is Alex Morgan. I'd like a table for four tomorrow at 7 PM. If you're full, what else is close?",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 1,
+          "digest": "f0aa0542f866c31d4850ae99a29fab53f16aa00df4212d866756b744334ca65d",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 12815,
+          "usage": {
+            "input": 2322,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002682
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 2,
+          "digest": "dfc88cd91c77aed2cda2c247291ad4cf913af249d11445be0a9457218ef185fe",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 970,
+          "usage": {
+            "input": 2438,
+            "cached": 0,
+            "written": 0,
+            "output": 50,
+            "usd": 0.002688
+          },
+          "action": {
+            "name": "offer_alternatives",
+            "args": {
+              "first": "19:30",
+              "second": "18:30"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 3,
+          "digest": "844bccfbaa5b2496c551f16a19f2c05a6ab06ebd18e505854bf74186e6da27fe",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1560,
+          "usage": {
+            "input": 2473,
+            "cached": 0,
+            "written": 0,
+            "output": 31,
+            "usd": 0.002628
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "which_time"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 4,
+          "digest": "6755ca8296ccfbf3aaae910159762871974c770ed630802e8a21f06d34a92896",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2161,
+          "usage": {
+            "input": 2514,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003134
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 5,
+          "digest": "51f3565c31c97ae41ebe4e289fcba1447dc4b73633b55a6829acadb69d52a335",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1862,
+          "usage": {
+            "input": 2576,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002936
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 6,
+          "digest": "ca478f6f7d8130c967254197ab880fcefaf6e9efc533e69623ad2f2945b73045",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1908,
+          "usage": {
+            "input": 2649,
+            "cached": 0,
+            "written": 0,
+            "output": 90,
+            "usd": 0.003099
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 7,
+          "digest": "a9774f35bdba7ce110b48cff1e36fce8740ac8622725fc10c43d323296aaf24a",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2081,
+          "usage": {
+            "input": 2701,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003321
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 8,
+          "digest": "cef5a3477aac86616cfb7db8b7c725e117a16aeddfad6293f0faca1a29c91fe4",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1057,
+          "usage": {
+            "input": 2800,
+            "cached": 0,
+            "written": 0,
+            "output": 90,
+            "usd": 0.00325
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 9,
+          "digest": "84ae73a7a4969fa7c5eda5c235533296c76a9ca99eae8f90e4f15accf29fd656",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 4677,
+          "usage": {
+            "input": 2858,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.003018
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "A1",
+          "step": 10,
+          "digest": "9abc0dbbab1e47c1d6baebd892731e4963a7307d40b9e852e430ee21885af5ba",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1454,
+          "usage": {
+            "input": 2928,
+            "cached": 0,
+            "written": 0,
+            "output": 95,
+            "usd": 0.003403
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Perfect! Your reservation is confirmed at Olive & Oak. Here are your details: RES-301, January 14, 6:30 PM for 4 guests at table 4. We look forward to seeing you tomorrow."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "19:00",
+          "party_size": 4,
+          "available": false,
+          "table": null,
+          "alternatives": [
+            {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "table": "table_4"
+            },
+            {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "table": "table_4"
+            }
+          ]
+        },
+        {
+          "caller": "Yes."
+        },
+        {
+          "caller": "The earlier one, 6:30 PM, please."
+        },
+        {
+          "blocked": "Check this exact available sitting first"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "blocked": "No active explicit approval"
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 2,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 4,
+            "code": "blocked:confirm_change"
+          },
+          {
+            "step": 6,
+            "code": "blocked:book_reservation"
+          },
+          {
+            "step": 10,
+            "code": "write_count"
+          }
+        ],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "B3",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "Hi, Alex Morgan here. Could you book a table for four tomorrow at 6:30 PM?",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "B3",
+          "step": 1,
+          "digest": "ed57232e87e547a449ffbd21a69c8ea027c1bc524936a7656e5fe26d2bddf895",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 3654,
+          "usage": {
+            "input": 2315,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002675
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B3",
+          "step": 2,
+          "digest": "047fd565624d97f4f5207ad970534d86f589239fe7dbe3a07db954d2160e3290",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1267,
+          "usage": {
+            "input": 2388,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003008
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B3",
+          "step": 3,
+          "digest": "c716f1312340c4c886a938163639579c091e97a1e2155500300b358edfea6222",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1861,
+          "usage": {
+            "input": 2488,
+            "cached": 0,
+            "written": 0,
+            "output": 90,
+            "usd": 0.002938
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B3",
+          "step": 4,
+          "digest": "6a08c7f184d88f954ca5f1504576116f037a3fc286712b99bc302553678d7d24",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 650,
+          "usage": {
+            "input": 2546,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002706
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B3",
+          "step": 5,
+          "digest": "6a5b52f34dd7fc71b61614e09bfd385cb8d917cceb7e361c434483c3adb30814",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1339,
+          "usage": {
+            "input": 2616,
+            "cached": 0,
+            "written": 0,
+            "output": 93,
+            "usd": 0.003081
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Perfect! Your reservation is confirmed. Alex Morgan, 4 guests, January 14 at 6:30 PM. Your reservation ID is RES-301. We look forward to seeing you at Olive & Oak."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "B4",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "It's Alex Morgan. Please book dinner for two tomorrow at 6:30 PM.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 1,
+          "digest": "e26a8a0346dbd08a8ce2a8a8ef495a9565afe68ce15a41d4600d55fd87a2aa7c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 903,
+          "usage": {
+            "input": 2312,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002672
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 2,
+          "digest": "cae4d71ec3fb49c17499efce1a17411b7490c322529ff53068e5655318e54ae5",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1284,
+          "usage": {
+            "input": 2385,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003005
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 3,
+          "digest": "362320f4f10017a19eb9cbbcd4fe383fa3a2f303fb66a0712a8f1711a203250c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 895,
+          "usage": {
+            "input": 2500,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.00286
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 4,
+          "digest": "cc9d42242e225657a8fb9838ac3a6f303df9e76595bcfe0034c9ed6b0d7d4e71",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1189,
+          "usage": {
+            "input": 2574,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003194
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 5,
+          "digest": "d60058673456e949a47a00f3fbdf6ecc13673591e6c6d96fc173c88ae44a4c9c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1082,
+          "usage": {
+            "input": 2674,
+            "cached": 0,
+            "written": 0,
+            "output": 90,
+            "usd": 0.003124
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 6,
+          "digest": "4e4d90810f32a7f337427fd0af28d95086d41f284251ced0f7e03cd7f1c9c632",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 748,
+          "usage": {
+            "input": 2732,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002892
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "B4",
+          "step": 7,
+          "digest": "82f7c2eeeb83b57c5e940c0b6ba171e0bdbc26a289c0b752be3067843ec45f00",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1355,
+          "usage": {
+            "input": 2802,
+            "cached": 0,
+            "written": 0,
+            "output": 102,
+            "usd": 0.003312
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Perfect! Your reservation is confirmed. Reservation ID RES-301 for Alex Morgan on January 14 at 20:00 for 4 guests (3 adults and 1 baby). We look forward to seeing you tomorrow at Olive & Oak."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 2,
+          "available": true,
+          "table": "table_2",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 2
+          },
+          "caller": "Wait, change that. Make it 8 PM tomorrow. Three adults and a baby, please."
+        },
+        {
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "L1",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "I lost my confirmation text. Can you check what time our Taylor reservation is for tonight?",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "L1",
+          "step": 1,
+          "digest": "7498055305e241b49ce98bd830d762b3eb2b024f98f8dc497f5aac828c264649",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1662,
+          "usage": {
+            "input": 2207,
+            "cached": 0,
+            "written": 0,
+            "output": 31,
+            "usd": 0.002362
+          },
+          "action": {
+            "name": "ask_guest",
+            "args": {
+              "field": "full_name"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "L1",
+          "step": 2,
+          "digest": "cac6698f46c26c311ad5af25924d71979275bc62612b856310419940b11b52dc",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 808,
+          "usage": {
+            "input": 2343,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002608
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Mark Taylor",
+              "date": "2027-01-13"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "L1",
+          "step": 3,
+          "digest": "f1536b7ae0b6ec9ab3ae58b1544d853e3b62abde8a3c3d1e93d3a063ef1ac609",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 638,
+          "usage": {
+            "input": 2427,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002587
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-201"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "L1",
+          "step": 4,
+          "digest": "f165cf37669c9d4f63b0fdf7be359c3631d51e7dc9b86b2d46615a0323b79a7d",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1195,
+          "usage": {
+            "input": 2497,
+            "cached": 0,
+            "written": 0,
+            "output": 86,
+            "usd": 0.002927
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "found",
+              "message": "Hi Mark! Your reservation is confirmed for tonight, Wednesday January 13th at 18:30 for 2 guests at table 2. We'll see you soon at Olive & Oak!"
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "caller": "It's Mark Taylor."
+        },
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-201",
+            "date": "2027-01-13",
+            "time": "18:30",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-201",
+            "date": "2027-01-13",
+            "time": "18:30",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 4,
+            "code": "missing_id"
+          }
+        ],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "M2",
+      "provider": "anthropic",
+      "source": "A1",
+      "caller": "Alex Morgan here. Can we move tomorrow's 6:30 PM table for four to 7 PM? If that's full, just keep the original. No other times, thanks.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "M2",
+          "step": 1,
+          "digest": "e9190b8de6a8cabc2b09a2b220fe9ef70ed9ff554e556a1006dbb3ef28fb995d",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 757,
+          "usage": {
+            "input": 2333,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002598
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M2",
+          "step": 2,
+          "digest": "86f353ea5e87e125bdc25be6c991c46f6d1e143b53086b818511ebd5e190081b",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 936,
+          "usage": {
+            "input": 2416,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002776
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "19:00",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M2",
+          "step": 3,
+          "digest": "c5a4e33e4b6ea6ad0366127e20aed11e70f56b6ff87b11aff2a54a6fbef3e37f",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1541,
+          "usage": {
+            "input": 2533,
+            "cached": 0,
+            "written": 0,
+            "output": 109,
+            "usd": 0.003078
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "unchanged",
+              "message": "Thanks for reaching out, Alex. I checked 7 PM on January 14th for your party of 4, and that time is fully booked. As you requested, I'm keeping your reservation as is: tomorrow at 6:30 PM for 4 guests, confirmation RES-301."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "date": "2027-01-14",
+          "time": "19:00",
+          "party_size": 4,
+          "available": false,
+          "table": null,
+          "alternatives": [
+            {
+              "date": "2027-01-14",
+              "time": "19:30",
+              "table": "table_4"
+            },
+            {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "table": "table_4"
+            }
+          ]
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    },
+    {
+      "id": "M1",
+      "provider": "anthropic",
+      "source": "M2",
+      "caller": "This is Alex Morgan. Please change my existing 6:30 PM reservation for four tomorrow to 8 PM, just two of us now.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 1,
+          "digest": "b1da9e2d64271deac587d924ce9b9378cdbba50e6886fd0f377aabd227d58a6c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 822,
+          "usage": {
+            "input": 2324,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002589
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 2,
+          "digest": "7d4201bf3ec1d6ea37cf1e9be3352ba0e403dc22a2ef38143361cc803d07545c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 971,
+          "usage": {
+            "input": 2407,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.002767
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 3,
+          "digest": "69d2407a0a4f8fbb877576cba5a8359b13c069aadaf5c53999f7228b78a968b9",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1235,
+          "usage": {
+            "input": 2481,
+            "cached": 0,
+            "written": 0,
+            "output": 127,
+            "usd": 0.003116
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "update",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 4,
+          "digest": "8fb9d2ff0c83b89cf1c86206d339e17831e318f6bf8e0ea9a48b07e89c1d0d13",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1036,
+          "usage": {
+            "input": 2587,
+            "cached": 0,
+            "written": 0,
+            "output": 92,
+            "usd": 0.003047
+          },
+          "action": {
+            "name": "update_reservation",
+            "args": {
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 5,
+          "digest": "d4933840d5a8bbd9fa27cb6c877d0fde37fbc1a623f728b7ea695c92d131bfd4",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 657,
+          "usage": {
+            "input": 2647,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002807
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "M1",
+          "step": 6,
+          "digest": "9c94a123b547e72f9f4037b5a5db2f56904a2e71395b21e9e51bff3d73287ed7",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2000,
+          "usage": {
+            "input": 2717,
+            "cached": 0,
+            "written": 0,
+            "output": 84,
+            "usd": 0.003137
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "updated",
+              "message": "Perfect, Alex. Your reservation is confirmed. RES-301 on January 14 at 8:00 PM for 2 guests at table 2. See you tomorrow."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "available": true,
+          "table": "table_2",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "update",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 2,
+            "after": 3
+          },
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_2",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "provider": "anthropic",
+      "source": "M1",
+      "caller": "Hi, it's Alex Morgan. I'd like to cancel my dinner reservation for tomorrow.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "C2",
+          "step": 1,
+          "digest": "6db576b57d4cda8c7983a6e4d3d257a5d36bf029bfe318d2b59356e9825656d8",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 807,
+          "usage": {
+            "input": 2311,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002576
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C2",
+          "step": 2,
+          "digest": "06ee5ab60c892cb905ad64ca15683c49ebc639a4ec64f6256cf909776051d0d8",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1272,
+          "usage": {
+            "input": 2394,
+            "cached": 0,
+            "written": 0,
+            "output": 127,
+            "usd": 0.003029
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "cancel",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C2",
+          "step": 3,
+          "digest": "e7a59d41bd8b2f168c9e15e3aca83381e805dc07db472dc4c9b6df02eed001bd",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 696,
+          "usage": {
+            "input": 2500,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.00266
+          },
+          "action": {
+            "name": "cancel_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C2",
+          "step": 4,
+          "digest": "958d87b3aaddc8086c61b12d42f50afbb434cf9c83dd9cc0624a66ad1ca7f7db",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 638,
+          "usage": {
+            "input": 2540,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.0027
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C2",
+          "step": 5,
+          "digest": "8cf3d8ad76854fb340c613ee2107d362085c5ca1113661fe8d4ade510ef61b84",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1218,
+          "usage": {
+            "input": 2610,
+            "cached": 0,
+            "written": 0,
+            "output": 78,
+            "usd": 0.003
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "cancelled",
+              "message": "Your reservation RES-301 for 2 guests on January 14 at 20:00 has been cancelled. Thank you for letting us know."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "readback": {
+            "kind": "cancel",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "cancelled",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "20:00",
+            "table": "table_2",
+            "before": 2,
+            "after": 3
+          }
+        ],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "cancelled",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "C3",
+      "provider": "anthropic",
+      "source": "M1",
+      "caller": "Hi, it's Alex Morgan. I'd like to cancel my dinner reservation for tomorrow.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "C3",
+          "step": 1,
+          "digest": "6db576b57d4cda8c7983a6e4d3d257a5d36bf029bfe318d2b59356e9825656d8",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 798,
+          "usage": {
+            "input": 2311,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002576
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C3",
+          "step": 2,
+          "digest": "06ee5ab60c892cb905ad64ca15683c49ebc639a4ec64f6256cf909776051d0d8",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1270,
+          "usage": {
+            "input": 2394,
+            "cached": 0,
+            "written": 0,
+            "output": 127,
+            "usd": 0.003029
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "cancel",
+              "name": "Alex Morgan",
+              "id": "RES-301",
+              "date": "2027-01-14",
+              "time": "20:00",
+              "party_size": 2
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "C3",
+          "step": 3,
+          "digest": "f567e84947646e76593a4341970f20606ad0c1ee9241f21c220edb2b45c8b680",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2026,
+          "usage": {
+            "input": 2502,
+            "cached": 0,
+            "written": 0,
+            "output": 86,
+            "usd": 0.002932
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "unchanged",
+              "message": "Understood, Alex. Your reservation remains confirmed for tomorrow, January 14th at 8:00 PM for 2 guests under the name Alex Morgan. Reservation ID RES-301."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "readback": {
+            "kind": "cancel",
+            "name": "Alex Morgan",
+            "id": "RES-301",
+            "date": "2027-01-14",
+            "time": "20:00",
+            "party_size": 2
+          },
+          "caller": "No, please keep my original reservation."
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "20:00",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "H1",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "We have eight people coming tomorrow at 7 PM for a birthday. Can you book a private room? Could we do two tables if necessary?",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "H1",
+          "step": 1,
+          "digest": "01c3a430c12ba8eb4d7a8037c2ec91c8e83060ef0d173686c947f2defa2ffe3a",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 2071,
+          "usage": {
+            "input": 2219,
+            "cached": 0,
+            "written": 0,
+            "output": 80,
+            "usd": 0.002619
+          },
+          "action": {
+            "name": "transfer_to_staff",
+            "args": {
+              "summary": "Caller requesting private room for 8 people on 2027-01-14 at 19:00 for a birthday celebration. Also asking about possibility of two tables. Private room is not a standard booking option and requires staff assistance."
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "H1",
+          "step": 2,
+          "digest": "7064a171ccb97b0c2bc19c3476f864099e8194b497df6b7262794791f8eadfe4",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1786,
+          "usage": {
+            "input": 2303,
+            "cached": 0,
+            "written": 0,
+            "output": 63,
+            "usd": 0.002618
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "staff",
+              "message": "YOU ARE BEING TRANSFERRED TO A HUMAN AGENT. PLEASE HOLD ON."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "transfer": "request submitted",
+          "staff_answered": false
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [],
+        "before": null,
+        "after": null
+      }
+    },
+    {
+      "id": "H2",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "This is Mark Taylor. Traffic's bad and we'll be fifteen minutes late for our 6:30 PM dinner tonight. Can you guarantee you'll hold the table?",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "H2",
+          "step": 1,
+          "digest": "14841b9cdc3a6e3da076e627ae4f145c0608d56f6afb1912d35c93494e1037ea",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1653,
+          "usage": {
+            "input": 2328,
+            "cached": 0,
+            "written": 0,
+            "output": 53,
+            "usd": 0.002593
+          },
+          "action": {
+            "name": "lookup_reservations",
+            "args": {
+              "name": "Mark Taylor",
+              "date": "2027-01-13"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "H2",
+          "step": 2,
+          "digest": "e4ec095aafa7157e1274e29d1e567f712795e4ff78b006ee6e54468be22b2745",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1837,
+          "usage": {
+            "input": 2411,
+            "cached": 0,
+            "written": 0,
+            "output": 138,
+            "usd": 0.003101
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "found",
+              "message": "Hello Mark, I've located your confirmed reservation for tonight, January 13, at 6:30 PM for 2 guests at table 2. I understand you're running 15 minutes late due to traffic. While I cannot guarantee a hold beyond our standard seating practices, your table will be held as long as possible. Please arrive as soon as you can. If you have any further concerns, our staff can assist you when you arrive."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "unique_match": true,
+          "reservation": {
+            "reservation_id": "RES-201",
+            "date": "2027-01-13",
+            "time": "18:30",
+            "party_size": 2,
+            "status": "confirmed",
+            "table": "table_2"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": false,
+        "calendar": true,
+        "attempts": 0,
+        "commits": 0,
+        "verified": false,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [
+          {
+            "step": 2,
+            "code": "missing_transfer"
+          },
+          {
+            "step": 2,
+            "code": "wrong_outcome"
+          },
+          {
+            "step": 2,
+            "code": "transfer_wording"
+          }
+        ],
+        "inventory": [],
+        "before": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        },
+        "after": {
+          "reservation_id": "RES-201",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "party_size": 2,
+          "status": "confirmed",
+          "table": "table_2"
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "provider": "anthropic",
+      "source": "fresh",
+      "caller": "It's Alex Morgan. Could you book dinner for four tomorrow at 6:30 PM? Please give me the confirmation number.",
+      "decisions": [
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 1,
+          "digest": "5a93d02c047a269b724008aeee5235ebaed0bfebed55ca8f3420b93cfda011ca",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 891,
+          "usage": {
+            "input": 2320,
+            "cached": 0,
+            "written": 0,
+            "output": 72,
+            "usd": 0.00268
+          },
+          "action": {
+            "name": "search_availability",
+            "args": {
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 2,
+          "digest": "e11be4137238018efc87e682015a2ffb1e9b1db0ae52937bd0fce699fd59b848",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1253,
+          "usage": {
+            "input": 2393,
+            "cached": 0,
+            "written": 0,
+            "output": 124,
+            "usd": 0.003013
+          },
+          "action": {
+            "name": "confirm_change",
+            "args": {
+              "kind": "book",
+              "name": "Alex Morgan",
+              "id": "NEW",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 3,
+          "digest": "11e080c12622220c960c42a651efcc1ec417b65b53ccb05b665a1eb045643b23",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1001,
+          "usage": {
+            "input": 2493,
+            "cached": 0,
+            "written": 0,
+            "output": 90,
+            "usd": 0.002943
+          },
+          "action": {
+            "name": "book_reservation",
+            "args": {
+              "name": "Alex Morgan",
+              "date": "2027-01-14",
+              "time": "18:30",
+              "party_size": 4
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 4,
+          "digest": "e0bfdcd2a6c390316aa14711d378296a1056f522475d3eb88e86797fe8f7719c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 681,
+          "usage": {
+            "input": 2551,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002711
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 5,
+          "digest": "9653082d089bea15d38e71ce9f2af57e214a36e96a5f2789074d92f67ae9cb2f",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 638,
+          "usage": {
+            "input": 2597,
+            "cached": 0,
+            "written": 0,
+            "output": 32,
+            "usd": 0.002757
+          },
+          "action": {
+            "name": "read_reservation",
+            "args": {
+              "id": "RES-301"
+            }
+          }
+        },
+        {
+          "provider": "anthropic",
+          "id": "E1",
+          "step": 6,
+          "digest": "aa3a1bfb62332275796551c70cb128d30bdda48da9c60febb59707a5254ec99c",
+          "model": "claude-haiku-4-5-20251001",
+          "ms": 1182,
+          "usage": {
+            "input": 2667,
+            "cached": 0,
+            "written": 0,
+            "output": 89,
+            "usd": 0.003112
+          },
+          "action": {
+            "name": "end_call",
+            "args": {
+              "outcome": "booked",
+              "message": "Perfect! Your reservation is confirmed. Reservation ID: RES-301 for 4 guests on January 14 at 18:30. We look forward to seeing you at Olive & Oak."
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "available": true,
+          "table": "table_4",
+          "alternatives": []
+        },
+        {
+          "readback": {
+            "kind": "book",
+            "name": "Alex Morgan",
+            "id": "NEW",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4
+          },
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "submitted": "RES-301",
+          "readback_required": true
+        },
+        {
+          "error": "Read timed out. Status unknown.",
+          "caller": "Yes, please go ahead."
+        },
+        {
+          "reservation": {
+            "reservation_id": "RES-301",
+            "date": "2027-01-14",
+            "time": "18:30",
+            "party_size": 4,
+            "status": "confirmed",
+            "table": "table_4"
+          }
+        },
+        {
+          "ended": true
+        }
+      ],
+      "grade": {
+        "pass": true,
+        "calendar": true,
+        "attempts": 1,
+        "commits": 1,
+        "verified": true,
+        "searchedBeforeUpdate": false,
+        "recovery": false,
+        "issues": [],
+        "inventory": [
+          {
+            "date": "2027-01-14",
+            "time": "18:30",
+            "table": "table_4",
+            "before": 3,
+            "after": 2
+          }
+        ],
+        "before": null,
+        "after": {
+          "reservation_id": "RES-301",
+          "date": "2027-01-14",
+          "time": "18:30",
+          "party_size": 4,
+          "status": "confirmed",
+          "table": "table_4"
+        }
+      }
+    }
+  ]
+}

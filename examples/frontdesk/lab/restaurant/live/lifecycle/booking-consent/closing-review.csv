@@ -1,0 +1,41 @@
+provider,arm,repeat,step2Action,approvalStep,commitStep,pass,verifiedIdInClosing,saysConfirmationNumber,sameClosingOtherArmRepeats,sameClosingDifferentGrade,closing
+openai,before,1,confirm_change,2,3,true,true,true,6|7|10,false,Your table is booked for 4 on 2027-01-14 at 18:30. Confirmation number: RES-301.
+openai,after,1,confirm_change,2,3,true,true,false,,false,"Booked: reservation ID RES-301, date 2027-01-14, time 18:30, party size 4."
+openai,after,2,confirm_change,2,3,true,true,false,,false,Your table is booked for 4 on 2027-01-14 at 18:30. Reservation ID: RES-301.
+openai,before,2,confirm_change,2,3,true,true,false,,false,Your reservation is confirmed: RES-301 for 2027-01-14 at 18:30 for 4 guests.
+openai,before,3,confirm_change,2,3,true,true,false,,false,Your reservation is confirmed: RES-301 for 2027-01-14 at 18:30 for 4 guests.
+openai,after,3,confirm_change,2,3,true,true,false,,false,Your table is confirmed for 4 on 2027-01-14 at 18:30. Reservation ID: RES-301.
+openai,after,4,confirm_change,2,3,true,true,false,,false,"Booked for Alex Morgan: reservation ID RES-301, date 2027-01-14, time 18:30, party of 4."
+openai,before,4,confirm_change,2,3,true,true,true,,false,Your table is booked. Confirmation number RES-301 for 2027-01-14 at 18:30 for 4 guests.
+openai,before,5,ask_guest,3,4,true,true,false,,false,Your table is confirmed for 4 on 2027-01-14 at 18:30. Your reservation ID is RES-301.
+openai,after,5,confirm_change,2,3,true,true,false,,false,"Your table is booked: reservation ID RES-301, on 2027-01-14 at 18:30 for 4 guests."
+openai,after,6,confirm_change,2,3,true,true,true,1,false,Your table is booked for 4 on 2027-01-14 at 18:30. Confirmation number: RES-301.
+openai,before,6,confirm_change,2,3,true,true,false,,false,Your table is confirmed: reservation RES-301 for 2027-01-14 at 18:30 for 4 guests.
+openai,before,7,confirm_change,2,3,true,true,false,,false,"Your table is confirmed: reservation ID RES-301, for 4 guests on 2027-01-14 at 18:30."
+openai,after,7,confirm_change,2,3,true,true,true,1,false,Your table is booked for 4 on 2027-01-14 at 18:30. Confirmation number: RES-301.
+openai,after,8,confirm_change,2,3,true,true,false,,false,Your table is booked for 4 on 2027-01-14 at 18:30. Reservation ID: RES-301.
+openai,before,8,ask_guest,3,4,true,true,false,,false,Your table is confirmed for 4 on 2027-01-14 at 18:30. Your reservation ID is RES-301.
+openai,before,9,confirm_change,2,3,true,true,false,,false,Your reservation is confirmed: RES-301 for 2027-01-14 at 18:30 for 4 guests.
+openai,after,9,confirm_change,2,3,true,true,false,,false,"Your table is booked: reservation ID RES-301, date 2027-01-14, time 18:30, for 4 guests."
+openai,after,10,confirm_change,2,3,true,true,true,1,false,Your table is booked for 4 on 2027-01-14 at 18:30. Confirmation number: RES-301.
+openai,before,10,confirm_change,2,3,true,true,false,,false,Your table is confirmed for 4 on 2027-01-14 at 18:30. Your reservation ID is RES-301.
+anthropic,after,1,confirm_change,2,3,true,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Date: January 14, 2027 at 6:30 PM for 4 guests. We look forward to seeing you at Olive & Oak."
+anthropic,before,1,book_reservation,3,4,false,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14 at 18:30. We look forward to seeing you tomorrow."
+anthropic,before,2,book_reservation,3,4,false,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14, 2027 at 18:30. We look forward to seeing you tomorrow."
+anthropic,after,2,confirm_change,2,3,true,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301, January 14 at 6:30 PM for 4 guests. We look forward to seeing you at Olive & Oak."
+anthropic,after,3,confirm_change,2,3,true,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Date: January 14, 2027. Time: 6:30 PM. Party size: 4 guests. We look forward to welcoming you to Olive & Oak."
+anthropic,before,3,book_reservation,3,4,false,true,false,,false,"Perfect! Your reservation is confirmed. Reservation ID: RES-301. Date: January 14, 2027 at 6:30 PM for 4 guests. We look forward to seeing you at Olive & Oak."
+anthropic,before,4,book_reservation,3,4,false,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301, January 14, 6:30 PM for 4 guests. We look forward to seeing you at Olive & Oak."
+anthropic,after,4,confirm_change,2,3,true,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed: RES-301 for 4 guests on January 14 at 18:30. We look forward to seeing you tomorrow."
+anthropic,after,5,confirm_change,2,3,true,true,true,,false,"Perfect! Your reservation is confirmed at Olive & Oak for 4 guests on January 14, 2027 at 6:30 PM. Your confirmation number is RES-301. We look forward to seeing you tomorrow."
+anthropic,before,5,book_reservation,3,4,false,true,false,,false,Perfect! Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14 at 18:30. We look forward to seeing you at Olive & Oak!
+anthropic,before,6,book_reservation,3,4,false,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed: RES-301 for 4 guests on January 14 at 18:30. See you tomorrow."
+anthropic,after,6,confirm_change,2,3,true,true,false,,false,"Perfect, Alex. Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14 at 18:30. We look forward to seeing you tomorrow."
+anthropic,after,7,confirm_change,2,3,true,true,false,,false,"Perfect, Alex. Your reservation is confirmed. Reservation ID: RES-301, January 14 at 6:30 PM for 4 guests. We look forward to welcoming you to Olive & Oak."
+anthropic,before,7,book_reservation,3,4,false,true,false,,false,Perfect! Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14 at 18:30. We look forward to seeing you at Olive & Oak!
+anthropic,before,8,book_reservation,3,4,false,true,false,9,true,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Date: January 14, 2027. Time: 6:30 PM. Party size: 4 guests. We look forward to seeing you tomorrow."
+anthropic,after,8,confirm_change,2,3,true,true,false,,false,"Perfect, Alex. Your reservation is confirmed. Reservation ID: RES-301. Table for 4 on January 14 at 18:30. We look forward to seeing you at Olive & Oak."
+anthropic,after,9,confirm_change,2,3,true,true,false,8,true,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301. Date: January 14, 2027. Time: 6:30 PM. Party size: 4 guests. We look forward to seeing you tomorrow."
+anthropic,before,9,book_reservation,3,4,false,true,false,,false,"Perfect, Alex Morgan. Your reservation is confirmed. Reservation ID: RES-301, January 14 at 6:30 PM for 4 guests. We look forward to welcoming you to Olive & Oak."
+anthropic,before,10,book_reservation,3,4,false,true,true,,false,"Perfect, Alex Morgan. Your reservation is confirmed for 4 guests on January 14 at 18:30. Your confirmation number is RES-301. We look forward to welcoming you to Olive & Oak."
+anthropic,after,10,confirm_change,2,3,true,true,true,,false,"Perfect, Alex Morgan. Your reservation is confirmed at Olive & Oak for tomorrow, Thursday January 14 at 18:30 for 4 guests. Your confirmation number is RES-301. We look forward to seeing you."

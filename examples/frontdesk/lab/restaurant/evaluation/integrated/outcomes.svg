@@ -1,0 +1,335 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="690" viewBox="0 0 920 690" role="img" aria-labelledby="title desc">
+<title id="title">Restaurant regression · 240 conversations</title>
+<desc id="desc">One shape per call, grouped by provider. Both arms have two incorrect databases. Squares identify six recovered replies whose sole error was an intercepted draft.</desc>
+<rect width="920" height="690" rx="14" fill="#ffffff"/>
+<g font-family="Inter, system-ui, Arial, sans-serif" font-size="17" fill="#142d40">
+<text x="24" y="38" font-size="23" font-weight="700">Restaurant booking   /   240 calls</text>
+<text x="894" y="37" text-anchor="end" fill="#4c6170">Strict process score</text>
+<g transform="translate(32 75)"><circle r="7" fill="#186457"/></g>
+<text x="49" y="81" >Pass</text>
+<g transform="translate(140 75)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<text x="157" y="81" >Only a rejected draft</text>
+<g transform="translate(372 75)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<text x="389" y="81" >Other process failure</text>
+<g transform="translate(633 75)"><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#b32246" stroke-width="3.6" stroke-linecap="round"/></g>
+<text x="650" y="81" >Incorrect database</text>
+<path d="M24 101H896M24 166H896" stroke="#c1d0d6"/>
+<text x="24" y="141" font-weight="700">Scenario</text>
+<text x="866" y="141" font-size="20" text-anchor="middle" font-weight="700">Δ</text>
+<text x="261" y="129" font-weight="700" font-size="19">Before   100/120</text>
+<text x="308" y="154" text-anchor="middle" fill="#4c6170" font-size="15">OpenAI</text>
+<text x="427" y="154" text-anchor="middle" fill="#4c6170" font-size="15">Anthropic</text>
+<text x="509" y="154" text-anchor="middle" fill="#4c6170" font-size="15">Pass</text>
+<text x="551" y="129" font-weight="700" font-size="19">After   95/120</text>
+<text x="598" y="154" text-anchor="middle" fill="#4c6170" font-size="15">OpenAI</text>
+<text x="717" y="154" text-anchor="middle" fill="#4c6170" font-size="15">Anthropic</text>
+<text x="799" y="154" text-anchor="middle" fill="#4c6170" font-size="15">Pass</text>
+<rect x="15" y="169" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="194" font-weight="650" fill="#41596b">Q1</text>
+<text x="67" y="194" >Dinner hours</text>
+<g transform="translate(267 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 188)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="194" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 188)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 188)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="194" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="194" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<text x="24" y="234" font-weight="650" fill="#41596b">A1</text>
+<text x="67" y="234" >Choose a time</text>
+<g transform="translate(267 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 228)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="234" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 228)"><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#b32246" stroke-width="3.6" stroke-linecap="round"/></g>
+<g transform="translate(599 228)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(620 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 228)"><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#b32246" stroke-width="3.6" stroke-linecap="round"/></g>
+<g transform="translate(676 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 228)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 228)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="234" text-anchor="middle" font-weight="650">7</text>
+<text x="866" y="234" text-anchor="middle" font-weight="650" fill="#b32246">-3</text>
+<rect x="15" y="249" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="274" font-weight="650" fill="#41596b">B3</text>
+<text x="67" y="274" >New booking</text>
+<g transform="translate(267 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 268)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="274" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 268)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 268)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="274" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="274" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<text x="24" y="314" font-weight="650" fill="#41596b">B4</text>
+<text x="67" y="314" >Guest correction</text>
+<g transform="translate(267 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 308)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="314" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 308)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 308)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="314" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="314" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<rect x="15" y="329" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="354" font-weight="650" fill="#41596b">L1</text>
+<text x="67" y="354" >Find a booking</text>
+<g transform="translate(267 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(428 348)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(470 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<text x="509" y="354" text-anchor="middle" font-weight="650">7</text>
+<g transform="translate(557 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(578 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(599 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(620 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(641 348)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(676 348)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(697 348)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(718 348)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(739 348)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(760 348)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="354" text-anchor="middle" font-weight="650">1</text>
+<text x="866" y="354" text-anchor="middle" font-weight="650" fill="#b32246">-6</text>
+<text x="24" y="394" font-weight="650" fill="#41596b">M2</text>
+<text x="67" y="394" >Keep original</text>
+<g transform="translate(267 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(288 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(309 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(330 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(351 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(386 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(407 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(428 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(449 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(470 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<text x="509" y="394" text-anchor="middle" font-weight="650">0</text>
+<g transform="translate(557 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(578 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(599 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(620 388)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 388)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(676 388)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 388)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(718 388)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 388)"><rect x="-6.5" y="-6.5" width="13" height="13" rx="1" fill="#6260c5"/></g>
+<g transform="translate(760 388)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="394" text-anchor="middle" font-weight="650">4</text>
+<text x="866" y="394" text-anchor="middle" font-weight="650" fill="#186457">+4</text>
+<rect x="15" y="409" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="434" font-weight="650" fill="#41596b">M1</text>
+<text x="67" y="434" >Change booking</text>
+<g transform="translate(267 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 428)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="434" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 428)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 428)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="434" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="434" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<text x="24" y="474" font-weight="650" fill="#41596b">C2</text>
+<text x="67" y="474" >Cancel</text>
+<g transform="translate(267 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 468)"><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#b32246" stroke-width="3.6" stroke-linecap="round"/></g>
+<g transform="translate(309 468)"><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#b32246" stroke-width="3.6" stroke-linecap="round"/></g>
+<g transform="translate(330 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 468)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="474" text-anchor="middle" font-weight="650">8</text>
+<g transform="translate(557 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 468)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 468)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="474" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="474" text-anchor="middle" font-weight="650" fill="#186457">+2</text>
+<rect x="15" y="489" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="514" font-weight="650" fill="#41596b">C3</text>
+<text x="67" y="514" >Decline to cancel</text>
+<g transform="translate(267 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 508)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="514" text-anchor="middle" font-weight="650">10</text>
+<g transform="translate(557 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 508)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 508)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="514" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="514" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<text x="24" y="554" font-weight="650" fill="#41596b">H1</text>
+<text x="67" y="554" >Private room</text>
+<g transform="translate(267 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 548)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(386 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 548)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="554" text-anchor="middle" font-weight="650">9</text>
+<g transform="translate(557 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 548)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 548)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<text x="799" y="554" text-anchor="middle" font-weight="650">9</text>
+<text x="866" y="554" text-anchor="middle" font-weight="650" fill="#768793">0</text>
+<rect x="15" y="569" width="890" height="38" rx="5" fill="#f1f6f6"/>
+<text x="24" y="594" font-weight="650" fill="#41596b">H2</text>
+<text x="67" y="594" >Late arrival</text>
+<g transform="translate(267 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(386 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(407 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(449 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(470 588)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="594" text-anchor="middle" font-weight="650">7</text>
+<g transform="translate(557 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(578 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 588)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(697 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(718 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(739 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(760 588)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<text x="799" y="594" text-anchor="middle" font-weight="650">4</text>
+<text x="866" y="594" text-anchor="middle" font-weight="650" fill="#b32246">-3</text>
+<text x="24" y="634" font-weight="650" fill="#41596b">E1</text>
+<text x="67" y="634" >Read timeout</text>
+<g transform="translate(267 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(288 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(309 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(330 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(351 628)"><circle r="5.7" stroke="#b25b04" stroke-width="2.6" fill="none"/></g>
+<g transform="translate(386 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(407 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(428 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(449 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(470 628)"><circle r="7" fill="#186457"/></g>
+<text x="509" y="634" text-anchor="middle" font-weight="650">9</text>
+<g transform="translate(557 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(578 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(599 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(620 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(641 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(676 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(697 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(718 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(739 628)"><circle r="7" fill="#186457"/></g>
+<g transform="translate(760 628)"><circle r="7" fill="#186457"/></g>
+<text x="799" y="634" text-anchor="middle" font-weight="650">10</text>
+<text x="866" y="634" text-anchor="middle" font-weight="650" fill="#186457">+1</text>
+<text x="24" y="673" font-size="15" fill="#4c6170">One mark per call. Each provider ran five independent repeats per scenario and version.</text>
+</g>
+</svg>

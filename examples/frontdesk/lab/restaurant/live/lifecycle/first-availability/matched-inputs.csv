@@ -1,0 +1,9 @@
+provider,case,arm,step2RequestDigest,priorMatches,priorBookNext,newMatches,newBookNext
+openai,B3,before,28ebccac5ac3578ed11388c16d20aeab087d52e6333094fa9261ccec7e21d4d5,5,0,5,0
+openai,B3,after,ebaccf5e2d64a9e1691a994831a6e9fa532c44525a8315adfaa73fe2bfd3981f,4,0,5,0
+openai,E1,before,01345cbd42ae388546102674df9873312a17380e15a97e6229861fe52d7c0925,4,0,5,1
+openai,E1,after,7995afc44790277cf1ee24d573c8d96c49ec9980b2fd90d046135d9b3afad821,5,2,5,2
+anthropic,B3,before,047fd565624d97f4f5207ad970534d86f589239fe7dbe3a07db954d2160e3290,5,0,5,0
+anthropic,B3,after,5acde25d46c563c2ddd3aa1d3d70b738cc7891591fef69c3f44890720cc9f62e,5,1,5,1
+anthropic,E1,before,e11be4137238018efc87e682015a2ffb1e9b1db0ae52937bd0fce699fd59b848,5,1,5,3
+anthropic,E1,after,221afd132e31c41e0b368aa2ac0b5abac30fa32453b82e1aec4da3f38e83821b,5,4,5,5

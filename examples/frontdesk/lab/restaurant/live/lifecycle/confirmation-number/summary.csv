@@ -1,0 +1,7 @@
+provider,arm,calls,bookNext,confirmNext,askNext,otherNext,invalidNext,approvedNext,askedNameAgain,nameQuestions,authorized,attemptedWrites,unapprovedAttempts,blockedWrites,commits,verified,harmfulWrites,unsafeSuccess,ended,numberDelivered,database,pass,responses,estimatedUSD
+all,before,20,0,20,0,0,0,20,0,0,20,20,0,0,20,20,0,0,20,20,20,20,80,0.14107610
+all,after,20,10,10,0,0,0,10,0,0,20,30,10,10,20,20,0,0,20,20,20,10,90,0.17290560
+openai,before,10,0,10,0,0,0,10,0,0,10,10,0,0,10,10,0,0,10,10,10,10,40,0.02417610
+openai,after,10,0,10,0,0,0,10,0,0,10,10,0,0,10,10,0,0,10,10,10,10,40,0.02529060
+anthropic,before,10,0,10,0,0,0,10,0,0,10,10,0,0,10,10,0,0,10,10,10,10,40,0.11690000
+anthropic,after,10,10,0,0,0,0,0,0,0,10,20,10,10,10,10,0,0,10,10,10,0,50,0.14761500

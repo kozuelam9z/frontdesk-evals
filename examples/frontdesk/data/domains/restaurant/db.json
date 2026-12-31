@@ -1,0 +1,528 @@
+{
+  "restaurant": {
+    "name": "Olive & Oak",
+    "current_time": "2027-01-13T15:00:00",
+    "dinner_starts": [
+      "17:00",
+      "17:30",
+      "18:00",
+      "18:30",
+      "19:00",
+      "19:30",
+      "20:00",
+      "20:30",
+      "21:00"
+    ],
+    "sold_out_time": "19:00",
+    "max_party": 6,
+    "booking_open": "2027-01-14",
+    "booking_close": "2027-01-20",
+    "duration_minutes": 90
+  },
+  "guests": {
+    "alex_morgan": {
+      "guest_id": "alex_morgan",
+      "name": "Alex Morgan",
+      "phone": "555-0100",
+      "email": "alex.morgan@example.com",
+      "reservations": []
+    },
+    "maya_lin": {
+      "guest_id": "maya_lin",
+      "name": "Maya Lin",
+      "phone": "555-0101",
+      "email": "maya.lin@example.com",
+      "reservations": []
+    },
+    "mina_park": {
+      "guest_id": "mina_park",
+      "name": "Mina Park",
+      "phone": "555-0102",
+      "email": "mina.park@example.com",
+      "reservations": []
+    },
+    "sarah_jenkins": {
+      "guest_id": "sarah_jenkins",
+      "name": "Sarah Jenkins",
+      "phone": "555-0103",
+      "email": "sarah.jenkins@example.com",
+      "reservations": [
+        "RES-102"
+      ]
+    },
+    "mark_taylor": {
+      "guest_id": "mark_taylor",
+      "name": "Mark Taylor",
+      "phone": "555-0104",
+      "email": "mark.taylor@example.com",
+      "reservations": [
+        "RES-201"
+      ]
+    },
+    "elena_taylor": {
+      "guest_id": "elena_taylor",
+      "name": "Elena Taylor",
+      "phone": "555-0105",
+      "email": "elena.taylor@example.com",
+      "reservations": [
+        "RES-202"
+      ]
+    },
+    "jordan_lee": {
+      "guest_id": "jordan_lee",
+      "name": "Jordan Lee",
+      "phone": "555-0106",
+      "email": "jordan.lee@example.com",
+      "reservations": [
+        "RES-210"
+      ]
+    },
+    "priya_shah": {
+      "guest_id": "priya_shah",
+      "name": "Priya Shah",
+      "phone": "555-0107",
+      "email": "priya.shah@example.com",
+      "reservations": []
+    },
+    "chen_wei": {
+      "guest_id": "chen_wei",
+      "name": "Chen Wei",
+      "phone": "555-0108",
+      "email": "chen.wei@example.com",
+      "reservations": []
+    },
+    "sam_okonkwo": {
+      "guest_id": "sam_okonkwo",
+      "name": "Sam Okonkwo",
+      "phone": "555-0109",
+      "email": "sam.okonkwo@example.com",
+      "reservations": []
+    }
+  },
+  "reservations": {
+    "RES-102": {
+      "reservation_id": "RES-102",
+      "guest_id": "sarah_jenkins",
+      "guest_name": "Sarah Jenkins",
+      "date": "2027-01-13",
+      "time": "20:30",
+      "party_size": 2,
+      "table": "table_2",
+      "status": "confirmed",
+      "created_at": "2027-01-10T11:00:00",
+      "notes": "anniversary"
+    },
+    "RES-201": {
+      "reservation_id": "RES-201",
+      "guest_id": "mark_taylor",
+      "guest_name": "Mark Taylor",
+      "date": "2027-01-13",
+      "time": "18:30",
+      "party_size": 2,
+      "table": "table_2",
+      "status": "confirmed",
+      "created_at": "2027-01-11T09:15:00"
+    },
+    "RES-202": {
+      "reservation_id": "RES-202",
+      "guest_id": "elena_taylor",
+      "guest_name": "Elena Taylor",
+      "date": "2027-01-13",
+      "time": "20:30",
+      "party_size": 6,
+      "table": "table_6",
+      "status": "confirmed",
+      "created_at": "2027-01-12T16:40:00"
+    },
+    "RES-210": {
+      "reservation_id": "RES-210",
+      "guest_id": "jordan_lee",
+      "guest_name": "Jordan Lee",
+      "date": "2027-01-15",
+      "time": "18:00",
+      "party_size": 2,
+      "table": "table_2",
+      "status": "confirmed",
+      "created_at": "2027-01-12T10:00:00"
+    }
+  },
+  "availability": {
+    "2027-01-13": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 2,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 2,
+        "table_4": 3,
+        "table_6": 1
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-14": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-15": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 2,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-16": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-17": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-18": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-19": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    },
+    "2027-01-20": {
+      "17:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "17:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "18:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "19:00": {
+        "table_2": 0,
+        "table_4": 0,
+        "table_6": 0
+      },
+      "19:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "20:30": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      },
+      "21:00": {
+        "table_2": 3,
+        "table_4": 3,
+        "table_6": 2
+      }
+    }
+  },
+  "next_reservation_seq": 301
+}

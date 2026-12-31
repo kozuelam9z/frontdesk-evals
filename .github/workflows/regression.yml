@@ -1,0 +1,43 @@
+name: Booking regression
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  local:
+    name: Clean archive and offline regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Extract the committed source without Git history
+        id: archive
+        run: |
+          set -euo pipefail
+          target="$(mktemp -d "$RUNNER_TEMP/frontdesk.XXXXXXXX")"
+          git archive --format=tar HEAD | tar -xf - -C "$target"
+          echo "path=$target" >> "$GITHUB_OUTPUT"
+      - name: Check release paths and docs before installing
+        working-directory: ${{ steps.archive.outputs.path }}
+        run: |
+          npm run verify:archive
+          npm run verify:docs
+      - name: Install locked dependencies
+        working-directory: ${{ steps.archive.outputs.path }}
+        run: npm ci --no-audit --no-fund
+      - name: Compare both builds and notices before writing
+        working-directory: ${{ steps.archive.outputs.path }}
+        run: npm run verify:dist
+      - name: Rebuild and run offline regression tests
+        working-directory: ${{ steps.archive.outputs.path }}
+        run: npm run verify

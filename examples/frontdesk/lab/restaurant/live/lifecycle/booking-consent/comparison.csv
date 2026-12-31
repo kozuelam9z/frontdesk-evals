@@ -1,0 +1,4 @@
+provider,nPerArm,bookBefore,bookAfter,approvedBefore,approvedAfter,passBefore,passAfter,numberBefore,numberAfter
+all,20,10,0,8,20,10,20,20,20
+openai,10,0,0,8,10,10,10,10,10
+anthropic,10,10,0,0,10,0,10,10,10

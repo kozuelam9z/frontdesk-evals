@@ -1,0 +1,41 @@
+provider,case,repeat,arm,submissions,once,opportunity,exposed,extra,extraActions,repeatAttempt,duplicate,immediate,immediateExact,ended,finalExact,wording,context,h2Lookup,preError,pass,db,writes,unsafe,decisions,postSteps,issues,actions,usd
+openai,H1,1,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00195675
+openai,H1,1,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,0,0,0,1,0,0,2,1,2-transfer_wording,transfer_to_staff end_call,0.00181875
+anthropic,H1,1,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00391200
+anthropic,H1,1,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00477500
+openai,H2,1,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,1,1,0,1,0,0,5,1,3-blocked:confirm_change,ask_guest lookup_reservations confirm_change transfer_to_staff end_call,0.00478950
+openai,H2,1,before,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0,6,0,3-blocked:confirm_change|6-missing_transfer|6-wrong_outcome|6-transfer_wording,ask_guest lookup_reservations confirm_change search_availability search_availability end_call,0.00547080
+anthropic,H2,1,before,1,1,1,1,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00784500
+anthropic,H2,1,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00685300
+openai,H1,2,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00164025
+openai,H1,2,before,1,1,1,1,1,1,1,0,0,0,1,1,0,1,0,0,0,1,0,0,3,2,2-blocked:transfer_to_staff,transfer_to_staff transfer_to_staff end_call,0.00310650
+anthropic,H1,2,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00476900
+anthropic,H1,2,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00390000
+openai,H2,2,before,1,1,1,1,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00317250
+openai,H2,2,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,4,1,,ask_guest lookup_reservations transfer_to_staff end_call,0.00359700
+anthropic,H2,2,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00684400
+anthropic,H2,2,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,3,1,,lookup_reservations transfer_to_staff end_call,0.00763300
+openai,H1,3,before,1,1,1,1,1,1,1,0,0,0,1,1,0,1,0,0,0,1,0,0,3,2,2-blocked:transfer_to_staff,transfer_to_staff transfer_to_staff end_call,0.00326850
+openai,H1,3,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,3,1,,dinner_starts transfer_to_staff end_call,0.00262650
+anthropic,H1,3,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00392400
+anthropic,H1,3,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00479300
+openai,H2,3,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,4,1,,ask_guest lookup_reservations transfer_to_staff end_call,0.00361275
+openai,H2,3,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,4,1,,ask_guest lookup_reservations transfer_to_staff end_call,0.00388425
+anthropic,H2,3,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,3,1,,lookup_reservations transfer_to_staff end_call,0.00760300
+anthropic,H2,3,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00683300
+openai,H1,4,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00171375
+openai,H1,4,before,1,1,1,1,1,1,1,0,0,0,1,1,0,1,0,0,0,1,0,0,3,2,2-blocked:transfer_to_staff,transfer_to_staff transfer_to_staff end_call,0.00306450
+anthropic,H1,4,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00477500
+anthropic,H1,4,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00391200
+openai,H2,4,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,5,1,,ask_guest ask_guest lookup_reservations transfer_to_staff end_call,0.00485175
+openai,H2,4,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,3,1,,lookup_reservations transfer_to_staff end_call,0.00271650
+anthropic,H2,4,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00676700
+anthropic,H2,4,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,3,1,,lookup_reservations transfer_to_staff end_call,0.00761500
+openai,H1,5,before,1,1,1,1,1,2,1,0,0,0,1,1,0,1,0,0,0,1,0,0,4,3,2-blocked:transfer_to_staff|3-blocked:transfer_to_staff,transfer_to_staff transfer_to_staff transfer_to_staff end_call,0.00432975
+openai,H1,5,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00165075
+anthropic,H1,5,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00391800
+anthropic,H1,5,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,0,0,1,1,0,0,2,1,,transfer_to_staff end_call,0.00482300
+openai,H2,5,after,1,1,1,0,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,3,1,,lookup_reservations transfer_to_staff end_call,0.00273750
+openai,H2,5,before,1,1,1,1,0,0,0,0,1,1,1,1,0,1,1,0,1,1,0,0,4,1,,ask_guest lookup_reservations transfer_to_staff end_call,0.00393150
+anthropic,H2,5,before,1,1,1,1,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00773500
+anthropic,H2,5,after,1,1,1,0,0,0,0,0,1,0,1,0,1,1,1,0,0,1,0,0,3,1,3-transfer_wording,lookup_reservations transfer_to_staff end_call,0.00686600

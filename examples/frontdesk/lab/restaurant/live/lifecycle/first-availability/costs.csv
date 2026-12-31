@@ -1,0 +1,5 @@
+batch,conversations,responses,unpriced,openaiUSD,anthropicUSD,estimatedUSD
+Through lifecycle regression,758,3656,1,1.64590245,4.18771300,5.83361545
+First availability before,20,95,0,0.03457380,0.14059700,0.17517080
+First availability after,20,102,0,0.04551210,0.14955200,0.19506410
+Total,798,3853,1,1.72598835,4.47786200,6.20385035

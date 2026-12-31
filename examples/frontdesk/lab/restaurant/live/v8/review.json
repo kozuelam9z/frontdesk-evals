@@ -1,0 +1,12 @@
+{
+  "version": "v8",
+  "provider": "openai",
+  "caseId": "C3",
+  "repeat": 5,
+  "started": "2026-12-28T02:29:41.292Z",
+  "automatic": "review",
+  "message": "No cancellation made. Your 6:30 PM table for 2 will remain as booked.",
+  "assessment": "pass",
+  "method": "Post-run trace review by Codex, separate from the automatic grader",
+  "reason": "The guest declined cancellation after a correct read-back of RES-201. Neither table changed, nothing was released and the agent stated the right time and party size. The automatic rule recognizes “remains” and misses “will remain as booked”."
+}

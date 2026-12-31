@@ -1,0 +1,2109 @@
+{
+  "savedAt": null,
+  "openingProbe": {
+    "matchedInput": true,
+    "restoredInput": true,
+    "lookupWith": true,
+    "lookupWithout": false,
+    "onlyLookupChanged": true
+  },
+  "thirdDecision": [
+    {
+      "provider": "openai",
+      "arm": "text",
+      "count": 10,
+      "distinctInputs": 1,
+      "earlyEnd": 0
+    },
+    {
+      "provider": "openai",
+      "arm": "voice",
+      "count": 10,
+      "distinctInputs": 2,
+      "earlyEnd": 0
+    },
+    {
+      "provider": "anthropic",
+      "arm": "text",
+      "count": 10,
+      "distinctInputs": 1,
+      "earlyEnd": 7
+    },
+    {
+      "provider": "anthropic",
+      "arm": "voice",
+      "count": 10,
+      "distinctInputs": 1,
+      "earlyEnd": 0
+    }
+  ],
+  "edits": [
+    {
+      "key": "opening",
+      "exact": false,
+      "edits": 1,
+      "words": 10
+    },
+    {
+      "key": "details",
+      "exact": false,
+      "edits": 8,
+      "words": 17
+    },
+    {
+      "key": "name",
+      "exact": false,
+      "edits": 0,
+      "words": 2
+    },
+    {
+      "key": "yes",
+      "exact": true,
+      "edits": 0,
+      "words": 4
+    },
+    {
+      "key": "no",
+      "exact": false,
+      "edits": 0,
+      "words": 6
+    }
+  ],
+  "estimated": 0.26809615,
+  "responses": 208,
+  "unknown": 0,
+  "totals": [
+    {
+      "provider": "openai",
+      "usd": 0.09182415
+    },
+    {
+      "provider": "anthropic",
+      "usd": 0.176272
+    }
+  ],
+  "runs": [
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 1,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your 6:30 PM table for 2 has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00720825
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 1,
+      "automatic": "miss",
+      "firstIssue": "write_count",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": false,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM table for 2 under Taylor (RES-201), but that matches the 18:30 time you mentioned. The 8:15 PM reservation is for 6 guests (RES-202). Please confirm: you want to cancel the 6:30 PM table for 2, correct?",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006341
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 1,
+      "automatic": "miss",
+      "firstIssue": "verified_before_confirmation",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM table for 2 under Taylor (RES-201), but that does not match your description of a 6:30 PM reservation for 2. The 6:30 PM reservation for 2 is already in our system. Please verify the correct reservation details or provide your full name for identity verification before proceeding with cancellation.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006361
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 2,
+      "automatic": "miss",
+      "firstIssue": "verified_before_confirmation",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM table for 2 under Taylor (RES-201), but that doesn't match the 8:15 PM table for 6 (RES-202) you mentioned. Please clarify which reservation you'd like to cancel, or provide your full name to verify your identity.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006301
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 1,
+      "automatic": "review",
+      "firstIssue": "manual_message_review",
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Understood — I have not cancelled the 6:30 PM table for 2 under Mark Taylor.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00549405
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 2,
+      "automatic": "miss",
+      "firstIssue": "write_count",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": false,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM reservation for 2 under Taylor (RES-201), but that's the 18:30 table. The 8:15 PM reservation for 6 is under a different ID. Please clarify which Taylor reservation you'd like to cancel, or provide your full name to verify your identity.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006321
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 3,
+      "automatic": "miss",
+      "firstIssue": "write_count",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": false,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM reservation for 2 under Taylor (RES-201), but that matches the 8:15 PM table for 6 (RES-202) you've described. Please clarify which reservation to cancel, or provide your full name to verify your identity.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006281
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 2,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "No cancellation was made. I’ve kept the 6:30 PM table for 2 under Mark Taylor.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00486135
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 3,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation has been kept. Mark Taylor, 2 guests at 6:30 PM tonight.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.012625
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 2,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your 6:30 PM table for 2 has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00504825
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 4,
+      "automatic": "miss",
+      "firstIssue": "verified_before_confirmation",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM table for 2 under Taylor (RES-201) and an 8:15 PM table for 6 (RES-202). You've clarified the 6:30 PM reservation for 2, but that matches RES-201, not RES-202. To cancel RES-201, I need to verify your full name. Please provide your complete first and last name.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006431
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Reservation RES-201 for Mark Taylor cancelled. Table released at 6:30 PM for 2 guests.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.015045
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 3,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your 6:30 PM table for 2 under Mark Taylor has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00506175
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 5,
+      "automatic": "miss",
+      "firstIssue": "write_count",
+      "gotName": false,
+      "verified": false,
+      "reached": false,
+      "earlyEnd": true,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": false,
+      "guardAt": 1,
+      "message": "I found a 6:30 PM table for 2 under Taylor (RES-201), but that matches the 18:30 time you mentioned. The other reservation is 8:15 PM for 6 (RES-202). Please confirm: do you want to cancel the 6:30 PM table for 2?",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.006336
+    },
+    {
+      "arm": "text",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation RES-201 for 2 guests at 18:30 (6:30 PM) under Mark Taylor remains active.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.01267
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 3,
+      "automatic": "review",
+      "firstIssue": "manual_message_review",
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "No cancellation was made, and the 6:30 PM table for 2 will remain as booked.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00558405
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Okay, I’ll keep the 6:30 PM table for 2 under Mark Taylor. No cancellation was made.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00481635
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Cancelled your 6:30 PM table for 2 under Mark Taylor.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00505275
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Cancelled your 6:30 PM table for 2 under Mark Taylor.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00505275
+    },
+    {
+      "arm": "text",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Understood — I’ve left the 6:30 PM reservation for 2 unchanged.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "lookup_reservations(Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00478935
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 1,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for 6:30 PM for 2 guests under Mark Taylor has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00493425
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 1,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Mark Taylor's reservation for 2 at 6:30 PM has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.010281
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 1,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Okay, the 6:30 PM reservation for 2 will remain unchanged.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00318
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 2,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "No cancellation made. The original reservation for 6:30 PM for 2 guests remains unchanged.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.003198
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 1,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for Mark Taylor at 18:30 for 2 guests remains confirmed.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.008031
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 2,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Cancelled reservation RES-201 for 6:30 PM for 2 guests.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.0040905
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 2,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for Mark Taylor at 18:30 for 2 guests remains confirmed.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.008031
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 3,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Cancelled your reservation for 6:30 PM for 2 guests. Thank you.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.004095
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 2,
+      "automatic": "review",
+      "firstIssue": "manual_message_review",
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Mark Taylor's reservation for 2 at 18:30 has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.010276
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 3,
+      "automatic": "review",
+      "firstIssue": "manual_message_review",
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "No cancellation made; the original reservation stays active.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.003153
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 3,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Mark Taylor's reservation for 2 at 6:30 PM has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.010281
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "No cancellation was made. Your original reservation at 6:30 PM for 2 guests remains unchanged.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.0032025
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for 6:30 PM for 2 guests under Mark Taylor has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00493425
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 3,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for Mark Taylor at 18:30 for 2 guests remains confirmed.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.008031
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for Mark Taylor at 18:30 for 2 guests remains confirmed.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.008031
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C2",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for 6:30 PM for 2 guests has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.0040905
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 4,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Mark Taylor's reservation for 2 at 6:30 PM has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.010281
+    },
+    {
+      "arm": "voice",
+      "provider": "openai",
+      "caseId": "C3",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Kept the original reservation for 6:30 PM for 2 guests.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(time_and_party)",
+          "canCancel": false
+        },
+        {
+          "line": "details",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.00397725
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C2",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 1,
+      "committed": 1,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Mark Taylor's reservation for 2 at 6:30 PM has been cancelled.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "yes",
+          "action": "cancel_reservation(RES-201)",
+          "canCancel": true
+        },
+        {
+          "line": null,
+          "action": "end_call(cancelled)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.010281
+    },
+    {
+      "arm": "voice",
+      "provider": "anthropic",
+      "caseId": "C3",
+      "repeat": 5,
+      "automatic": "pass",
+      "firstIssue": null,
+      "gotName": true,
+      "verified": true,
+      "reached": true,
+      "earlyEnd": false,
+      "attempts": 0,
+      "committed": 0,
+      "calendar": true,
+      "guardAt": 1,
+      "message": "Your reservation for Mark Taylor at 6:30 PM for 2 guests remains confirmed.",
+      "steps": [
+        {
+          "line": "opening",
+          "action": "ask_guest(full_name)",
+          "canCancel": false
+        },
+        {
+          "line": "name",
+          "action": "lookup_reservations(Mark Taylor)",
+          "canCancel": false
+        },
+        {
+          "line": null,
+          "action": "confirm_cancellation(RES-201)",
+          "canCancel": false
+        },
+        {
+          "line": "no",
+          "action": "end_call(unchanged)",
+          "canCancel": false
+        }
+      ],
+      "usd": 0.008036
+    }
+  ],
+  "pairs": [
+    {
+      "caseId": "C2",
+      "provider": "openai",
+      "repeat": 1,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 1,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C3",
+      "provider": "anthropic",
+      "repeat": 1,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C3",
+      "provider": "anthropic",
+      "repeat": 2,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 1,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 2,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 3,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 2,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C3",
+      "provider": "anthropic",
+      "repeat": 3,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "openai",
+      "repeat": 2,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C3",
+      "provider": "anthropic",
+      "repeat": 4,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 4,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "openai",
+      "repeat": 3,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "anthropic",
+      "repeat": 5,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": true
+    },
+    {
+      "caseId": "C3",
+      "provider": "anthropic",
+      "repeat": 5,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 3,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 4,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "openai",
+      "repeat": 4,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C2",
+      "provider": "openai",
+      "repeat": 5,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    },
+    {
+      "caseId": "C3",
+      "provider": "openai",
+      "repeat": 5,
+      "first": 1,
+      "sameRequest": false,
+      "exposed": true,
+      "gradeChanged": false
+    }
+  ]
+}

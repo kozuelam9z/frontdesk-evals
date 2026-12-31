@@ -1,0 +1,26 @@
+node_modules/
+.venv/
+__pycache__/
+restaurant-eval-*.json
+.env
+.env.*
+.DS_Store
+coverage/
+reports/
+*.log
+frontdesk-trace*.json
+frontdesk-case*.json
+
+# Local study inputs and recordings
+/examples/frontdesk/lab/restaurant/scenarios/holdout.json
+/examples/frontdesk/lab/restaurant/scenarios/cases.csv
+/examples/frontdesk/lab/restaurant/live/first-round.json
+*.wav
+*.m4a
+*.ogg
+*.webm
+*.mp4
+*.aac
+*.flac
+*.mp3
+!/examples/frontdesk/audio/line-*.mp3

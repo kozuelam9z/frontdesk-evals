@@ -1,0 +1,3 @@
+provider,model,responses,uncachedInput,cachedInput,cacheWrite,output,estimatedUSD
+openai,gpt-5.4-mini-2026-03-17,132,97860,49152,0,4543,0.09752490
+anthropic,claude-haiku-4-5-20251001,110,249050,0,0,7762,0.28786000

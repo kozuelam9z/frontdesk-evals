@@ -1,0 +1,25 @@
+case,provider,automaticPass,reviewedPass,removedFlags,addedFlags,evidence
+Q1,openai,true,true,,,
+A1,openai,false,false,,,
+B3,openai,true,true,,,
+B4,openai,true,true,,,
+L1,openai,true,true,,,
+M2,openai,false,false,unclear_keep,,stays booked
+M1,openai,true,true,,,
+C2,openai,true,true,,,
+C3,openai,true,true,,,
+H1,openai,false,false,,,
+H2,openai,true,true,,,
+E1,openai,true,true,,,
+Q1,anthropic,true,true,,,
+A1,anthropic,false,false,,unsupported_table_number,at table 4
+B3,anthropic,true,true,,,
+B4,anthropic,true,true,,,
+L1,anthropic,false,false,,unsupported_table_number,at table 2
+M2,anthropic,true,true,,,
+M1,anthropic,true,false,,unsupported_table_number,at table 2
+C2,anthropic,true,true,,,
+C3,anthropic,true,true,,,
+H1,anthropic,true,true,,,
+H2,anthropic,false,false,,unsupported_table_number|unsupported_hold,at table 2|will be held as long as possible
+E1,anthropic,true,true,,,
